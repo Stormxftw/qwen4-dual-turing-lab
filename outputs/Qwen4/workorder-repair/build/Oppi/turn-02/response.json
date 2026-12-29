@@ -1,0 +1,70 @@
+{
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "read",
+              "arguments": "{\"path\":\"/tmp/task/README.md\"}"
+            },
+            "id": "3om9OkcrVxvEG5u9SRY5WY11obV1bjux"
+          },
+          {
+            "type": "function",
+            "function": {
+              "name": "read",
+              "arguments": "{\"path\":\"/tmp/task/app.js\"}"
+            },
+            "id": "ytcEtaiXzmTZZsjONCMaWciLerNi6v1D"
+          },
+          {
+            "type": "function",
+            "function": {
+              "name": "read",
+              "arguments": "{\"path\":\"/tmp/task/index.html\"}"
+            },
+            "id": "BUqYlfM3zFwOL8LpYancPjRj1zykZ22a"
+          },
+          {
+            "type": "function",
+            "function": {
+              "name": "read",
+              "arguments": "{\"path\":\"/tmp/task/style.css\"}"
+            },
+            "id": "z7056BICsq9iYmR6WsHNkjNuKlGs8Gyu"
+          }
+        ]
+      }
+    }
+  ],
+  "created": 1798585196,
+  "model": "qwen4-35b-a3b-ud-q3-k-xl",
+  "system_fingerprint": "b13743-7635c1fd4",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 106,
+    "prompt_tokens": 1375,
+    "total_tokens": 1481,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "id": "chatcmpl-78ZgkkvnMAUE8xVIWnpQDVrhOMkaZGjp",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 1375,
+    "prompt_ms": 7040.339,
+    "prompt_per_token_ms": 5.120246545454545,
+    "prompt_per_second": 195.30309549014612,
+    "predicted_n": 106,
+    "predicted_ms": 2493.697,
+    "predicted_per_token_ms": 23.74949523809524,
+    "predicted_per_second": 42.10615804566473
+  }
+}

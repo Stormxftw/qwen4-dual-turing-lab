@@ -1,0 +1,36 @@
+{
+  "before": {
+    "results": [
+      {
+        "storage": {
+          "workOrders.v1": "[{\"id\":\"my9b937wddp7ag\",\"customer\":\"Owner\",\"equipment\":\"Scope\",\"description\":\"WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW\",\"parts\":10,\"hours\":0.5,\"rate\":0.15,\"status\":\"Received\",\"total\":10.07}]"
+        },
+        "amount": 1007
+      }
+    ],
+    "errors": [],
+    "ui": {
+      "width": 1560,
+      "scroll": 2659,
+      "text": "Repair Shop Work Orders\n\nClerk console \u2014 create, edit and track repair jobs\n\nWork Order Form\n\nCreating a new order.\n\nCustomer\nEquipment\nJob Description\nParts (USD)\nLabor Hours\nHourly Rate (USD)\nStatus\nReceived\nDiagnosing\nRepairing\nCompleted\nSave Order\nOrders\nSearch\nStatus Filter\nAll\nReceived\nDiagnosing\nRepairing\nCompleted\nOwner\n\nEquipment: Scope\n\nWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW\n\nParts\n$10.00\nLabor\n0.5 h @ $0.15/h\nTotal\n$10.07\n\nSta"
+    }
+  },
+  "after": {
+    "results": [
+      true,
+      {
+        "amount": 1007,
+        "after_save": 1008,
+        "lines": 9,
+        "contained": true
+      },
+      1008
+    ],
+    "errors": [],
+    "ui": {
+      "width": 390,
+      "scroll": 390,
+      "text": "Repair Shop Work Orders\n\nClerk console \u2014 create, edit and track repair jobs\n\nWork Order Form\n\nCreating a new order.\n\nCustomer\nEquipment\nJob Description\nParts (USD)\nLabor Hours\nHourly Rate (USD)\nStatus\nReceived\nDiagnosing\nRepairing\nCompleted\nSave Order\nOrders\nSearch\nStatus Filter\nAll\nReceived\nDiagnosing\nRepairing\nCompleted\nOwner\n\nEquipment: Scope\n\nWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW\n\nParts\n$10.00\nLabor\n0.5 h @ $0.15/h\nTotal\n$10.08\n\nSta"
+    }
+  }
+}

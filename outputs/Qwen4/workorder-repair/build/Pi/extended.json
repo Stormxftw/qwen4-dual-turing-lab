@@ -1,0 +1,50 @@
+{
+  "390prices": {
+    "expected": 26,
+    "report": {
+      "passed": 26,
+      "total": 26,
+      "failed": [],
+      "errors": [],
+      "width": 390,
+      "scroll": 390
+    },
+    "ok": true
+  },
+  "390layout": {
+    "expected": 4,
+    "report": {
+      "passed": 4,
+      "total": 4,
+      "failed": [],
+      "errors": [],
+      "width": 390,
+      "scroll": 390
+    },
+    "ok": true
+  },
+  "1280prices": {
+    "expected": 26,
+    "report": {
+      "passed": 26,
+      "total": 26,
+      "failed": [],
+      "errors": [],
+      "width": 1280,
+      "scroll": 1265
+    },
+    "ok": true
+  },
+  "1280layout": {
+    "expected": 4,
+    "report": {
+      "passed": 4,
+      "total": 4,
+      "failed": [],
+      "errors": [],
+      "width": 1280,
+      "scroll": 1280
+    },
+    "ok": true
+  }
+}

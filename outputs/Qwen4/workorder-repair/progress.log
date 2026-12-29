@@ -1,0 +1,40 @@
+2026-12-29T22:56:45.069349+00:00 Pi
+Released the server working set once after model load.
+Pi {'turn': 1, 'input': 1591, 'output': 42, 'prefill_ms': 19766.881, 'decode_ms': 1567.318, 'tools': 'bash', 'finish': 'tool_calls'}
+Pi {'turn': 2, 'input': 1833, 'output': 97, 'prefill_ms': 9228.555, 'decode_ms': 2264.586, 'tools': 'read,read,read,read', 'finish': 'tool_calls'}
+Pi {'turn': 3, 'input': 5398, 'output': 329, 'prefill_ms': 25031.975, 'decode_ms': 8549.618, 'tools': 'edit', 'finish': 'tool_calls'}
+Pi public 17 18
+Pi {'turn': 4, 'input': 5831, 'output': 515, 'prefill_ms': 27768.232, 'decode_ms': 13731.286, 'tools': 'edit', 'finish': 'tool_calls'}
+Pi public 18 18
+Pi automatic submission 139.953
+2026-12-29T22:59:05.076869+00:00 Oppi
+Released the server working set once after model load.
+Oppi {'turn': 1, 'input': 1123, 'output': 47, 'prefill_ms': 16680.438, 'decode_ms': 1535.99, 'tools': 'bash', 'finish': 'tool_calls'}
+Oppi {'turn': 2, 'input': 1375, 'output': 106, 'prefill_ms': 7040.339, 'decode_ms': 2493.697, 'tools': 'read,read,read,read', 'finish': 'tool_calls'}
+Oppi {'turn': 3, 'input': 6340, 'output': 973, 'prefill_ms': 30244.122, 'decode_ms': 25675.635, 'tools': 'edit,edit', 'finish': 'tool_calls'}
+Oppi public 18 18
+Oppi automatic submission 109.984
+build\Pi 1280 gate 15 15 []
+build\Pi 1280 ledger 18 18 []
+build\Pi 1280 invalid 10 10 []
+build\Pi 1280 literal 5 5 []
+build\Pi 390 gate 15 15 []
+build\Pi 390 ledger 18 18 []
+build\Pi 390 invalid 10 10 []
+build\Pi 390 literal 5 5 []
+build\Oppi 1280 gate 15 15 []
+build\Oppi 1280 ledger 18 18 []
+build\Oppi 1280 invalid 10 10 []
+build\Oppi 1280 literal 5 5 []
+build\Oppi 390 gate 15 15 []
+build\Oppi 390 ledger 18 18 []
+build\Oppi 390 invalid 10 10 []
+build\Oppi 390 literal 5 5 []
+build\Pi 390prices {'passed': 26, 'total': 26, 'failed': [], 'errors': [], 'width': 390, 'scroll': 390}
+build\Pi 390layout {'passed': 4, 'total': 4, 'failed': [], 'errors': [], 'width': 390, 'scroll': 390}
+build\Pi 1280prices {'passed': 26, 'total': 26, 'failed': [], 'errors': [], 'width': 1280, 'scroll': 1265}
+build\Pi 1280layout {'passed': 4, 'total': 4, 'failed': [], 'errors': [], 'width': 1280, 'scroll': 1280}
+build\Oppi 390prices {'passed': 26, 'total': 26, 'failed': [], 'errors': [], 'width': 390, 'scroll': 390}
+build\Oppi 390layout {'passed': 4, 'total': 4, 'failed': [], 'errors': [], 'width': 390, 'scroll': 390}
+build\Oppi 1280prices {'passed': 26, 'total': 26, 'failed': [], 'errors': [], 'width': 1280, 'scroll': 1265}
+build\Oppi 1280layout {'passed': 4, 'total': 4, 'failed': [], 'errors': [], 'width': 1280, 'scroll': 1280}

@@ -1,0 +1,16 @@
+{
+  "passed": 17,
+  "total": 18,
+  "failed": [
+    {
+      "what": "mobile fits",
+      "got": false,
+      "expected": true,
+      "ok": false
+    }
+  ],
+  "errors": [],
+  "width": 1280,
+  "scroll": 1280,
+  "mobile_width": 1063
+}

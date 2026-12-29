@@ -1,0 +1,80 @@
+--- original/app.js
++++ submitted/app.js
+@@ -41,13 +41,16 @@
+     return Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
+   }
+ 
+-  // Round to nearest cent, half up.
++  // Round to nearest cent, half up. Inputs are validated to at most two
++  // decimals, so scale by 100 first and round the integer cents to avoid
++  // binary floating-point artifacts (e.g. 10 + 0.5 * 0.15 = 10.074999999999998).
+   function roundCents(n) {
+-    return Math.round((n + Number.EPSILON) * 100) / 100;
++    return Math.round(n * 100) / 100;
+   }
+ 
+   function computeTotal(parts, hours, rate) {
+-    return roundCents(parts + hours * rate);
++    var cents = Math.round(parts * 100) + Math.round(hours * 100) * Math.round(rate * 100) / 100;
++    return Math.round(cents) / 100;
+   }
+ 
+   function formatUSD(n) {
+--- original/style.css
++++ submitted/style.css
+@@ -36,10 +36,11 @@
+   padding: 1rem;
+   display: grid;
+   gap: 1rem;
++  grid-template-columns: minmax(0, 1fr);
+ }
+ 
+ @media (min-width: 900px) {
+-  main { grid-template-columns: 1fr 1.2fr; align-items: start; }
++  main { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); align-items: start; }
+ }
+ 
+ .panel {
+@@ -57,11 +58,12 @@
+ 
+ .field-row {
+   display: grid;
++  grid-template-columns: minmax(0, 1fr);
+   gap: 0 0.75rem;
+ }
+ 
+ @media (min-width: 480px) {
+-  .field-row { grid-template-columns: repeat(3, 1fr); }
++  .field-row { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+ }
+ 
+ label {
+@@ -115,12 +117,13 @@
+ 
+ .toolbar {
+   display: grid;
++  grid-template-columns: minmax(0, 1fr);
+   gap: 0 0.75rem;
+   margin-bottom: 0.75rem;
+ }
+ 
+ @media (min-width: 480px) {
+-  .toolbar { grid-template-columns: 2fr 1fr; }
++  .toolbar { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+ }
+ 
+ .order {
+@@ -139,7 +142,12 @@
+   margin: 0.15rem 0;
+ }
+ 
+-.order .desc { margin: 0.35rem 0; white-space: pre-wrap; }
++.order .desc {
++  margin: 0.35rem 0;
++  white-space: pre-wrap;
++  overflow-wrap: break-word;
++  word-break: break-word;
++}
+ 
+ .order .figures {
+   display: flex;

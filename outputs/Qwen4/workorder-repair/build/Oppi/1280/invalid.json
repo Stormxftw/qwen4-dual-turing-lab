@@ -1,0 +1,74 @@
+{
+  "results": [
+    [
+      {
+        "what": "reject 0    ",
+        "got": 0,
+        "expected": 0,
+        "ok": true
+      },
+      {
+        "what": "reject 1   ",
+        "got": 0,
+        "expected": 0,
+        "ok": true
+      },
+      {
+        "what": "reject 2    ",
+        "got": 0,
+        "expected": 0,
+        "ok": true
+      },
+      {
+        "what": "reject 3 -1",
+        "got": 0,
+        "expected": 0,
+        "ok": true
+      },
+      {
+        "what": "reject 4 -1",
+        "got": 0,
+        "expected": 0,
+        "ok": true
+      },
+      {
+        "what": "reject 5 -1",
+        "got": 0,
+        "expected": 0,
+        "ok": true
+      },
+      {
+        "what": "reject 3 1.239",
+        "got": 0,
+        "expected": 0,
+        "ok": true
+      },
+      {
+        "what": "reject 5 ",
+        "got": 0,
+        "expected": 0,
+        "ok": true
+      },
+      {
+        "what": "reject 4 0.123",
+        "got": 0,
+        "expected": 0,
+        "ok": true
+      }
+    ],
+    [
+      {
+        "what": "no invalid saved",
+        "got": 0,
+        "expected": 0,
+        "ok": true
+      }
+    ]
+  ],
+  "errors": [],
+  "ui": {
+    "width": 1280,
+    "scroll": 1280,
+    "text": "Repair Shop Work Orders\n\nClerk console \u2014 create, edit and track repair jobs\n\nWork Order Form\n\nCreating a new order.\n\nCustomer\nEquipment\nJob Description\nParts (USD)\nLabor Hours\nHourly Rate (USD)\nStatus\nReceived\nDiagnosing\nRepairing\nCompleted\nSave Order\nOrders\nSearch\nStatus Filter\nAll\nReceived\nDiagnosing\nRepairing\nCompleted\n\nNo orders match the current search or filter."
+  }
+}

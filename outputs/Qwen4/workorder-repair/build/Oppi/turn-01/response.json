@@ -1,0 +1,46 @@
+{
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "bash",
+              "arguments": "{\"command\":\"find /tmp/task -type f | head -50 && echo --- && ls -la /tmp/task\"}"
+            },
+            "id": "HUr5W5punqmOn4iC4DevqaVra4pDZ7eu"
+          }
+        ]
+      }
+    }
+  ],
+  "created": 1798585186,
+  "model": "qwen4-35b-a3b-ud-q3-k-xl",
+  "system_fingerprint": "b13743-7635c1fd4",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 47,
+    "prompt_tokens": 1123,
+    "total_tokens": 1170,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "id": "chatcmpl-Xc86l7JTTKd4Ccwvs2j35GWEYrAdjkMW",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 1123,
+    "prompt_ms": 16680.438,
+    "prompt_per_token_ms": 14.853462154942118,
+    "prompt_per_second": 67.32437121854954,
+    "predicted_n": 47,
+    "predicted_ms": 1535.99,
+    "predicted_per_token_ms": 33.39108695652174,
+    "predicted_per_second": 29.948111641351833
+  }
+}

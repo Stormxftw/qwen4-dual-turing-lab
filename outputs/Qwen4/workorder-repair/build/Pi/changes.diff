@@ -1,0 +1,58 @@
+--- original/app.js
++++ submitted/app.js
+@@ -16,7 +16,8 @@
+   }
+ 
+   function roundHalfUp(n) {
+-    return Math.round((n + Number.EPSILON) * 100) / 100;
++    // Scale by 10000 to avoid floating point issues with 2-decimal inputs
++    return Math.round(n * 10000) / 10000;
+   }
+ 
+   function formatUSD(n) {
+@@ -24,7 +25,14 @@
+   }
+ 
+   function computeTotal(parts, hours, rate) {
+-    return roundHalfUp(parts + hours * rate);
++    // Compute in integer cents to avoid floating point errors
++    const partsCents = Math.round(parts * 100);
++    const hoursCents = Math.round(hours * 100);
++    const rateCents = Math.round(rate * 100);
++    // hours * rate in cents: (hoursCents * rateCents) / 100
++    const laborCents = Math.round((hoursCents * rateCents) / 100);
++    const totalCents = partsCents + laborCents;
++    return totalCents / 100;
+   }
+ 
+   function validate() {
+--- original/style.css
++++ submitted/style.css
+@@ -67,6 +67,9 @@
+   border-radius: 4px;
+   font-size: 0.95rem;
+   width: 100%;
++  max-width: 100%;
++  overflow-wrap: break-word;
++  word-break: break-word;
+ }
+ 
+ textarea {
+@@ -137,6 +140,8 @@
+ .order p {
+   font-size: 0.85rem;
+   margin: 0.15rem 0;
++  overflow-wrap: break-word;
++  word-break: break-word;
+ }
+ 
+ .order .total {
+@@ -181,4 +186,8 @@
+   #controls select {
+     width: 100%;
+   }
++  .order p {
++    overflow-wrap: break-word;
++    word-break: break-word;
++  }
+ }

@@ -1,0 +1,54 @@
+{
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "edit",
+              "arguments": "{\"path\":\"/tmp/task/app.js\",\"edits\":[{\"oldText\": \"  // Round to nearest cent, half up.\\n  function roundCents(n) {\\n    return Math.round((n + Number.EPSILON) * 100) / 100;\\n  }\\n\\n  function computeTotal(parts, hours, rate) {\\n    return roundCents(parts + hours * rate);\\n  }\", \"newText\": \"  // Round to nearest cent, half up. Inputs are validated to at most two\\n  // decimals, so scale by 100 first and round the integer cents to avoid\\n  // binary floating-point artifacts (e.g. 10 + 0.5 * 0.15 = 10.074999999999998).\\n  function roundCents(n) {\\n    return Math.round(n * 100) / 100;\\n  }\\n\\n  function computeTotal(parts, hours, rate) {\\n    var cents = Math.round(parts * 100) + Math.round(hours * 100) * Math.round(rate * 100) / 100;\\n    return Math.round(cents) / 100;\\n  }\"}]}"
+            },
+            "id": "GgdGZthHTSmXqoJ19gRiCebNYh5Qbu8t"
+          },
+          {
+            "type": "function",
+            "function": {
+              "name": "edit",
+              "arguments": "{\"path\":\"/tmp/task/style.css\",\"edits\":[{\"oldText\": \"main {\\n  max-width: 1200px;\\n  margin: 0 auto;\\n  padding: 1rem;\\n  display: grid;\\n  gap: 1rem;\\n}\", \"newText\": \"main {\\n  max-width: 1200px;\\n  margin: 0 auto;\\n  padding: 1rem;\\n  display: grid;\\n  gap: 1rem;\\n  grid-template-columns: minmax(0, 1fr);\\n}\"}, {\"oldText\": \"@media (min-width: 900px) {\\n  main { grid-template-columns: 1fr 1.2fr; align-items: start; }\\n}\", \"newText\": \"@media (min-width: 900px) {\\n  main { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); align-items: start; }\\n}\"}, {\"oldText\": \".field-row {\\n  display: grid;\\n  gap: 0 0.75rem;\\n}\", \"newText\": \".field-row {\\n  display: grid;\\n  grid-template-columns: minmax(0, 1fr);\\n  gap: 0 0.75rem;\\n}\"}, {\"oldText\": \"@media (min-width: 480px) {\\n  .field-row { grid-template-columns: repeat(3, 1fr); }\\n}\", \"newText\": \"@media (min-width: 480px) {\\n  .field-row { grid-template-columns: repeat(3, minmax(0, 1fr)); }\\n}\"}, {\"oldText\": \".toolbar {\\n  display: grid;\\n  gap: 0 0.75rem;\\n  margin-bottom: 0.75rem;\\n}\\n\\n@media (min-width: 480px) {\\n  .toolbar { grid-template-columns: 2fr 1fr; }\\n}\", \"newText\": \".toolbar {\\n  display: grid;\\n  grid-template-columns: minmax(0, 1fr);\\n  gap: 0 0.75rem;\\n  margin-bottom: 0.75rem;\\n}\\n\\n@media (min-width: 480px) {\\n  .toolbar { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }\\n}\"}, {\"oldText\": \".order .desc { margin: 0.35rem 0; white-space: pre-wrap; }\", \"newText\": \".order .desc {\\n  margin: 0.35rem 0;\\n  white-space: pre-wrap;\\n  overflow-wrap: break-word;\\n  word-break: break-word;\\n}\"}]}"
+            },
+            "id": "fyPNZgVipVFP6guPUmvvRnVeeJYAyRrS"
+          }
+        ]
+      }
+    }
+  ],
+  "created": 1798585252,
+  "model": "qwen4-35b-a3b-ud-q3-k-xl",
+  "system_fingerprint": "b13743-7635c1fd4",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 973,
+    "prompt_tokens": 6340,
+    "total_tokens": 7313,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "id": "chatcmpl-UFgBx8ye5LTq5j0NF33CwsooqB5yMbGz",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 6340,
+    "prompt_ms": 30244.122,
+    "prompt_per_token_ms": 4.770366246056782,
+    "prompt_per_second": 209.62751042996058,
+    "predicted_n": 973,
+    "predicted_ms": 25675.635,
+    "predicted_per_token_ms": 26.41526234567901,
+    "predicted_per_second": 37.85690207856593
+  }
+}

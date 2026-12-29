@@ -1,0 +1,124 @@
+{
+  "results": [
+    [
+      {
+        "what": "zero",
+        "got": 0,
+        "expected": 0,
+        "ok": true
+      },
+      {
+        "what": "duplicate customer",
+        "got": 2,
+        "expected": 2,
+        "ok": true
+      },
+      {
+        "what": "half cents",
+        "got": 290,
+        "expected": 290,
+        "ok": true
+      },
+      {
+        "what": "step 2",
+        "got": "Diagnosing",
+        "expected": "Diagnosing",
+        "ok": true
+      },
+      {
+        "what": "step 3",
+        "got": "Repairing",
+        "expected": "Repairing",
+        "ok": true
+      },
+      {
+        "what": "new total",
+        "got": 11258,
+        "expected": 11258,
+        "ok": true
+      },
+      {
+        "what": "changed description",
+        "got": true,
+        "expected": true,
+        "ok": true
+      },
+      {
+        "what": "other intact",
+        "got": 290,
+        "expected": 290,
+        "ok": true
+      }
+    ],
+    [
+      {
+        "what": "two reload",
+        "got": 2,
+        "expected": 2,
+        "ok": true
+      },
+      {
+        "what": "persist edit",
+        "got": "Repairing",
+        "expected": "Repairing",
+        "ok": true
+      },
+      {
+        "what": "step 4",
+        "got": "Completed",
+        "expected": "Completed",
+        "ok": true
+      },
+      {
+        "what": "equipment search",
+        "got": true,
+        "expected": true,
+        "ok": true
+      },
+      {
+        "what": "intersection",
+        "got": 0,
+        "expected": 0,
+        "ok": true
+      },
+      {
+        "what": "both filters",
+        "got": true,
+        "expected": true,
+        "ok": true
+      },
+      {
+        "what": "clear",
+        "got": 2,
+        "expected": 2,
+        "ok": true
+      }
+    ],
+    [
+      {
+        "what": "complete persisted",
+        "got": "Completed",
+        "expected": "Completed",
+        "ok": true
+      },
+      {
+        "what": "no duplicate edits",
+        "got": 2,
+        "expected": 2,
+        "ok": true
+      },
+      {
+        "what": "order total persisted",
+        "got": 11258,
+        "expected": 11258,
+        "ok": true
+      }
+    ]
+  ],
+  "errors": [],
+  "ui": {
+    "width": 390,
+    "scroll": 390,
+    "text": "Repair Shop Work Orders\nNew Work Order\nCustomer\nEquipment\nJob Description\nParts (USD)\nLabor Hours\nHourly Rate (USD)\nStatus\nReceived\nDiagnosing\nRepairing\nCompleted\nSave Order\nWork Orders\nSearch\nFilter by Status\nAll\nReceived\nDiagnosing\nRepairing\nCompleted\nKay\n\nEquipment: Drill\n\nDescription: New motor\n\nParts: $10.20 | Hours: 2.25 | Rate: $45.50\n\n$112.58\n\nCompleted\n\nEdit\nKay\n\nEquipment: Saw\n\nDescription: Cable\n\nParts: $1.23 | Hours: 0.5 | Rate: $3.33\n\n$2.90\n\nDiagnosing\n\nEdit"
+  }
+}

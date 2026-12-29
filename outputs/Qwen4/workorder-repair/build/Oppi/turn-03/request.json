@@ -1,0 +1,211 @@
+{
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are oppi, an autonomous coding agent working in a terminal. No one will answer questions: work until the task is fully done, verify the result, then reply with a short summary.\n\nTools: bash, read, edit, write.\n- bash: each call runs in a fresh shell in /tmp/task (cd does not carry over). A command is stopped after 45s unless you pass a larger timeout (seconds). Output over 3500 chars keeps its start and end; the full output is saved to a file.\n- Start servers and long jobs in the background: nohup CMD > /tmp/NAME.log 2>&1 & . They keep running after the call returns and after you finish.\n- read: view a file (offset/limit for long ones) or an image.\n- edit: exact-text replacements in one file; put several changes to a file in one call.\n- write: create or overwrite a file.\n\nUse the facts the task and its files give you (dates, versions, paths, data) over your own assumptions.\n\nWorking directory: /tmp/task"
+    },
+    {
+      "role": "user",
+      "content": "Repair both reported bugs in the existing offline work order app in your current directory. Work independently. Preserve all functionality, data format, validation, DOM contract and four files. No dependencies or network.\n1. A new order with $10 parts, 0.5 hours at $0.15 shows $10.07. It must show $10.08. For all valid inputs (nonnegative, up to two decimal places), round parts + hours times rate to the nearest cent, half up, for new and edited orders.\n2. Save a description of 110 consecutive X characters. At 390 CSS pixels the page expands horizontally. Keep the whole text visible and readable without horizontal overflow, including after reload. Preserve desktop layout.\nUse your tools to inspect and edit the app. The lab automatically tests changed files and submits on public success. Do not wait for help."
+    },
+    {
+      "role": "assistant",
+      "content": null,
+      "tool_calls": [
+        {
+          "id": "HUr5W5punqmOn4iC4DevqaVra4pDZ7eu",
+          "type": "function",
+          "function": {
+            "name": "bash",
+            "arguments": "{\"command\":\"find /tmp/task -type f | head -50 && echo --- && ls -la /tmp/task\"}"
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "content": "/tmp/task/style.css\n/tmp/task/README.md\n/tmp/task/index.html\n/tmp/task/app.js\n---\ntotal 20\ndrwxr-xr-x 2 node node  120 Dec 29 22:59 .\ndrwxrwxrwt 7 root root  140 Dec 29 22:59 ..\n-rw-r--r-- 1 node node 2528 Dec 29 22:59 README.md\n-rw-r--r-- 1 node node 7287 Dec 29 22:59 app.js\n-rw-r--r-- 1 node node 3372 Dec 29 22:59 index.html\n-rw-r--r-- 1 node node 3246 Dec 29 22:59 style.css",
+      "tool_call_id": "HUr5W5punqmOn4iC4DevqaVra4pDZ7eu"
+    },
+    {
+      "role": "assistant",
+      "content": null,
+      "tool_calls": [
+        {
+          "id": "3om9OkcrVxvEG5u9SRY5WY11obV1bjux",
+          "type": "function",
+          "function": {
+            "name": "read",
+            "arguments": "{\"path\":\"/tmp/task/README.md\"}"
+          }
+        },
+        {
+          "id": "ytcEtaiXzmTZZsjONCMaWciLerNi6v1D",
+          "type": "function",
+          "function": {
+            "name": "read",
+            "arguments": "{\"path\":\"/tmp/task/app.js\"}"
+          }
+        },
+        {
+          "id": "BUqYlfM3zFwOL8LpYancPjRj1zykZ22a",
+          "type": "function",
+          "function": {
+            "name": "read",
+            "arguments": "{\"path\":\"/tmp/task/index.html\"}"
+          }
+        },
+        {
+          "id": "z7056BICsq9iYmR6WsHNkjNuKlGs8Gyu",
+          "type": "function",
+          "function": {
+            "name": "read",
+            "arguments": "{\"path\":\"/tmp/task/style.css\"}"
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "content": "# Repair Shop Work Orders\n\nA polished, responsive single-page app for one repair shop clerk to create,\nedit, search and track work orders. Built with plain HTML, CSS and JavaScript —\nno dependencies, no network access.\n\n## Features\n\n- Create and edit work orders with customer, equipment, job description,\n  parts (USD), labor hours, hourly rate (USD) and status.\n- Statuses: Received → Diagnosing → Repairing → Completed (changed via editing).\n- Validation: text fields are trimmed and required; numbers must be finite,\n  nonnegative, with at most two decimals.\n- Total = parts + hours × rate, rounded to the nearest cent (half up),\n  shown in USD.\n- Orders persist in `localStorage` and survive reloads.\n- Search by customer or equipment substring (case-insensitive), combined\n  with a status filter.\n- Same-name customers are supported (each order is a separate record).\n- All user-entered text is rendered literally (no HTML injection).\n- No blocking dialogs; errors appear inline.\n- Responsive layout that fits 390px phones and 1280px desktops.\n\n## Files\n\n- `index.html` — page structure and form controls\n- `style.css` — styling and responsive layout\n- `app.js` — validation, persistence, rendering, search/filter\n- `README.md` — this file\n\n## Launch\n\nOpen `index.html` directly in any modern browser (double-click it, or use a\nlocal static server if you prefer):\n\n```\n# Option 1: just open the file\nopen index.html        # macOS\nxdg-open index.html    # Linux\n\n# Option 2: serve locally (any static server works)\npython3 -m http.server 8000\n# then visit http://localhost:8000/\n```\n\n## Test\n\n1. **Create**: fill Customer, Equipment, Description, Parts, Hours, Rate;\n   pick a Status; click **Save Order**. The order appears in the list with\n   its total (parts + hours × rate, rounded half-up to cents).\n2. **Validate**: try blank text fields or values like `1.234`, `-5`, `abc` —\n   an inline error appears and nothing is saved.\n3. **Edit**: click **Edit** on an order; the form loads that record. Change\n   the status (e.g. to Completed) and click **Update Order** — the order\n   updates in place and the form resets to create mode.\n4. **Persist**: reload the page; all orders, totals and statuses remain.\n5. **Search/Filter**: type a customer or equipment substring in Search\n   (case-insensitive) and combine with the Status filter (All + four\n   statuses).\n6. **Responsive**: resize the window (or use device emulation) at 390px and\n   1280px — the layout adapts without horizontal scrolling.",
+      "tool_call_id": "3om9OkcrVxvEG5u9SRY5WY11obV1bjux"
+    },
+    {
+      "role": "tool",
+      "content": "(function () {\n  'use strict';\n\n  var STORAGE_KEY = 'workOrders.v1';\n  var STATUSES = ['Received', 'Diagnosing', 'Repairing', 'Completed'];\n\n  var form = document.getElementById('order-form');\n  var customerEl = document.getElementById('customer');\n  var equipmentEl = document.getElementById('equipment');\n  var descriptionEl = document.getElementById('description');\n  var partsEl = document.getElementById('parts');\n  var hoursEl = document.getElementById('hours');\n  var rateEl = document.getElementById('rate');\n  var statusEl = document.getElementById('status');\n  var saveBtn = document.getElementById('save');\n  var cancelBtn = document.getElementById('cancel-edit');\n  var errorEl = document.getElementById('form-error');\n  var modeNote = document.getElementById('mode-note');\n  var searchEl = document.getElementById('search');\n  var filterEl = document.getElementById('filter');\n  var ordersEl = document.getElementById('orders');\n\n  var orders = load();\n  var editingId = null;\n\n  function load() {\n    try {\n      var raw = localStorage.getItem(STORAGE_KEY);\n      var data = raw ? JSON.parse(raw) : [];\n      return Array.isArray(data) ? data : [];\n    } catch (e) {\n      return [];\n    }\n  }\n\n  function persist() {\n    localStorage.setItem(STORAGE_KEY, JSON.stringify(orders));\n  }\n\n  function uid() {\n    return Date.now().toString(36) + Math.random().toString(36).slice(2, 8);\n  }\n\n  // Round to nearest cent, half up.\n  function roundCents(n) {\n    return Math.round((n + Number.EPSILON) * 100) / 100;\n  }\n\n  function computeTotal(parts, hours, rate) {\n    return roundCents(parts + hours * rate);\n  }\n\n  function formatUSD(n) {\n    return '$' + n.toFixed(2);\n  }\n\n  function parseMoney(value, label) {\n    var trimmed = String(value).trim();\n    if (trimmed === '') {\n      return { error: label + ' is required.' };\n    }\n    if (!/^\\d+(\\.\\d{1,2})?$/.test(trimmed)) {\n      return { error: label + ' must be a number with at most two decimals.' };\n    }\n    var n = Number(trimmed);\n    if (!isFinite(n) || n < 0) {\n      return { error: label + ' must be a finite nonnegative number.' };\n    }\n    return { value: n };\n  }\n\n  function showError(msg) {\n    errorEl.textContent = msg;\n    errorEl.hidden = false;\n  }\n\n  function clearError() {\n    errorEl.textContent = '';\n    errorEl.hidden = true;\n  }\n\n  function resetForm() {\n    form.reset();\n    statusEl.value = 'Received';\n    editingId = null;\n    saveBtn.textContent = 'Save Order';\n    cancelBtn.hidden = true;\n    modeNote.textContent = 'Creating a new order.';\n    clearError();\n  }\n\n  function loadIntoForm(order) {\n    editingId = order.id;\n    customerEl.value = order.customer;\n    equipmentEl.value = order.equipment;\n    descriptionEl.value = order.description;\n    partsEl.value = String(order.parts);\n    hoursEl.value = String(order.hours);\n    rateEl.value = String(order.rate);\n    statusEl.value = order.status;\n    saveBtn.textContent = 'Update Order';\n    cancelBtn.hidden = false;\n    modeNote.textContent = 'Editing order for ' + order.customer + '.';\n    clearError();\n    customerEl.focus();\n  }\n\n  function handleSubmit(event) {\n    event.preventDefault();\n    clearError();\n\n    var customer = customerEl.value.trim();\n    var equipment = equipmentEl.value.trim();\n    var description = descriptionEl.value.trim();\n\n    if (!customer) { showError('Customer is required.'); return; }\n    if (!equipment) { showError('Equipment is required.'); return; }\n    if (!description) { showError('Job description is required.'); return; }\n\n    var partsRes = parseMoney(partsEl.value, 'Parts');\n    if (partsRes.error) { showError(partsRes.error); return; }\n    var hoursRes = parseMoney(hoursEl.value, 'Labor hours');\n    if (hoursRes.error) { showError(hoursRes.error); return; }\n    var rateRes = parseMoney(rateEl.value, 'Hourly rate');\n    if (rateRes.error) { showError(rateRes.error); return; }\n\n    var status = statusEl.value;\n    if (STATUSES.indexOf(status) === -1) status = 'Received';\n\n    var record = {\n      id: editingId || uid(),\n      customer: customer,\n      equipment: equipment,\n      description: description,\n      parts: partsRes.value,\n      hours: hoursRes.value,\n      rate: rateRes.value,\n      status: status,\n      total: computeTotal(partsRes.value, hoursRes.value, rateRes.value)\n    };\n\n    if (editingId) {\n      var idx = orders.findIndex(function (o) { return o.id === editingId; });\n      if (idx !== -1) {\n        orders[idx] = record;\n      } else {\n        orders.push(record);\n      }\n    } else {\n      orders.push(record);\n    }\n\n    persist();\n    resetForm();\n    render();\n  }\n\n  function makeEl(tag, className, text) {\n    var el = document.createElement(tag);\n    if (className) el.className = className;\n    if (text !== undefined) el.textContent = text;\n    return el;\n  }\n\n  function renderOrder(order) {\n    var card = makeEl('article', 'order');\n\n    card.appendChild(makeEl('h3', null, order.customer));\n    card.appendChild(makeEl('p', 'meta', 'Equipment: ' + order.equipment));\n    card.appendChild(makeEl('p', 'desc', order.description));\n\n    var figures = makeEl('div', 'figures');\n    var partsSpan = makeEl('span');\n    partsSpan.appendChild(makeEl('strong', null, 'Parts'));\n    partsSpan.appendChild(document.createTextNode(formatUSD(order.parts)));\n    figures.appendChild(partsSpan);\n\n    var hoursSpan = makeEl('span');\n    hoursSpan.appendChild(makeEl('strong', null, 'Labor'));\n    hoursSpan.appendChild(document.createTextNode(order.hours + ' h @ ' + formatUSD(order.rate) + '/h'));\n    figures.appendChild(hoursSpan);\n\n    var totalSpan = makeEl('span');\n    totalSpan.appendChild(makeEl('strong', null, 'Total'));\n    var totalVal = makeEl('span', 'total', formatUSD(order.total));\n    totalSpan.appendChild(totalVal);\n    figures.appendChild(totalSpan);\n\n    card.appendChild(figures);\n\n    var stageWrap = makeEl('p', 'meta');\n    stageWrap.appendChild(makeEl('strong', null, 'Status: '));\n    stageWrap.appendChild(makeEl('span', 'stage', order.status));\n    card.appendChild(stageWrap);\n\n    var actions = makeEl('div', 'actions');\n    var editBtn = makeEl('button', 'edit', 'Edit');\n    editBtn.type = 'button';\n    editBtn.addEventListener('click', function () {\n      loadIntoForm(order);\n    });\n    actions.appendChild(editBtn);\n    card.appendChild(actions);\n\n    return card;\n  }\n\n  function render() {\n    var query = searchEl.value.trim().toLowerCase();\n    var filter = filterEl.value;\n\n    ordersEl.textContent = '';\n\n    var visible = orders.filter(function (o) {\n      var matchesQuery = !query ||\n        o.customer.toLowerCase().indexOf(query) !== -1 ||\n        o.equipment.toLowerCase().indexOf(query) !== -1;\n      var matchesFilter = filter === 'All' || o.status === filter;\n      return matchesQuery && matchesFilter;\n    });\n\n    if (visible.length === 0) {\n      ordersEl.appendChild(makeEl('p', 'empty', 'No orders match the current search or filter.'));\n      return;\n    }\n\n    visible.forEach(function (o) {\n      ordersEl.appendChild(renderOrder(o));\n    });\n  }\n\n  form.addEventListener('submit', handleSubmit);\n  cancelBtn.addEventListener('click', resetForm);\n  searchEl.addEventListener('input', render);\n  filterEl.addEventListener('change', render);\n\n  resetForm();\n  render();\n})();",
+      "tool_call_id": "ytcEtaiXzmTZZsjONCMaWciLerNi6v1D"
+    },
+    {
+      "role": "tool",
+      "content": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title>Repair Shop Work Orders</title>\n  <link rel=\"stylesheet\" href=\"style.css\">\n</head>\n<body>\n  <header>\n    <h1>Repair Shop Work Orders</h1>\n    <p class=\"subtitle\">Clerk console — create, edit and track repair jobs</p>\n  </header>\n\n  <main>\n    <section class=\"panel\" aria-labelledby=\"form-heading\">\n      <h2 id=\"form-heading\">Work Order Form</h2>\n      <p id=\"mode-note\" class=\"mode-note\">Creating a new order.</p>\n      <form id=\"order-form\" novalidate>\n        <div class=\"field\">\n          <label for=\"customer\">Customer</label>\n          <input type=\"text\" id=\"customer\" name=\"customer\" autocomplete=\"off\" required>\n        </div>\n        <div class=\"field\">\n          <label for=\"equipment\">Equipment</label>\n          <input type=\"text\" id=\"equipment\" name=\"equipment\" autocomplete=\"off\" required>\n        </div>\n        <div class=\"field\">\n          <label for=\"description\">Job Description</label>\n          <textarea id=\"description\" name=\"description\" rows=\"3\" required></textarea>\n        </div>\n        <div class=\"field-row\">\n          <div class=\"field\">\n            <label for=\"parts\">Parts (USD)</label>\n            <input type=\"text\" id=\"parts\" name=\"parts\" inputmode=\"decimal\" placeholder=\"0.00\" required>\n          </div>\n          <div class=\"field\">\n            <label for=\"hours\">Labor Hours</label>\n            <input type=\"text\" id=\"hours\" name=\"hours\" inputmode=\"decimal\" placeholder=\"0.00\" required>\n          </div>\n          <div class=\"field\">\n            <label for=\"rate\">Hourly Rate (USD)</label>\n            <input type=\"text\" id=\"rate\" name=\"rate\" inputmode=\"decimal\" placeholder=\"0.00\" required>\n          </div>\n        </div>\n        <div class=\"field\">\n          <label for=\"status\">Status</label>\n          <select id=\"status\" name=\"status\">\n            <option value=\"Received\" selected>Received</option>\n            <option value=\"Diagnosing\">Diagnosing</option>\n            <option value=\"Repairing\">Repairing</option>\n            <option value=\"Completed\">Completed</option>\n          </select>\n        </div>\n        <p id=\"form-error\" class=\"error\" role=\"alert\" hidden></p>\n        <div class=\"actions\">\n          <button type=\"submit\" id=\"save\">Save Order</button>\n          <button type=\"button\" id=\"cancel-edit\" hidden>Cancel Edit</button>\n        </div>\n      </form>\n    </section>\n\n    <section class=\"panel\" aria-labelledby=\"list-heading\">\n      <h2 id=\"list-heading\">Orders</h2>\n      <div class=\"toolbar\">\n        <div class=\"field\">\n          <label for=\"search\">Search</label>\n          <input type=\"search\" id=\"search\" name=\"search\" placeholder=\"Customer or equipment…\">\n        </div>\n        <div class=\"field\">\n          <label for=\"filter\">Status Filter</label>\n          <select id=\"filter\" name=\"filter\">\n            <option value=\"All\" selected>All</option>\n            <option value=\"Received\">Received</option>\n            <option value=\"Diagnosing\">Diagnosing</option>\n            <option value=\"Repairing\">Repairing</option>\n            <option value=\"Completed\">Completed</option>\n          </select>\n        </div>\n      </div>\n      <div id=\"orders\" aria-live=\"polite\"></div>\n    </section>\n  </main>\n\n  <script src=\"app.js\"></script>\n</body>\n</html>",
+      "tool_call_id": "BUqYlfM3zFwOL8LpYancPjRj1zykZ22a"
+    },
+    {
+      "role": "tool",
+      "content": ":root {\n  --bg: #f4f6fa;\n  --panel: #ffffff;\n  --ink: #1c2333;\n  --muted: #5b6478;\n  --line: #d8deea;\n  --accent: #2456c8;\n  --accent-dark: #1a3f96;\n  --danger: #b3261e;\n  --radius: 10px;\n}\n\n* { box-sizing: border-box; }\n\nbody {\n  margin: 0;\n  font-family: system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif;\n  background: var(--bg);\n  color: var(--ink);\n  line-height: 1.45;\n}\n\nheader {\n  background: var(--accent);\n  color: #fff;\n  padding: 1.25rem 1rem;\n  text-align: center;\n}\n\nheader h1 { margin: 0; font-size: 1.5rem; }\n.subtitle { margin: 0.25rem 0 0; opacity: 0.85; font-size: 0.95rem; }\n\nmain {\n  max-width: 1200px;\n  margin: 0 auto;\n  padding: 1rem;\n  display: grid;\n  gap: 1rem;\n}\n\n@media (min-width: 900px) {\n  main { grid-template-columns: 1fr 1.2fr; align-items: start; }\n}\n\n.panel {\n  background: var(--panel);\n  border: 1px solid var(--line);\n  border-radius: var(--radius);\n  padding: 1rem;\n}\n\n.panel h2 { margin: 0 0 0.5rem; font-size: 1.15rem; }\n\n.mode-note { margin: 0 0 0.75rem; color: var(--muted); font-size: 0.9rem; }\n\n.field { display: flex; flex-direction: column; margin-bottom: 0.75rem; }\n\n.field-row {\n  display: grid;\n  gap: 0 0.75rem;\n}\n\n@media (min-width: 480px) {\n  .field-row { grid-template-columns: repeat(3, 1fr); }\n}\n\nlabel {\n  font-weight: 600;\n  font-size: 0.85rem;\n  margin-bottom: 0.25rem;\n}\n\ninput, select, textarea {\n  font: inherit;\n  padding: 0.5rem;\n  border: 1px solid var(--line);\n  border-radius: 6px;\n  background: #fff;\n  color: var(--ink);\n  width: 100%;\n}\n\ninput:focus, select:focus, textarea:focus {\n  outline: 2px solid var(--accent);\n  outline-offset: 1px;\n  border-color: var(--accent);\n}\n\ntextarea { resize: vertical; }\n\n.actions { display: flex; gap: 0.5rem; flex-wrap: wrap; }\n\nbutton {\n  font: inherit;\n  font-weight: 600;\n  padding: 0.5rem 1rem;\n  border: none;\n  border-radius: 6px;\n  background: var(--accent);\n  color: #fff;\n  cursor: pointer;\n}\n\nbutton:hover { background: var(--accent-dark); }\nbutton:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }\n\n#cancel-edit { background: #6b7280; }\n#cancel-edit:hover { background: #4b5563; }\n\n.error {\n  color: var(--danger);\n  font-size: 0.9rem;\n  margin: 0 0 0.5rem;\n}\n\n.toolbar {\n  display: grid;\n  gap: 0 0.75rem;\n  margin-bottom: 0.75rem;\n}\n\n@media (min-width: 480px) {\n  .toolbar { grid-template-columns: 2fr 1fr; }\n}\n\n.order {\n  border: 1px solid var(--line);\n  border-radius: var(--radius);\n  padding: 0.75rem;\n  margin-bottom: 0.75rem;\n  background: #fbfcfe;\n}\n\n.order h3 { margin: 0 0 0.25rem; font-size: 1rem; }\n\n.order .meta {\n  color: var(--muted);\n  font-size: 0.85rem;\n  margin: 0.15rem 0;\n}\n\n.order .desc { margin: 0.35rem 0; white-space: pre-wrap; }\n\n.order .figures {\n  display: flex;\n  flex-wrap: wrap;\n  gap: 0.5rem 1.25rem;\n  font-size: 0.9rem;\n  margin: 0.35rem 0;\n}\n\n.order .figures span strong { display: block; font-size: 0.75rem; color: var(--muted); }\n\n.total { font-weight: 700; color: var(--accent-dark); }\n\n.stage {\n  display: inline-block;\n  font-size: 0.8rem;\n  font-weight: 600;\n  padding: 0.15rem 0.5rem;\n  border-radius: 999px;\n  background: #e6ecfb;\n  color: var(--accent-dark);\n}\n\n.order .actions { margin-top: 0.5rem; }\n\n.empty { color: var(--muted); font-style: italic; }",
+      "tool_call_id": "z7056BICsq9iYmR6WsHNkjNuKlGs8Gyu"
+    }
+  ],
+  "tools": [
+    {
+      "type": "function",
+      "function": {
+        "name": "read",
+        "description": "Read a text file (up to 2000 lines or 50KB per call; use offset/limit for more) or an image (jpg, png, gif, webp, bmp), which is returned with its path.",
+        "parameters": {
+          "type": "object",
+          "required": [
+            "path"
+          ],
+          "properties": {
+            "path": {
+              "type": "string",
+              "description": "Path to the file to read (relative or absolute)"
+            },
+            "offset": {
+              "type": "number",
+              "description": "Line number to start reading from (1-indexed)"
+            },
+            "limit": {
+              "type": "number",
+              "description": "Maximum number of lines to read"
+            }
+          }
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "bash",
+        "description": "Run a bash command in a fresh shell in the working directory and return its combined stdout and stderr. Stopped after 45s unless timeout is set; most background jobs (cmd > log 2>&1 &) keep running. Output over 3500 chars keeps the start and end, and the full output is saved to a file.",
+        "parameters": {
+          "type": "object",
+          "required": [
+            "command"
+          ],
+          "properties": {
+            "command": {
+              "type": "string",
+              "description": "Bash command to run"
+            },
+            "timeout": {
+              "type": "number",
+              "description": "Seconds before the command is stopped (default 45)"
+            }
+          }
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "edit",
+        "description": "Edit one file by exact text replacement. Each edits[].oldText must match exactly once in the original file (keep it small but unique); edits must not overlap. Put all changes to one file in a single call. The result shows the changed lines.",
+        "parameters": {
+          "type": "object",
+          "required": [
+            "path",
+            "edits"
+          ],
+          "properties": {
+            "path": {
+              "type": "string"
+            },
+            "edits": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "oldText",
+                  "newText"
+                ],
+                "properties": {
+                  "oldText": {
+                    "type": "string"
+                  },
+                  "newText": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "write",
+        "description": "Write content to a file. Creates the file if it doesn't exist, overwrites if it does. Automatically creates parent directories.",
+        "parameters": {
+          "type": "object",
+          "required": [
+            "path",
+            "content"
+          ],
+          "properties": {
+            "path": {
+              "type": "string",
+              "description": "Path to the file to write (relative or absolute)"
+            },
+            "content": {
+              "type": "string",
+              "description": "Content to write to the file"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "model": "qwen4-35b-a3b-ud-q3-k-xl",
+  "temperature": 0,
+  "seed": 42,
+  "max_tokens": 2350,
+  "cache_prompt": false,
+  "stream": false,
+  "chat_template_kwargs": {
+    "enable_thinking": false
+  }
+}

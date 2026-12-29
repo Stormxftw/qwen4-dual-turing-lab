@@ -1,0 +1,46 @@
+{
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "edit",
+              "arguments": "{\"path\":\"app.js\",\"edits\":[{\"oldText\": \"  function roundHalfUp(n) {\\n    return Math.round((n + Number.EPSILON) * 100) / 100;\\n  }\", \"newText\": \"  function roundHalfUp(n) {\\n    // Scale by 10000 to avoid floating point issues with 2-decimal inputs\\n    return Math.round(n * 10000) / 10000;\\n  }\"}, {\"oldText\": \"  function computeTotal(parts, hours, rate) {\\n    return roundHalfUp(parts + hours * rate);\\n  }\", \"newText\": \"  function computeTotal(parts, hours, rate) {\\n    // Compute in integer cents to avoid floating point errors\\n    const partsCents = Math.round(parts * 100);\\n    const hoursCents = Math.round(hours * 100);\\n    const rateCents = Math.round(rate * 100);\\n    // hours * rate in cents: (hoursCents * rateCents) / 100\\n    const laborCents = Math.round((hoursCents * rateCents) / 100);\\n    const totalCents = partsCents + laborCents;\\n    return totalCents / 100;\\n  }\"}]}"
+            },
+            "id": "qCRqwBdwCxPJptd7MHcEBIMelpKCu1x1"
+          }
+        ]
+      }
+    }
+  ],
+  "created": 1798585098,
+  "model": "qwen4-35b-a3b-ud-q3-k-xl",
+  "system_fingerprint": "b13743-7635c1fd4",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 329,
+    "prompt_tokens": 5398,
+    "total_tokens": 5727,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "id": "chatcmpl-YsRY2IElHFP7HkuTdgZQalbXoYiC71tK",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 5398,
+    "prompt_ms": 25031.975,
+    "prompt_per_token_ms": 4.6372684327528715,
+    "prompt_per_second": 215.64419107960921,
+    "predicted_n": 329,
+    "predicted_ms": 8549.618,
+    "predicted_per_token_ms": 26.06590853658537,
+    "predicted_per_second": 38.36428715294648
+  }
+}

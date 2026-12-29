@@ -1,0 +1,30 @@
+{
+  "results": [
+    [
+      {
+        "what": "invoice cents",
+        "got": 1007,
+        "expected": 1008,
+        "ok": false
+      },
+      {
+        "what": "description",
+        "got": true,
+        "expected": true,
+        "ok": true
+      },
+      {
+        "what": "mobile fits",
+        "got": false,
+        "expected": true,
+        "ok": false
+      }
+    ]
+  ],
+  "errors": [],
+  "ui": {
+    "width": 1063,
+    "scroll": 1063,
+    "text": "Repair Shop Work Orders\nNew Work Order\nCustomer\nEquipment\nJob Description\nParts (USD)\nLabor Hours\nHourly Rate (USD)\nStatus\nReceived\nDiagnosing\nRepairing\nCompleted\nSave Order\nWork Orders\nSearch\nFilter by Status\nAll\nReceived\nDiagnosing\nRepairing\nCompleted\nShop\n\nEquipment: Amp\n\nDescription: XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX\n\nParts: $10.00 | Hours: 0.5 | Rate: $0.15\n\n$10.07\n\nReceived\n\nEdit"
+  }
+}

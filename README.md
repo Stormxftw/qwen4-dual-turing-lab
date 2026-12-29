@@ -2,10 +2,11 @@
 
 Can quantization-aware expert placement improve heterogeneous CPU/GPU inference for dynamically quantized mixture-of-experts models on memory-constrained consumer hardware?
 
-This private research snapshot follows the Qwen4-35B-A3B UD-Q3_K_XL experiments from inference placement through autonomous coding on an RTX 2080 and RTX 2070 SUPER. Dates and times follow the lab machine. Each result belongs to the configuration recorded for that experiment.
+This research snapshot follows the Qwen4-35B-A3B UD-Q3_K_XL experiments from inference placement through autonomous coding on an RTX 2080 and RTX 2070 SUPER. Dates and times follow the lab machine. Each result belongs to the configuration recorded for that experiment.
 
 ## Start here
 
+- [Autonomous work order repair](outputs/Qwen4/workorder-repair/README.md). Both agents passed all 78 checks per width at 8K. Oppi retained a previously mispriced total until the order was saved again.
 - [Work order experiment](outputs/Qwen4/workorders/README.md) and [comparison](outputs/Qwen4/workorders/comparison.csv). Both agents built usable demos at 8K. Both missed the mobile width requirement and two supplemental currency cases.
 - [Qwen4 lab notebook](outputs/Qwen4/README.md), [Q4T-007 journal](outputs/Qwen4/Q4T-007/journal.md), [placement](outputs/Qwen4/tuned.py), [engine patches](work/engine) and [runtime experiments](outputs/Qwen4/engine).
 - [Protected drafts](outputs/Qwen4/trial07/README.md), [Oppi setup](outputs/Qwen4/oppi/README.md) and [prior comparisons](outputs/Qwen4/oppi/REPORT.md).

@@ -1,0 +1,2 @@
+Pi {'passed': 16, 'total': 18, 'failed': [{'what': 'invoice cents', 'got': 1007, 'expected': 1008, 'ok': False}, {'what': 'mobile fits', 'got': False, 'expected': True, 'ok': False}], 'errors': [], 'width': 1280, 'scroll': 1280, 'mobile_width': 1063}
+Oppi {'passed': 16, 'total': 18, 'failed': [{'what': 'invoice cents', 'got': 1007, 'expected': 1008, 'ok': False}, {'what': 'mobile fits', 'got': False, 'expected': True, 'ok': False}], 'errors': [], 'width': 1280, 'scroll': 1280, 'mobile_width': 1025}

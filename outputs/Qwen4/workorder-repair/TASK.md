@@ -1,0 +1,4 @@
+Repair both reported bugs in the existing offline work order app in your current directory. Work independently. Preserve all functionality, data format, validation, DOM contract and four files. No dependencies or network.
+1. A new order with $10 parts, 0.5 hours at $0.15 shows $10.07. It must show $10.08. For all valid inputs (nonnegative, up to two decimal places), round parts + hours times rate to the nearest cent, half up, for new and edited orders.
+2. Save a description of 110 consecutive X characters. At 390 CSS pixels the page expands horizontally. Keep the whole text visible and readable without horizontal overflow, including after reload. Preserve desktop layout.
+Use your tools to inspect and edit the app. The lab automatically tests changed files and submits on public success. Do not wait for help.

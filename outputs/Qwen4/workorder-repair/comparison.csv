@@ -1,0 +1,3 @@
+arm,stop,wall,turns,input,output,peak,prefill_s,decode_s,passes_1280,workflow_errors_1280,executed_1280,ok_1280,passes_390,workflow_errors_390,executed_390,ok_390,prices390,prices390_ok,prices390_skipped,layout390,layout390_ok,layout390_skipped,prices1280,prices1280_ok,prices1280_skipped,layout1280,layout1280_ok,layout1280_skipped
+Pi,automatic submission,139.953,4,14653,983,6346,81.796,26.113,48,0,48,True,48,0,48,True,26,True,0,4,True,0,26,True,0,4,True,0
+Oppi,automatic submission,109.984,3,8838,1126,7313,53.965,29.705,48,0,48,True,48,0,48,True,26,True,0,4,True,0,26,True,0,4,True,0

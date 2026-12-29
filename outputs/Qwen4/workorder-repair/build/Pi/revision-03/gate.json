@@ -1,0 +1,104 @@
+{
+  "results": [
+    [
+      {
+        "what": "empty",
+        "got": 0,
+        "expected": 0,
+        "ok": true
+      },
+      {
+        "what": "default",
+        "got": "Received",
+        "expected": "Received",
+        "ok": true
+      },
+      {
+        "what": "created",
+        "got": true,
+        "expected": true,
+        "ok": true
+      },
+      {
+        "what": "equipment and job",
+        "got": true,
+        "expected": true,
+        "ok": true
+      },
+      {
+        "what": "total cents",
+        "got": 7250,
+        "expected": 7250,
+        "ok": true
+      },
+      {
+        "what": "edit loaded",
+        "got": "Rae",
+        "expected": "Rae",
+        "ok": true
+      },
+      {
+        "what": "one after edit",
+        "got": 1,
+        "expected": 1,
+        "ok": true
+      },
+      {
+        "what": "recalculated",
+        "got": 7500,
+        "expected": 7500,
+        "ok": true
+      },
+      {
+        "what": "stage",
+        "got": "Diagnosing",
+        "expected": "Diagnosing",
+        "ok": true
+      }
+    ],
+    [
+      {
+        "what": "persisted",
+        "got": true,
+        "expected": true,
+        "ok": true
+      },
+      {
+        "what": "stage reload",
+        "got": "Diagnosing",
+        "expected": "Diagnosing",
+        "ok": true
+      },
+      {
+        "what": "cost reload",
+        "got": 7500,
+        "expected": 7500,
+        "ok": true
+      },
+      {
+        "what": "two records",
+        "got": 2,
+        "expected": 2,
+        "ok": true
+      },
+      {
+        "what": "search",
+        "got": true,
+        "expected": true,
+        "ok": true
+      },
+      {
+        "what": "filter",
+        "got": true,
+        "expected": true,
+        "ok": true
+      }
+    ]
+  ],
+  "errors": [],
+  "ui": {
+    "width": 1280,
+    "scroll": 1280,
+    "text": "Repair Shop Work Orders\nNew Work Order\nCustomer\nEquipment\nJob Description\nParts (USD)\nLabor Hours\nHourly Rate (USD)\nStatus\nReceived\nDiagnosing\nRepairing\nCompleted\nSave Order\nWork Orders\nSearch\nFilter by Status\nAll\nReceived\nDiagnosing\nRepairing\nCompleted\nLee\n\nEquipment: Mixer\n\nDescription: Noise\n\nParts: $0.00 | Hours: 1 | Rate: $20.00\n\n$20.00\n\nReceived\n\nEdit"
+  }
+}

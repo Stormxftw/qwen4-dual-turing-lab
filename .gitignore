@@ -11,3 +11,5 @@ node_modules/
 __pycache__/
 work/models/
 work/runtime/
+
+outputs/Qwen4/workorder-repair/build/*/server.log
