@@ -1,0 +1,36 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "REPLACE app.js 42 76\nfunction issueAllowed(available, units) {\n  return units <= available;\n}\n\n$('move').addEventListener('submit', event => {\n  event.preventDefault();\n  const code = $('sku').value;\n  const raw = $('qty').value.trim();\n  const units = Number(raw);\n  if (!/^[0-9]+$/.test(raw) || !Number.isSafeInteger(units) || units < 1) {\n    $('status').textContent = 'Enter a positive whole number.';\n    return;\n  }\n  const outgoing = $('action').value === 'issue';\n  const current = data.stock[code];\n  if (outgoing && !issueAllowed(current, units)) {\n    $('status').textContent = 'Insufficient stock.';\n    return;\n  }\n  const delta = outgoing ? -units : units;\n  if (!Number.isSafeInteger(current + delta)) {\n    $('status').textContent = 'Quantity too large.';\n    return;\n  }\n  data.stock[code] += delta;\n  data.entries.push({ code, delta });\n  $('qty').value = '';\n  commit('Movement recorded.');\n});\n\n$('undo').addEventListener('click', () => {\n  if (!data.entries.length) return;\n  const last = data.entries.pop();\n  data.stock[last.code] -= last.delta;\n  commit('Last movement undone.');\n});"
+      }
+    }
+  ],
+  "created": 1798549970,
+  "model": "qwen4-35b-a3b-ud-q3-k-xl",
+  "system_fingerprint": "b13743-7635c1fd4",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 315,
+    "prompt_tokens": 1873,
+    "total_tokens": 2188,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "id": "chatcmpl-NTxnlnUs7q2n2HFumpHerkXQyweTn0hW",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 1873,
+    "prompt_ms": 9142.237,
+    "prompt_per_token_ms": 4.881066203950881,
+    "prompt_per_second": 204.8732711698461,
+    "predicted_n": 315,
+    "predicted_ms": 11401.433,
+    "predicted_per_token_ms": 36.310296178343954,
+    "predicted_per_second": 27.540397772806273
+  }
+}

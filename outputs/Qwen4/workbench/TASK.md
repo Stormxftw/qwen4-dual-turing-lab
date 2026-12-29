@@ -1,0 +1,7 @@
+# Bench Repair | client brief
+
+Build a complete local web app for a one-person electronics repair shop from an empty folder. Use plain HTML, CSS and vanilla JS. No dependencies, external resources, or backend. Deliver index.html, style.css, app.js and a short README.md. Design a polished responsive workspace that fits 390px mobile and desktop.
+
+Staff must be able to add a ticket, edit it in place, change its status and delete it. Show customer, device, price in dollars with two decimals and status on every ticket. Require nonblank customer and device, and a valid nonnegative price (zero allowed). Default to Open. Start empty. Persist every mutation in localStorage. Include a live case-insensitive customer OR device substring search combined with a status filter. Show global job count and total quoted dollars across ALL jobs even when filtered. Use empty states. Treat customer input as plain text. Use labeled controls and keyboard-friendly buttons.
+
+Automation contract: form controls with IDs customer, device, price, status (select values Open, Ready, Collected), save (submit button). Toolbar IDs search and filter (select values All, Open, Ready, Collected). Summary IDs count (number only) and total (currency value). Every visible job has class ticket and contains buttons .edit and .delete. Editing fills the same form, Save updates the original. Render only matching tickets in the DOM.

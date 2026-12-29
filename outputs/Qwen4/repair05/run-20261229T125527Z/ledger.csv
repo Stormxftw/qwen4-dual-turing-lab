@@ -1,0 +1,6 @@
+turn,action,status,prompt,generated,combined,prefill_ms,decode_ms,elapsed,finish,browser
+turn-01,READ app.js,ok,1344,4,1348,16847.664,120.537,16.98399999999674,stop,10
+turn-02,REPLACE app.js 206 207,ok,3922,55,3977,19609.449,1367.956,25.5,stop,12
+turn-03,REPLACE app.js 14 21,rollback,1188,118,1306,7530.192,2909.543,14.203000000008615,stop,12
+turn-04,READ app.js 1 225,ok,1485,10,1495,6898.688,278.941,7.23399999999674,stop,12
+turn-05,REPLACE app.js 180 180,ok,3916,68,3984,17746.012,1597.265,23.25,stop,13

@@ -1,0 +1,46 @@
+{
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "write",
+              "arguments": "{\"content\":\"# Repair Shop Work Order App\\n\\nA single-page local work-order tracker for a repair shop clerk.\\n\\n## Features\\n\\n- Create and edit work orders with customer, equipment, description, parts cost, labor hours, hourly rate, and status.\\n- Statuses: Received, Diagnosing, Repairing, Completed.\\n- Automatic total calculation (parts + hours × rate), rounded half-up to the nearest cent.\\n- Search by customer or equipment (case-insensitive) combined with a status filter.\\n- Persists all data in localStorage across reloads.\\n- Responsive layout for 390px–1280px screens.\\n\\n## Launch\\n\\nOpen `index.html` in any modern browser. No server or dependencies required.\\n\\n```bash\\n# macOS\\nopen index.html\\n\\n# Linux\\nxdg-open index.html\\n\\n# Windows\\nstart index.html\\n```\\n\\n## Test\\n\\n1. Fill in the form fields and click **Save Order**.\\n2. Verify the order appears in the list with correct total.\\n3. Click **Edit** on an order, change fields, and click **Update Order**.\\n4. Use the search box and status filter to narrow results.\\n5. Reload the page to confirm persistence.\",\"path\":\"README.md\"}"
+            },
+            "id": "OthIRcIk0eQUMiMWS0NILSqQLMwUFwcv"
+          }
+        ]
+      }
+    }
+  ],
+  "created": 1798569986,
+  "model": "qwen4-35b-a3b-ud-q3-k-xl",
+  "system_fingerprint": "b13743-7635c1fd4",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 292,
+    "prompt_tokens": 5181,
+    "total_tokens": 5473,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "id": "chatcmpl-44ElrpLtvDgyrgDvGh6qCqGeDR4uzZD6",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 5181,
+    "prompt_ms": 20431.54,
+    "prompt_per_token_ms": 3.9435514379463426,
+    "prompt_per_second": 253.57853593023333,
+    "predicted_n": 292,
+    "predicted_ms": 6838.351,
+    "predicted_per_token_ms": 23.49948797250859,
+    "predicted_per_second": 42.55411867568659
+  }
+}

@@ -1,0 +1,40 @@
+2026-12-28T17:48:08.593413+00:00 P1
+Released the server working set once after model load.
+P1 warmup 15.094 32.792
+P1 fixed1 7.125 27.956
+P1 fixed2 7.203 27.62
+P1 lowerBound 3.437 33.286
+P1 unpack 8.235 29.882
+P1 retryIds 3.718 31.403
+P1 rotate 4.829 31.341
+P1 minCoins 5.234 31.082
+2026-12-28T17:49:14.605151+00:00 L1
+Released the server working set once after model load.
+L1 warmup 13.75 37.714
+L1 fixed1 6.297 31.664
+L1 fixed2 6.187 32.289
+L1 lowerBound 3.079 37.959
+L1 unpack 7.141 35.033
+L1 retryIds 3.344 35.765
+L1 rotate 4.453 33.474
+L1 minCoins 4.687 35.35
+2026-12-28T17:50:15.757330+00:00 L2
+Released the server working set once after model load.
+L2 warmup 13.375 38.64
+L2 fixed1 6.14 32.632
+L2 fixed2 6.391 31.177
+L2 minCoins 4.5 36.736
+L2 rotate 4.093 36.606
+L2 retryIds 3.359 35.566
+L2 unpack 7.11 35.178
+L2 lowerBound 3.265 35.777
+2026-12-28T17:51:14.585902+00:00 P2
+Released the server working set once after model load.
+P2 warmup 14.594 34.385
+P2 fixed1 7.14 27.912
+P2 fixed2 6.954 28.689
+P2 minCoins 5.078 31.653
+P2 rotate 4.719 31.964
+P2 retryIds 3.734 30.945
+P2 unpack 8.109 30.357
+P2 lowerBound 3.656 31.189

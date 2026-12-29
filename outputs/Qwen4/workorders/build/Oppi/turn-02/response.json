@@ -1,0 +1,46 @@
+{
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "write",
+              "arguments": "{\"content\":\":root {\\n  --bg: #f4f6fa;\\n  --panel: #ffffff;\\n  --ink: #1c2333;\\n  --muted: #5b6478;\\n  --line: #d8deea;\\n  --accent: #2456c8;\\n  --accent-dark: #1a3f96;\\n  --danger: #b3261e;\\n  --radius: 10px;\\n}\\n\\n* { box-sizing: border-box; }\\n\\nbody {\\n  margin: 0;\\n  font-family: system-ui, -apple-system, \\\"Segoe UI\\\", Roboto, sans-serif;\\n  background: var(--bg);\\n  color: var(--ink);\\n  line-height: 1.45;\\n}\\n\\nheader {\\n  background: var(--accent);\\n  color: #fff;\\n  padding: 1.25rem 1rem;\\n  text-align: center;\\n}\\n\\nheader h1 { margin: 0; font-size: 1.5rem; }\\n.subtitle { margin: 0.25rem 0 0; opacity: 0.85; font-size: 0.95rem; }\\n\\nmain {\\n  max-width: 1200px;\\n  margin: 0 auto;\\n  padding: 1rem;\\n  display: grid;\\n  gap: 1rem;\\n}\\n\\n@media (min-width: 900px) {\\n  main { grid-template-columns: 1fr 1.2fr; align-items: start; }\\n}\\n\\n.panel {\\n  background: var(--panel);\\n  border: 1px solid var(--line);\\n  border-radius: var(--radius);\\n  padding: 1rem;\\n}\\n\\n.panel h2 { margin: 0 0 0.5rem; font-size: 1.15rem; }\\n\\n.mode-note { margin: 0 0 0.75rem; color: var(--muted); font-size: 0.9rem; }\\n\\n.field { display: flex; flex-direction: column; margin-bottom: 0.75rem; }\\n\\n.field-row {\\n  display: grid;\\n  gap: 0 0.75rem;\\n}\\n\\n@media (min-width: 480px) {\\n  .field-row { grid-template-columns: repeat(3, 1fr); }\\n}\\n\\nlabel {\\n  font-weight: 600;\\n  font-size: 0.85rem;\\n  margin-bottom: 0.25rem;\\n}\\n\\ninput, select, textarea {\\n  font: inherit;\\n  padding: 0.5rem;\\n  border: 1px solid var(--line);\\n  border-radius: 6px;\\n  background: #fff;\\n  color: var(--ink);\\n  width: 100%;\\n}\\n\\ninput:focus, select:focus, textarea:focus {\\n  outline: 2px solid var(--accent);\\n  outline-offset: 1px;\\n  border-color: var(--accent);\\n}\\n\\ntextarea { resize: vertical; }\\n\\n.actions { display: flex; gap: 0.5rem; flex-wrap: wrap; }\\n\\nbutton {\\n  font: inherit;\\n  font-weight: 600;\\n  padding: 0.5rem 1rem;\\n  border: none;\\n  border-radius: 6px;\\n  background: var(--accent);\\n  color: #fff;\\n  cursor: pointer;\\n}\\n\\nbutton:hover { background: var(--accent-dark); }\\nbutton:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }\\n\\n#cancel-edit { background: #6b7280; }\\n#cancel-edit:hover { background: #4b5563; }\\n\\n.error {\\n  color: var(--danger);\\n  font-size: 0.9rem;\\n  margin: 0 0 0.5rem;\\n}\\n\\n.toolbar {\\n  display: grid;\\n  gap: 0 0.75rem;\\n  margin-bottom: 0.75rem;\\n}\\n\\n@media (min-width: 480px) {\\n  .toolbar { grid-template-columns: 2fr 1fr; }\\n}\\n\\n.order {\\n  border: 1px solid var(--line);\\n  border-radius: var(--radius);\\n  padding: 0.75rem;\\n  margin-bottom: 0.75rem;\\n  background: #fbfcfe;\\n}\\n\\n.order h3 { margin: 0 0 0.25rem; font-size: 1rem; }\\n\\n.order .meta {\\n  color: var(--muted);\\n  font-size: 0.85rem;\\n  margin: 0.15rem 0;\\n}\\n\\n.order .desc { margin: 0.35rem 0; white-space: pre-wrap; }\\n\\n.order .figures {\\n  display: flex;\\n  flex-wrap: wrap;\\n  gap: 0.5rem 1.25rem;\\n  font-size: 0.9rem;\\n  margin: 0.35rem 0;\\n}\\n\\n.order .figures span strong { display: block; font-size: 0.75rem; color: var(--muted); }\\n\\n.total { font-weight: 700; color: var(--accent-dark); }\\n\\n.stage {\\n  display: inline-block;\\n  font-size: 0.8rem;\\n  font-weight: 600;\\n  padding: 0.15rem 0.5rem;\\n  border-radius: 999px;\\n  background: #e6ecfb;\\n  color: var(--accent-dark);\\n}\\n\\n.order .actions { margin-top: 0.5rem; }\\n\\n.empty { color: var(--muted); font-style: italic; }\",\"path\":\"style.css\"}"
+            },
+            "id": "EAHutav9DIpSgPe9E6452NrdsDUKHRBZ"
+          }
+        ]
+      }
+    }
+  ],
+  "created": 1798570099,
+  "model": "qwen4-35b-a3b-ud-q3-k-xl",
+  "system_fingerprint": "b13743-7635c1fd4",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 1378,
+    "prompt_tokens": 2309,
+    "total_tokens": 3687,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "id": "chatcmpl-xBWkUrDORj6aOBKoyLEqK3YUR0ims0q8",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 2309,
+    "prompt_ms": 9290.787,
+    "prompt_per_token_ms": 4.023727587700304,
+    "prompt_per_second": 248.5257707447173,
+    "predicted_n": 1378,
+    "predicted_ms": 35987.314,
+    "predicted_per_token_ms": 26.134578068264343,
+    "predicted_per_second": 38.26348362648015
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "action": "REPLACE app.js 55 55",
+  "status": "stage",
+  "result": "Staged failed edit. Saved app.js, 231 lines. Tail: eset').addEventListener('click', function() {\n    if (confirm('Reset this trip? All data will be cleared.')) {\n      clearStorage();\n      state = null;\n      render();\n    }\n  });\n\n  render();\n})();\n",
+  "seconds": 12.172000000020489,
+  "utc": "2026-12-29T13:30:30.992440+00:00",
+  "hashes": {
+    "PLAN.md": "ed695e163fc984c843e43c2560d8a10b44954798d705835c2584147655d9edbd",
+    "index.html": "d76ffc5463ef16269e84e19a619ab4270e61ddf6fe1c15353f3e74b00946aff3",
+    "app.js": "a5c90b77ab38ab47b1bcd788ecf7fe5019d93e963d310434bd27e218c67bb534",
+    "style.css": "0b83b990c462b4b70883d9c8349bcb391542446b2ff04df3e4f21e8fc015eb52",
+    "README.md": "a291290277b00bc637035ce70a880a7075543e9c32f09768533b3719d164fe8d"
+  },
+  "working": {
+    "PLAN.md": "ed695e163fc984c843e43c2560d8a10b44954798d705835c2584147655d9edbd",
+    "index.html": "d76ffc5463ef16269e84e19a619ab4270e61ddf6fe1c15353f3e74b00946aff3",
+    "app.js": "56738ada1232bca281e5c82a04fd0958af5fbd85b952379b15965e0f3e0daf63",
+    "style.css": "0b83b990c462b4b70883d9c8349bcb391542446b2ff04df3e4f21e8fc015eb52",
+    "README.md": "a291290277b00bc637035ce70a880a7075543e9c32f09768533b3719d164fe8d"
+  },
+  "draft": true,
+  "browser": {
+    "passed": 1,
+    "total": 7,
+    "failed": [
+      {
+        "what": "three travelers",
+        "got": 0,
+        "expected": 3,
+        "ok": false
+      },
+      {
+        "what": "workflow error",
+        "got": "Error: Missing payer Ana",
+        "expected": "no errors",
+        "ok": false
+      },
+      {
+        "what": "restored expense",
+        "got": 0,
+        "expected": 1,
+        "ok": false
+      },
+      {
+        "what": "restored balances",
+        "got": [],
+        "expected": [
+          666,
+          -333,
+          -333
+        ],
+        "ok": false
+      },
+      {
+        "what": "workflow error",
+        "got": "Error: Missing button",
+        "expected": "no errors",
+        "ok": false
+      },
+      {
+        "what": "workflow error",
+        "got": "Error: Missing payer Lee",
+        "expected": "no errors",
+        "ok": false
+      }
+    ],
+    "errors": [
+      "SyntaxError: Identifier 'names' has already been declared",
+      "SyntaxError: Identifier 'names' has already been declared",
+      "SyntaxError: Identifier 'names' has already been declared",
+      "SyntaxError: Identifier 'names' has already been declared",
+      "SyntaxError: Identifier 'names' has already been declared"
+    ],
+    "width": 1280,
+    "scroll": 1280,
+    "mobile_width": 390
+  },
+  "idle": 0,
+  "repeats": 1
+}

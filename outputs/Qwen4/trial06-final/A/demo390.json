@@ -1,0 +1,62 @@
+{
+  "results": [
+    [
+      {
+        "what": "depleted",
+        "got": [
+          "16",
+          "0",
+          "13"
+        ],
+        "expected": [
+          "16",
+          "0",
+          "13"
+        ],
+        "ok": true
+      }
+    ],
+    [
+      {
+        "what": "reopened",
+        "got": [
+          "16",
+          "3",
+          "13"
+        ],
+        "expected": [
+          "16",
+          "3",
+          "13"
+        ],
+        "ok": true
+      },
+      {
+        "what": "saved",
+        "got": 3,
+        "expected": 3,
+        "ok": true
+      },
+      {
+        "what": "ledger",
+        "got": [
+          "Pads+3",
+          "Tape-1",
+          "Bolts+4"
+        ],
+        "expected": [
+          "Pads+3",
+          "Tape-1",
+          "Bolts+4"
+        ],
+        "ok": true
+      }
+    ]
+  ],
+  "errors": [],
+  "ui": {
+    "width": 390,
+    "scroll": 390,
+    "text": "\u25a5 \u00a0 BINWISE\nWorkshop \u00a0 / \u00a0 01\nSupply room\nBolts\n16\nTape\n3\nPads\n13\nMove stock\nItem\nBolts\nTape\nPads\nAction\nIssue\nReceive\nUnits\nRecord\nLast movement undone.\nMovement log\nUndo latest\nPads\n+3\nTape\n-1\nBolts\n+4\nLOCAL INVENTORY \u00a0 / \u00a0 Stored in this browser"
+  }
+}

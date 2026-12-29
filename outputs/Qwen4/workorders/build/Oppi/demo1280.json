@@ -1,0 +1,30 @@
+{
+  "results": [
+    [
+      {
+        "what": "orders",
+        "got": 2,
+        "expected": 2,
+        "ok": true
+      },
+      {
+        "what": "first cents",
+        "got": 10825,
+        "expected": 10825,
+        "ok": true
+      },
+      {
+        "what": "second cents",
+        "got": 14500,
+        "expected": 14500,
+        "ok": true
+      }
+    ]
+  ],
+  "errors": [],
+  "ui": {
+    "width": 1280,
+    "scroll": 1280,
+    "text": "Repair Shop Work Orders\n\nClerk console \u2014 create, edit and track repair jobs\n\nWork Order Form\n\nCreating a new order.\n\nCustomer\nEquipment\nJob Description\nParts (USD)\nLabor Hours\nHourly Rate (USD)\nStatus\nReceived\nDiagnosing\nRepairing\nCompleted\nSave Order\nOrders\nSearch\nStatus Filter\nAll\nReceived\nDiagnosing\nRepairing\nCompleted\nSam Rivera\n\nEquipment: Studio monitor\n\nReplace damaged terminal\n\nParts\n$18.25\nLabor\n1.5 h @ $60.00/h\nTotal\n$108.25\n\nStatus: Repairing\n\nEdit\nEmi Park\n\nEquipment: Turntable\n\nInspect motor\n\nParts\n$45.00\nLabor\n2 h @ $50.00/h\nTotal\n$145.00\n\nStatus: Diagnosing\n\nEdit"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "task": "Wayfare",
+  "stop": "automatic submission",
+  "turns": 15,
+  "drafts": 4,
+  "rescued": 0,
+  "diff_prompts": 4,
+  "diff_calls": 0,
+  "wall": 212.719,
+  "prompt": 27365,
+  "generated": 493,
+  "peak": 4049,
+  "prefill": 149.981,
+  "decode": 12.777,
+  "decode_rate": 38.59
+}

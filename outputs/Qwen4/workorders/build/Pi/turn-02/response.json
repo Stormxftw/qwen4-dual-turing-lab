@@ -1,0 +1,46 @@
+{
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "write",
+              "arguments": "{\"path\":\"style.css\",\"content\":\"* {\\n  box-sizing: border-box;\\n  margin: 0;\\n  padding: 0;\\n}\\n\\nbody {\\n  font-family: -apple-system, BlinkMacSystemFont, \\\"Segoe UI\\\", Roboto, sans-serif;\\n  background: #f5f5f5;\\n  color: #333;\\n  line-height: 1.5;\\n  padding: 1rem;\\n}\\n\\nheader {\\n  text-align: center;\\n  margin-bottom: 1.5rem;\\n}\\n\\nh1 {\\n  font-size: 1.5rem;\\n  color: #222;\\n}\\n\\nh2 {\\n  font-size: 1.2rem;\\n  margin-bottom: 0.75rem;\\n  color: #444;\\n}\\n\\nmain {\\n  max-width: 1280px;\\n  margin: 0 auto;\\n  display: grid;\\n  gap: 1.5rem;\\n}\\n\\n@media (min-width: 768px) {\\n  main {\\n    grid-template-columns: 1fr 1fr;\\n  }\\n}\\n\\n#form-section,\\n#list-section {\\n  background: #fff;\\n  border-radius: 8px;\\n  padding: 1rem;\\n  box-shadow: 0 1px 3px rgba(0,0,0,0.1);\\n}\\n\\nform {\\n  display: flex;\\n  flex-direction: column;\\n  gap: 0.5rem;\\n}\\n\\nlabel {\\n  font-weight: 600;\\n  font-size: 0.85rem;\\n  margin-top: 0.25rem;\\n}\\n\\ninput, textarea, select {\\n  padding: 0.5rem;\\n  border: 1px solid #ccc;\\n  border-radius: 4px;\\n  font-size: 0.95rem;\\n  width: 100%;\\n}\\n\\ntextarea {\\n  resize: vertical;\\n  min-height: 60px;\\n}\\n\\nbutton {\\n  padding: 0.6rem 1rem;\\n  border: none;\\n  border-radius: 4px;\\n  font-size: 0.95rem;\\n  cursor: pointer;\\n  margin-top: 0.5rem;\\n}\\n\\n#save {\\n  background: #2563eb;\\n  color: #fff;\\n}\\n\\n#save:hover {\\n  background: #1d4ed8;\\n}\\n\\n#cancel {\\n  background: #6b7280;\\n  color: #fff;\\n}\\n\\n#cancel:hover {\\n  background: #4b5563;\\n}\\n\\n#controls {\\n  display: flex;\\n  flex-wrap: wrap;\\n  gap: 0.5rem;\\n  align-items: center;\\n  margin-bottom: 1rem;\\n}\\n\\n#controls label {\\n  margin-top: 0;\\n  font-size: 0.8rem;\\n}\\n\\n#controls input,\\n#controls select {\\n  width: auto;\\n  flex: 1;\\n  min-width: 120px;\\n}\\n\\n.order {\\n  background: #f9fafb;\\n  border: 1px solid #e5e7eb;\\n  border-radius: 6px;\\n  padding: 0.75rem;\\n  margin-bottom: 0.75rem;\\n}\\n\\n.order h3 {\\n  font-size: 1rem;\\n  margin-bottom: 0.25rem;\\n}\\n\\n.order p {\\n  font-size: 0.85rem;\\n  margin: 0.15rem 0;\\n}\\n\\n.order .total {\\n  font-weight: 700;\\n  color: #166534;\\n}\\n\\n.order .stage {\\n  display: inline-block;\\n  background: #dbeafe;\\n  color: #1e40af;\\n  padding: 0.15rem 0.5rem;\\n  border-radius: 9999px;\\n  font-size: 0.75rem;\\n  font-weight: 600;\\n}\\n\\n.order button.edit {\\n  background: #f59e0b;\\n  color: #fff;\\n  padding: 0.3rem 0.7rem;\\n  font-size: 0.8rem;\\n  margin-top: 0.5rem;\\n}\\n\\n.order button.edit:hover {\\n  background: #d97706;\\n}\\n\\n@media (max-width: 390px) {\\n  body {\\n    padding: 0.5rem;\\n  }\\n  h1 {\\n    font-size: 1.2rem;\\n  }\\n  #controls {\\n    flex-direction: column;\\n    align-items: stretch;\\n  }\\n  #controls input,\\n  #controls select {\\n    width: 100%;\\n  }\\n}\"}"
+            },
+            "id": "y80y87Zg3YNxw8ppGc5h5VCG2bB3D4aB"
+          }
+        ]
+      }
+    }
+  ],
+  "created": 1798569903,
+  "model": "qwen4-35b-a3b-ud-q3-k-xl",
+  "system_fingerprint": "b13743-7635c1fd4",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 1171,
+    "prompt_tokens": 2485,
+    "total_tokens": 3656,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "id": "chatcmpl-Mf391XF40T045Isbue8I28RhufzfMGYK",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 2485,
+    "prompt_ms": 9993.999,
+    "prompt_per_token_ms": 4.021729979879275,
+    "prompt_per_second": 248.6492143935576,
+    "predicted_n": 1171,
+    "predicted_ms": 32300.742,
+    "predicted_per_token_ms": 27.607471794871792,
+    "predicted_per_second": 36.22207811820546
+  }
+}

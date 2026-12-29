@@ -1,0 +1,40 @@
+{
+  "action": "READ app.js 100 140",
+  "status": "ok",
+  "result": "100:       const desc = document.createElement('span');\n101:       desc.className = 'expense-desc';\n102:       desc.textContent = e.description;\n103:       const payer = document.createElement('span');\n104:       payer.className = 'expense-payer';\n105:       payer.textContent = e.payer;\n106:       const amt = document.createElement('span');\n107:       amt.className = 'expense-amount';\n108:       amt.textContent = formatMoney(e.cents);\n109:       const del = document.createElement('button');\n110:       del.className = 'delete';\n111:       del.textContent = 'Delete';\n112:       del.setAttribute('data-index', i);\n113:       del.addEventListener('click', function() {\n114:         state.expenses.splice(i, 1);\n115:         save(state);\n116:         render();\n117:       });\n118:       row.appendChild(desc);\n119:       row.appendChild(payer);\n120:       row.appendChild(amt);\n121:       row.appendChild(del);\n122:       expenseList.appendChild(row);\n123:     }\n124: \n125:     let totalCents = 0;\n126:     for (const e of state.expenses) totalCents += e.cents;\n127:     document.getElementById('total').textContent = formatMoney(totalCents);\n128: \n129:     const balances = computeBalances(state.names, state.expenses);\n130:     const balancesDiv = document.getElementById('balances');\n131:     balancesDiv.innerHTML = '';\n132:     for (const name of state.names) {\n133:       const row = document.createElement('div');\n134:       row.className = 'balance';\n135:       const nameSpan = document.createElement('span');\n136:       nameSpan.className = 'balance-name';\n137:       nameSpan.textContent = name;\n138:       const netSpan = document.createElement('span');\n139:       netSpan.className = 'net';\n140:       netSpan.textContent = formatMoney(balances[name]);",
+  "seconds": 8.53100000001723,
+  "utc": "2026-12-29T13:29:24.857002+00:00",
+  "hashes": {
+    "PLAN.md": "ed695e163fc984c843e43c2560d8a10b44954798d705835c2584147655d9edbd",
+    "index.html": "d76ffc5463ef16269e84e19a619ab4270e61ddf6fe1c15353f3e74b00946aff3",
+    "app.js": "56738ada1232bca281e5c82a04fd0958af5fbd85b952379b15965e0f3e0daf63",
+    "style.css": "0b83b990c462b4b70883d9c8349bcb391542446b2ff04df3e4f21e8fc015eb52",
+    "README.md": "a291290277b00bc637035ce70a880a7075543e9c32f09768533b3719d164fe8d"
+  },
+  "working": {
+    "PLAN.md": "ed695e163fc984c843e43c2560d8a10b44954798d705835c2584147655d9edbd",
+    "index.html": "d76ffc5463ef16269e84e19a619ab4270e61ddf6fe1c15353f3e74b00946aff3",
+    "app.js": "56738ada1232bca281e5c82a04fd0958af5fbd85b952379b15965e0f3e0daf63",
+    "style.css": "0b83b990c462b4b70883d9c8349bcb391542446b2ff04df3e4f21e8fc015eb52",
+    "README.md": "a291290277b00bc637035ce70a880a7075543e9c32f09768533b3719d164fe8d"
+  },
+  "draft": false,
+  "browser": {
+    "passed": 12,
+    "total": 13,
+    "failed": [
+      {
+        "what": "reject Q,,Z",
+        "got": 2,
+        "expected": 0,
+        "ok": false
+      }
+    ],
+    "errors": [],
+    "width": 1280,
+    "scroll": 1280,
+    "mobile_width": 390
+  },
+  "idle": 3,
+  "repeats": 1
+}

@@ -1,0 +1,36 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "PATCH app.js\n    const centsStr = match[2] || '0';\n    const paddedCents = centsStr.length === 1 ? centsStr + '0' : centsStr;\n    const cents = dollars * 100 + parseInt(paddedCents, 10);\n===\n    const centsStr = match[2] || '00';\n    const paddedCents = centsStr.length === 1 ? centsStr + '0' : centsStr;\n    const cents = dollars * 100 + parseInt(paddedCents, 10);"
+      }
+    }
+  ],
+  "created": 1798546446,
+  "model": "qwen4-35b-a3b-ud-q3-k-xl",
+  "system_fingerprint": "b13743-7635c1fd4",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 127,
+    "prompt_tokens": 3963,
+    "total_tokens": 4090,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "id": "chatcmpl-dljAtPryJHp76KdwwSU50r53zeyRk0r8",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 3963,
+    "prompt_ms": 17652.847,
+    "prompt_per_token_ms": 4.454415089578602,
+    "prompt_per_second": 224.49636594029278,
+    "predicted_n": 127,
+    "predicted_ms": 2934.08,
+    "predicted_per_token_ms": 23.286349206349207,
+    "predicted_per_second": 42.94361435271022
+  }
+}

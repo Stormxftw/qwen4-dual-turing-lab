@@ -1,0 +1,5 @@
+23 unique vectors, ordered routes 192 192
+24 unique vectors, ordered routes 192 192
+Native output bytes identical. 24 sampled BF16 products verified.
+1 median IQ3 and IQ4 281.02994791666663 135.32604166666667 max call us 6033.6
+2 median IQ3 and IQ4 272.41510416666665 130.48151041666665 max call us 1925.7

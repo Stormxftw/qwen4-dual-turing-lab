@@ -1,0 +1,46 @@
+{
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "write",
+              "arguments": "{\"content\":\"(function () {\\n  'use strict';\\n\\n  var STORAGE_KEY = 'workOrders.v1';\\n  var STATUSES = ['Received', 'Diagnosing', 'Repairing', 'Completed'];\\n\\n  var form = document.getElementById('order-form');\\n  var customerEl = document.getElementById('customer');\\n  var equipmentEl = document.getElementById('equipment');\\n  var descriptionEl = document.getElementById('description');\\n  var partsEl = document.getElementById('parts');\\n  var hoursEl = document.getElementById('hours');\\n  var rateEl = document.getElementById('rate');\\n  var statusEl = document.getElementById('status');\\n  var saveBtn = document.getElementById('save');\\n  var cancelBtn = document.getElementById('cancel-edit');\\n  var errorEl = document.getElementById('form-error');\\n  var modeNote = document.getElementById('mode-note');\\n  var searchEl = document.getElementById('search');\\n  var filterEl = document.getElementById('filter');\\n  var ordersEl = document.getElementById('orders');\\n\\n  var orders = load();\\n  var editingId = null;\\n\\n  function load() {\\n    try {\\n      var raw = localStorage.getItem(STORAGE_KEY);\\n      var data = raw ? JSON.parse(raw) : [];\\n      return Array.isArray(data) ? data : [];\\n    } catch (e) {\\n      return [];\\n    }\\n  }\\n\\n  function persist() {\\n    localStorage.setItem(STORAGE_KEY, JSON.stringify(orders));\\n  }\\n\\n  function uid() {\\n    return Date.now().toString(36) + Math.random().toString(36).slice(2, 8);\\n  }\\n\\n  // Round to nearest cent, half up.\\n  function roundCents(n) {\\n    return Math.round((n + Number.EPSILON) * 100) / 100;\\n  }\\n\\n  function computeTotal(parts, hours, rate) {\\n    return roundCents(parts + hours * rate);\\n  }\\n\\n  function formatUSD(n) {\\n    return '$' + n.toFixed(2);\\n  }\\n\\n  function parseMoney(value, label) {\\n    var trimmed = String(value).trim();\\n    if (trimmed === '') {\\n      return { error: label + ' is required.' };\\n    }\\n    if (!/^\\\\d+(\\\\.\\\\d{1,2})?$/.test(trimmed)) {\\n      return { error: label + ' must be a number with at most two decimals.' };\\n    }\\n    var n = Number(trimmed);\\n    if (!isFinite(n) || n < 0) {\\n      return { error: label + ' must be a finite nonnegative number.' };\\n    }\\n    return { value: n };\\n  }\\n\\n  function showError(msg) {\\n    errorEl.textContent = msg;\\n    errorEl.hidden = false;\\n  }\\n\\n  function clearError() {\\n    errorEl.textContent = '';\\n    errorEl.hidden = true;\\n  }\\n\\n  function resetForm() {\\n    form.reset();\\n    statusEl.value = 'Received';\\n    editingId = null;\\n    saveBtn.textContent = 'Save Order';\\n    cancelBtn.hidden = true;\\n    modeNote.textContent = 'Creating a new order.';\\n    clearError();\\n  }\\n\\n  function loadIntoForm(order) {\\n    editingId = order.id;\\n    customerEl.value = order.customer;\\n    equipmentEl.value = order.equipment;\\n    descriptionEl.value = order.description;\\n    partsEl.value = String(order.parts);\\n    hoursEl.value = String(order.hours);\\n    rateEl.value = String(order.rate);\\n    statusEl.value = order.status;\\n    saveBtn.textContent = 'Update Order';\\n    cancelBtn.hidden = false;\\n    modeNote.textContent = 'Editing order for ' + order.customer + '.';\\n    clearError();\\n    customerEl.focus();\\n  }\\n\\n  function handleSubmit(event) {\\n    event.preventDefault();\\n    clearError();\\n\\n    var customer = customerEl.value.trim();\\n    var equipment = equipmentEl.value.trim();\\n    var description = descriptionEl.value.trim();\\n\\n    if (!customer) { showError('Customer is required.'); return; }\\n    if (!equipment) { showError('Equipment is required.'); return; }\\n    if (!description) { showError('Job description is required.'); return; }\\n\\n    var partsRes = parseMoney(partsEl.value, 'Parts');\\n    if (partsRes.error) { showError(partsRes.error); return; }\\n    var hoursRes = parseMoney(hoursEl.value, 'Labor hours');\\n    if (hoursRes.error) { showError(hoursRes.error); return; }\\n    var rateRes = parseMoney(rateEl.value, 'Hourly rate');\\n    if (rateRes.error) { showError(rateRes.error); return; }\\n\\n    var status = statusEl.value;\\n    if (STATUSES.indexOf(status) === -1) status = 'Received';\\n\\n    var record = {\\n      id: editingId || uid(),\\n      customer: customer,\\n      equipment: equipment,\\n      description: description,\\n      parts: partsRes.value,\\n      hours: hoursRes.value,\\n      rate: rateRes.value,\\n      status: status,\\n      total: computeTotal(partsRes.value, hoursRes.value, rateRes.value)\\n    };\\n\\n    if (editingId) {\\n      var idx = orders.findIndex(function (o) { return o.id === editingId; });\\n      if (idx !== -1) {\\n        orders[idx] = record;\\n      } else {\\n        orders.push(record);\\n      }\\n    } else {\\n      orders.push(record);\\n    }\\n\\n    persist();\\n    resetForm();\\n    render();\\n  }\\n\\n  function makeEl(tag, className, text) {\\n    var el = document.createElement(tag);\\n    if (className) el.className = className;\\n    if (text !== undefined) el.textContent = text;\\n    return el;\\n  }\\n\\n  function renderOrder(order) {\\n    var card = makeEl('article', 'order');\\n\\n    card.appendChild(makeEl('h3', null, order.customer));\\n    card.appendChild(makeEl('p', 'meta', 'Equipment: ' + order.equipment));\\n    card.appendChild(makeEl('p', 'desc', order.description));\\n\\n    var figures = makeEl('div', 'figures');\\n    var partsSpan = makeEl('span');\\n    partsSpan.appendChild(makeEl('strong', null, 'Parts'));\\n    partsSpan.appendChild(document.createTextNode(formatUSD(order.parts)));\\n    figures.appendChild(partsSpan);\\n\\n    var hoursSpan = makeEl('span');\\n    hoursSpan.appendChild(makeEl('strong', null, 'Labor'));\\n    hoursSpan.appendChild(document.createTextNode(order.hours + ' h @ ' + formatUSD(order.rate) + '/h'));\\n    figures.appendChild(hoursSpan);\\n\\n    var totalSpan = makeEl('span');\\n    totalSpan.appendChild(makeEl('strong', null, 'Total'));\\n    var totalVal = makeEl('span', 'total', formatUSD(order.total));\\n    totalSpan.appendChild(totalVal);\\n    figures.appendChild(totalSpan);\\n\\n    card.appendChild(figures);\\n\\n    var stageWrap = makeEl('p', 'meta');\\n    stageWrap.appendChild(makeEl('strong', null, 'Status: '));\\n    stageWrap.appendChild(makeEl('span', 'stage', order.status));\\n    card.appendChild(stageWrap);\\n\\n    var actions = makeEl('div', 'actions');\\n    var editBtn = makeEl('button', 'edit', 'Edit');\\n    editBtn.type = 'button';\\n    editBtn.addEventListener('click', function () {\\n      loadIntoForm(order);\\n    });\\n    actions.appendChild(editBtn);\\n    card.appendChild(actions);\\n\\n    return card;\\n  }\\n\\n  function render() {\\n    var query = searchEl.value.trim().toLowerCase();\\n    var filter = filterEl.value;\\n\\n    ordersEl.textContent = '';\\n\\n    var visible = orders.filter(function (o) {\\n      var matchesQuery = !query ||\\n        o.customer.toLowerCase().indexOf(query) !== -1 ||\\n        o.equipment.toLowerCase().indexOf(query) !== -1;\\n      var matchesFilter = filter === 'All' || o.status === filter;\\n      return matchesQuery && matchesFilter;\\n    });\\n\\n    if (visible.length === 0) {\\n      ordersEl.appendChild(makeEl('p', 'empty', 'No orders match the current search or filter.'));\\n      return;\\n    }\\n\\n    visible.forEach(function (o) {\\n      ordersEl.appendChild(renderOrder(o));\\n    });\\n  }\\n\\n  form.addEventListener('submit', handleSubmit);\\n  cancelBtn.addEventListener('click', resetForm);\\n  searchEl.addEventListener('input', render);\\n  filterEl.addEventListener('change', render);\\n\\n  resetForm();\\n  render();\\n})();\",\"path\":\"app.js\"}"
+            },
+            "id": "ZEb7uS0cIo8xxUEFTJ6dlhl41d9G62JF"
+          }
+        ]
+      }
+    }
+  ],
+  "created": 1798570168,
+  "model": "qwen4-35b-a3b-ud-q3-k-xl",
+  "system_fingerprint": "b13743-7635c1fd4",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 1942,
+    "prompt_tokens": 3716,
+    "total_tokens": 5658,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "id": "chatcmpl-ZpGwFQdxVXZHspralpRFZ4JHTd4Ex71D",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 3716,
+    "prompt_ms": 14270.062,
+    "prompt_per_token_ms": 3.8401673842841766,
+    "prompt_per_second": 260.40531568818693,
+    "predicted_n": 1942,
+    "predicted_ms": 55066.214,
+    "predicted_per_token_ms": 28.37002266872746,
+    "predicted_per_second": 35.24847377377352
+  }
+}

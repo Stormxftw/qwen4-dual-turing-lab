@@ -1,0 +1,25 @@
+{
+  "utc": "2026-12-28T17:38:03.559319+00:00",
+  "order": [
+    "A1",
+    "E1",
+    "E2",
+    "A2"
+  ],
+  "sha256": {
+    "protocol.md": "7931b7a8855a02b81587498c45ab1b63056a6fd6d639795cd3ce4c670aab8203",
+    "cases.py": "ea089f2e25aee2b0eea144ee94b9310b25610847d04424fdf39ca252c3033fc6",
+    "run.py": "d9466774d3fa9d091d936fb922fb422ddfeffaabb1295e726bb7bc76bcb8d323",
+    "baseline.py": "84590da68687d1623af9e29c4ad3ffb44805360e256b56aac447eaa6f466d65a",
+    "experiment.py": "9da98fc8bee6dcd1d97d08433f36309d0012116bb0ba073a4e2ecac8b5b2769f",
+    "tuned.py": "dee2626c433b165065c8f2e19dec0f383cf4400d46128e185a550f228b25314a",
+    "Arete-Baseline.py": "9931686a0fa8b33fd0cc5dda97514175c0af83fe508095a20c0c23b947ff1b9f",
+    "llama-server.exe": "6f7b1781e8ebcdfe3ad5af937edae9f8852396d8edb8f61bb6fdfd4742f90e79",
+    "qwen-assets.json": "a3cef99f243d533cb2bbb2cfaa4c0280e987dc88fc0e47faf775bb4addbd3656",
+    "request.json": "fcfce063b4a793fed9b4e980d315e12ced027896bbb4deadabea1fd50f1236ab"
+  },
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.5 (tags/v3.12.5:ff3bc82, Aug  6 2024, 20:45:27) [MSC v.1940 64 bit (AMD64)]",
+  "gpu": "name, pci.bus_id, driver_version\nNVIDIA GeForce RTX 2070 SUPER, 00000000:01:00.0, 621.01\nNVIDIA GeForce RTX 2080, 00000000:03:00.0, 621.01\n",
+  "docker": "sha256:dc26ae92c9fb15cf6b1d63e20f0944b2efe0f115b20e00be48fb23fceb061c54"
+}

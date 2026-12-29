@@ -1,0 +1,5 @@
+turn,action,status,diff_in_prompt,draft_after,protected,input,output,combined,prefill_ms,decode_ms,turn_seconds,same_prior_request,same_prior_reply
+turn-01,READ app.js,ok,False,False,10,1102,4,1106,15934.697,113.153,16.04700000002049,True,True
+turn-02,REPLACE app.js 42 76,stage,False,True,10,1836,315,2151,9780.206,8273.8,22.51600000000326,True,True
+turn-03,READ app.js 68 80,ok,True,True,10,1404,10,1414,7162.943,252.6,7.5,False,False
+turn-04,REPLACE app.js 78 78,promote,True,False,13,1461,14,1475,7309.996,347.598,11.48399999999674,False,False

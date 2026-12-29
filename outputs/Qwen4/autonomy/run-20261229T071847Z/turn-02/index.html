@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wayfare — Shared Trip Expenses</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>Wayfare</h1>
+    <p class="subtitle">Shared trip expenses, settled simply.</p>
+  </header>
+
+  <section id="setup-section" class="card">
+    <h2>Start a Trip</h2>
+    <label for="names">Traveler names (comma-separated)</label>
+    <input type="text" id="names" placeholder="e.g. Alice, Bob, Charlie">
+    <button id="start">Start Trip</button>
+  </section>
+
+  <section id="trip-section" class="card" style="display:none;">
+    <h2>Add Expense</h2>
+    <label for="description">Description</label>
+    <input type="text" id="description" placeholder="e.g. Dinner">
+    <label for="payer">Paid by</label>
+    <select id="payer"></select>
+    <label for="amount">Amount (USD)</label>
+    <input type="text" id="amount" placeholder="e.g. 45.50">
+    <button id="add">Add Expense</button>
+    <button id="reset">Reset Trip</button>
+
+    <h2>Expenses</h2>
+    <div id="expense-list"></div>
+
+    <h2>Summary</h2>
+    <p>Total: <span id="total">$0.00</span></p>
+    <div id="balances"></div>
+
+    <h2>Settlement</h2>
+    <div id="transfers"></div>
+  </section>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

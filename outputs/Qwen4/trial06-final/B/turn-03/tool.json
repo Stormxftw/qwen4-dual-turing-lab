@@ -1,0 +1,60 @@
+{
+  "action": "REPLACE app.js 42 76",
+  "status": "rollback",
+  "result": "Automatic rollback. Previous files and line numbers restored. Lost checks: ['public/empty disabled', 'public/initial', 'public/invalid excluded', 'public/oversell', 'public/receipt', 'public/reload history', 'public/reload stock', 'public/reverse receipt', 'public/signed log', 'undo/history restored', 'browser error']. Rejected revision diagnostics: {'passed': 0, 'total': 4, 'failed': [{'what': 'workflow error', 'got': \"TypeError: Cannot read properties of null (reading 'innerText')\", 'expected': 'none', 'ok': False}, {'what': 'workflow error', 'got': \"TypeError: Cannot read properties of null (reading 'innerText')\", 'expected': 'none', 'ok': False}, {'what': 'workflow error', 'got': \"TypeError: Cannot read properties of null (reading 'innerText')\", 'expected': 'none', 'ok': False}, {'what': 'workflow error', 'got': \"TypeError: Cannot read properties of null (reading 'innerText')\", 'expected': 'none', 'ok': False}], 'errors': [\"SyntaxError: Unexpected token '}'\", \"SyntaxError: Unexpected token '}'\", \"SyntaxError: Unexpected token '}'\", \"SyntaxError: Unexpected token '}'\", \"SyntaxError: Unexpected token '}'\"], 'width': 1280, 'scroll': 1280, 'mobile_width': 390}",
+  "seconds": 20.0,
+  "utc": "2026-12-29T13:12:23.963729+00:00",
+  "hashes": {
+    "app.js": "c86038de542c645c52515fa9be8e340c7909cbdbc889b496f5ff6caaa86fae33",
+    "index.html": "0cb3e5c5dcd12a2e12a768aa9b554aebdb39ff6edd3c9f18c939c4e031442727",
+    "README.md": "a912baf76b41b4f5daba2a03844ffe396db93aade21a8b8f1726e70a2f8687bc",
+    "style.css": "d18795a223194bfd15d7f8fa1734238a60578eb0124a919140c7762cd985f66f"
+  },
+  "browser": {
+    "passed": 10,
+    "total": 13,
+    "failed": [
+      {
+        "what": "exact quantity",
+        "got": [
+          "12",
+          "4",
+          "10"
+        ],
+        "expected": [
+          "12",
+          "0",
+          "10"
+        ],
+        "ok": false
+      },
+      {
+        "what": "depletion logged",
+        "got": [],
+        "expected": [
+          "Tape-4"
+        ],
+        "ok": false
+      },
+      {
+        "what": "reverse issue",
+        "got": [
+          "6",
+          "4",
+          "10"
+        ],
+        "expected": [
+          "12",
+          "4",
+          "10"
+        ],
+        "ok": false
+      }
+    ],
+    "errors": [],
+    "width": 1280,
+    "scroll": 1280
+  },
+  "idle": 3,
+  "repeats": 1
+}

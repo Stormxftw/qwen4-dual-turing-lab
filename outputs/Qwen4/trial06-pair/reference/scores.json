@@ -1,0 +1,98 @@
+{
+  "1280gate": {
+    "expected": 13,
+    "ok": true,
+    "report": {
+      "passed": 13,
+      "total": 13,
+      "failed": [],
+      "errors": [],
+      "width": 1280,
+      "scroll": 1280
+    }
+  },
+  "1280mixed": {
+    "expected": 11,
+    "ok": true,
+    "report": {
+      "passed": 11,
+      "total": 11,
+      "failed": [],
+      "errors": [],
+      "width": 1280,
+      "scroll": 1280
+    }
+  },
+  "1280edge": {
+    "expected": 8,
+    "ok": true,
+    "report": {
+      "passed": 8,
+      "total": 8,
+      "failed": [],
+      "errors": [],
+      "width": 1280,
+      "scroll": 1280
+    }
+  },
+  "1280invalid": {
+    "expected": 5,
+    "ok": true,
+    "report": {
+      "passed": 5,
+      "total": 5,
+      "failed": [],
+      "errors": [],
+      "width": 1280,
+      "scroll": 1280
+    }
+  },
+  "390gate": {
+    "expected": 13,
+    "ok": true,
+    "report": {
+      "passed": 13,
+      "total": 13,
+      "failed": [],
+      "errors": [],
+      "width": 390,
+      "scroll": 390
+    }
+  },
+  "390mixed": {
+    "expected": 11,
+    "ok": true,
+    "report": {
+      "passed": 11,
+      "total": 11,
+      "failed": [],
+      "errors": [],
+      "width": 390,
+      "scroll": 390
+    }
+  },
+  "390edge": {
+    "expected": 8,
+    "ok": true,
+    "report": {
+      "passed": 8,
+      "total": 8,
+      "failed": [],
+      "errors": [],
+      "width": 390,
+      "scroll": 390
+    }
+  },
+  "390invalid": {
+    "expected": 5,
+    "ok": true,
+    "report": {
+      "passed": 5,
+      "total": 5,
+      "failed": [],
+      "errors": [],
+      "width": 390,
+      "scroll": 390
+    }
+  }
+}

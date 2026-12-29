@@ -1,0 +1,45 @@
+--- a/ggml/src/ggml-backend.cpp
++++ b/ggml/src/ggml-backend.cpp
+@@ -2378,12 +2378,15 @@
+     struct ggml_backend_sched_split * splits = sched->splits;
+ 
+     int prev_backend_id = -1;
++    int64_t input_us = 0, cpu_us = 0, enqueue_us = 0;
++    int cpu_count = 0;
+ 
+     for (int split_id = 0; split_id < sched->n_splits; split_id++) {
+         struct ggml_backend_sched_split * split = &splits[split_id];
+         int split_backend_id = split->backend_id;
+         ggml_backend_t split_backend = sched->backends[split_backend_id];
+ 
++        const int64_t start_us = ggml_time_us();
+         // ensure the previous split's async work has completed before we start
+         // this split, the allocator may have reused buffer regions across splits
+         if (split->n_inputs == 0 && prev_backend_id >= 0 && prev_backend_id != split_backend_id) {
+@@ -2417,8 +2420,17 @@
+             }
+         }
+ 
++        const int64_t t = ggml_time_us();
++        input_us += t - start_us;
+         if (!sched->callback_eval) {
+             enum ggml_status ec = ggml_backend_graph_compute_async(split_backend, &split->graph);
++            const int64_t elapsed = ggml_time_us() - t;
++            if (ggml_backend_dev_type(ggml_backend_get_device(split_backend)) == GGML_BACKEND_DEVICE_TYPE_CPU) {
++                cpu_us += elapsed;
++                cpu_count++;
++            } else {
++                enqueue_us += elapsed;
++            }
+             if (ec != GGML_STATUS_SUCCESS) {
+                 return ec;
+             }
+@@ -2463,6 +2475,8 @@
+ 
+         prev_backend_id = split_backend_id;
+     }
++    fprintf(stderr, "QPROFILE %d %d %lld %lld %lld\n", sched->n_splits, cpu_count,
++        (long long) input_us, (long long) cpu_us, (long long) enqueue_us);
+ 
+     return GGML_STATUS_SUCCESS;
+ }

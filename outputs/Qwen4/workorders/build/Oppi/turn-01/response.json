@@ -1,0 +1,46 @@
+{
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "write",
+              "arguments": "{\"path\":\"index.html\",\"content\":\"<!DOCTYPE html>\\n<html lang=\\\"en\\\">\\n<head>\\n  <meta charset=\\\"UTF-8\\\">\\n  <meta name=\\\"viewport\\\" content=\\\"width=device-width, initial-scale=1.0\\\">\\n  <title>Repair Shop Work Orders</title>\\n  <link rel=\\\"stylesheet\\\" href=\\\"style.css\\\">\\n</head>\\n<body>\\n  <header>\\n    <h1>Repair Shop Work Orders</h1>\\n    <p class=\\\"subtitle\\\">Clerk console — create, edit and track repair jobs</p>\\n  </header>\\n\\n  <main>\\n    <section class=\\\"panel\\\" aria-labelledby=\\\"form-heading\\\">\\n      <h2 id=\\\"form-heading\\\">Work Order Form</h2>\\n      <p id=\\\"mode-note\\\" class=\\\"mode-note\\\">Creating a new order.</p>\\n      <form id=\\\"order-form\\\" novalidate>\\n        <div class=\\\"field\\\">\\n          <label for=\\\"customer\\\">Customer</label>\\n          <input type=\\\"text\\\" id=\\\"customer\\\" name=\\\"customer\\\" autocomplete=\\\"off\\\" required>\\n        </div>\\n        <div class=\\\"field\\\">\\n          <label for=\\\"equipment\\\">Equipment</label>\\n          <input type=\\\"text\\\" id=\\\"equipment\\\" name=\\\"equipment\\\" autocomplete=\\\"off\\\" required>\\n        </div>\\n        <div class=\\\"field\\\">\\n          <label for=\\\"description\\\">Job Description</label>\\n          <textarea id=\\\"description\\\" name=\\\"description\\\" rows=\\\"3\\\" required></textarea>\\n        </div>\\n        <div class=\\\"field-row\\\">\\n          <div class=\\\"field\\\">\\n            <label for=\\\"parts\\\">Parts (USD)</label>\\n            <input type=\\\"text\\\" id=\\\"parts\\\" name=\\\"parts\\\" inputmode=\\\"decimal\\\" placeholder=\\\"0.00\\\" required>\\n          </div>\\n          <div class=\\\"field\\\">\\n            <label for=\\\"hours\\\">Labor Hours</label>\\n            <input type=\\\"text\\\" id=\\\"hours\\\" name=\\\"hours\\\" inputmode=\\\"decimal\\\" placeholder=\\\"0.00\\\" required>\\n          </div>\\n          <div class=\\\"field\\\">\\n            <label for=\\\"rate\\\">Hourly Rate (USD)</label>\\n            <input type=\\\"text\\\" id=\\\"rate\\\" name=\\\"rate\\\" inputmode=\\\"decimal\\\" placeholder=\\\"0.00\\\" required>\\n          </div>\\n        </div>\\n        <div class=\\\"field\\\">\\n          <label for=\\\"status\\\">Status</label>\\n          <select id=\\\"status\\\" name=\\\"status\\\">\\n            <option value=\\\"Received\\\" selected>Received</option>\\n            <option value=\\\"Diagnosing\\\">Diagnosing</option>\\n            <option value=\\\"Repairing\\\">Repairing</option>\\n            <option value=\\\"Completed\\\">Completed</option>\\n          </select>\\n        </div>\\n        <p id=\\\"form-error\\\" class=\\\"error\\\" role=\\\"alert\\\" hidden></p>\\n        <div class=\\\"actions\\\">\\n          <button type=\\\"submit\\\" id=\\\"save\\\">Save Order</button>\\n          <button type=\\\"button\\\" id=\\\"cancel-edit\\\" hidden>Cancel Edit</button>\\n        </div>\\n      </form>\\n    </section>\\n\\n    <section class=\\\"panel\\\" aria-labelledby=\\\"list-heading\\\">\\n      <h2 id=\\\"list-heading\\\">Orders</h2>\\n      <div class=\\\"toolbar\\\">\\n        <div class=\\\"field\\\">\\n          <label for=\\\"search\\\">Search</label>\\n          <input type=\\\"search\\\" id=\\\"search\\\" name=\\\"search\\\" placeholder=\\\"Customer or equipment…\\\">\\n        </div>\\n        <div class=\\\"field\\\">\\n          <label for=\\\"filter\\\">Status Filter</label>\\n          <select id=\\\"filter\\\" name=\\\"filter\\\">\\n            <option value=\\\"All\\\" selected>All</option>\\n            <option value=\\\"Received\\\">Received</option>\\n            <option value=\\\"Diagnosing\\\">Diagnosing</option>\\n            <option value=\\\"Repairing\\\">Repairing</option>\\n            <option value=\\\"Completed\\\">Completed</option>\\n          </select>\\n        </div>\\n      </div>\\n      <div id=\\\"orders\\\" aria-live=\\\"polite\\\"></div>\\n    </section>\\n  </main>\\n\\n  <script src=\\\"app.js\\\"></script>\\n</body>\\n</html>\"}"
+            },
+            "id": "SUkFf3Gj4hFBqPug9nidfBYpq69GnyMR"
+          }
+        ]
+      }
+    }
+  ],
+  "created": 1798570053,
+  "model": "qwen4-35b-a3b-ud-q3-k-xl",
+  "system_fingerprint": "b13743-7635c1fd4",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 979,
+    "prompt_tokens": 1302,
+    "total_tokens": 2281,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "id": "chatcmpl-4ukmDLP1Xh8cxweEuiPHKt6ucdc6qr1d",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 1302,
+    "prompt_ms": 16304.228,
+    "prompt_per_token_ms": 12.522448540706604,
+    "prompt_per_second": 79.85658689267594,
+    "predicted_n": 979,
+    "predicted_ms": 25897.407,
+    "predicted_per_token_ms": 26.47996625766871,
+    "predicted_per_second": 37.764398574729896
+  }
+}

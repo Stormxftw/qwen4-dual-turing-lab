@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Repair Shop Work Orders</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Repair Shop Work Orders</h1>
+    <p class="subtitle">Clerk console — create, edit and track repair jobs</p>
+  </header>
+
+  <main>
+    <section class="panel" aria-labelledby="form-heading">
+      <h2 id="form-heading">Work Order Form</h2>
+      <p id="mode-note" class="mode-note">Creating a new order.</p>
+      <form id="order-form" novalidate>
+        <div class="field">
+          <label for="customer">Customer</label>
+          <input type="text" id="customer" name="customer" autocomplete="off" required>
+        </div>
+        <div class="field">
+          <label for="equipment">Equipment</label>
+          <input type="text" id="equipment" name="equipment" autocomplete="off" required>
+        </div>
+        <div class="field">
+          <label for="description">Job Description</label>
+          <textarea id="description" name="description" rows="3" required></textarea>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="parts">Parts (USD)</label>
+            <input type="text" id="parts" name="parts" inputmode="decimal" placeholder="0.00" required>
+          </div>
+          <div class="field">
+            <label for="hours">Labor Hours</label>
+            <input type="text" id="hours" name="hours" inputmode="decimal" placeholder="0.00" required>
+          </div>
+          <div class="field">
+            <label for="rate">Hourly Rate (USD)</label>
+            <input type="text" id="rate" name="rate" inputmode="decimal" placeholder="0.00" required>
+          </div>
+        </div>
+        <div class="field">
+          <label for="status">Status</label>
+          <select id="status" name="status">
+            <option value="Received" selected>Received</option>
+            <option value="Diagnosing">Diagnosing</option>
+            <option value="Repairing">Repairing</option>
+            <option value="Completed">Completed</option>
+          </select>
+        </div>
+        <p id="form-error" class="error" role="alert" hidden></p>
+        <div class="actions">
+          <button type="submit" id="save">Save Order</button>
+          <button type="button" id="cancel-edit" hidden>Cancel Edit</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="panel" aria-labelledby="list-heading">
+      <h2 id="list-heading">Orders</h2>
+      <div class="toolbar">
+        <div class="field">
+          <label for="search">Search</label>
+          <input type="search" id="search" name="search" placeholder="Customer or equipment…">
+        </div>
+        <div class="field">
+          <label for="filter">Status Filter</label>
+          <select id="filter" name="filter">
+            <option value="All" selected>All</option>
+            <option value="Received">Received</option>
+            <option value="Diagnosing">Diagnosing</option>
+            <option value="Repairing">Repairing</option>
+            <option value="Completed">Completed</option>
+          </select>
+        </div>
+      </div>
+      <div id="orders" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

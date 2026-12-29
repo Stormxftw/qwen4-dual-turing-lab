@@ -1,0 +1,71 @@
+{
+  "file": "app.js",
+  "prior": "61301a455204eef6930bf3fa88323bf880669c3d65994441eb32d99cfd0b6a1c",
+  "candidate": "3ed10e95ee925bbc9a5ed015aa48d36b0eafb1393dd12170bf4243c00659627b",
+  "before": [
+    "public/empty disabled",
+    "public/initial",
+    "public/invalid excluded",
+    "public/oversell",
+    "public/receipt",
+    "public/reload history",
+    "public/reload stock",
+    "public/reverse receipt",
+    "public/signed log",
+    "undo/history restored"
+  ],
+  "after": [],
+  "lost": [
+    "public/empty disabled",
+    "public/initial",
+    "public/invalid excluded",
+    "public/oversell",
+    "public/receipt",
+    "public/reload history",
+    "public/reload stock",
+    "public/reverse receipt",
+    "public/signed log",
+    "undo/history restored",
+    "browser error"
+  ],
+  "report": {
+    "passed": 0,
+    "total": 4,
+    "failed": [
+      {
+        "what": "workflow error",
+        "got": "TypeError: Cannot read properties of null (reading 'innerText')",
+        "expected": "none",
+        "ok": false
+      },
+      {
+        "what": "workflow error",
+        "got": "TypeError: Cannot read properties of null (reading 'innerText')",
+        "expected": "none",
+        "ok": false
+      },
+      {
+        "what": "workflow error",
+        "got": "TypeError: Cannot read properties of null (reading 'innerText')",
+        "expected": "none",
+        "ok": false
+      },
+      {
+        "what": "workflow error",
+        "got": "TypeError: Cannot read properties of null (reading 'innerText')",
+        "expected": "none",
+        "ok": false
+      }
+    ],
+    "errors": [
+      "SyntaxError: Unexpected token '}'",
+      "SyntaxError: Unexpected token '}'",
+      "SyntaxError: Unexpected token '}'",
+      "SyntaxError: Unexpected token '}'",
+      "SyntaxError: Unexpected token '}'"
+    ],
+    "width": 1280,
+    "scroll": 1280,
+    "mobile_width": 390
+  }
+}

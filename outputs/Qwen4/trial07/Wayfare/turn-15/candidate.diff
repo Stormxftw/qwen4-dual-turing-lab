@@ -1,0 +1,19 @@
+--- protected/app.js
++++ draft/app.js
+@@ -176,9 +176,15 @@
+   }
+ 
+   document.getElementById('start').addEventListener('click', function() {
+     const raw = document.getElementById('names').value;
+-    const parts = raw.split(',').map(s => s.trim()).filter(s => s.length > 0);
++    const parts = raw.split(',').map(s => s.trim());
++    if (parts.some(s => s.length === 0)) return;
++    const uniqueParts = parts.filter((s, i) => parts.findIndex(t => t.toLowerCase() === s.toLowerCase()) === i);
++    if (uniqueParts.length < 2 || uniqueParts.length > 6) {
++      return;
++    }
++    state = { names: uniqueParts, expenses: [] };
+     if (parts.length < 2 || parts.length > 6) {
+       return;
+     }
+     const seen = new Set();

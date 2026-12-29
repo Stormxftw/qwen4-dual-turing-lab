@@ -1,0 +1,46 @@
+{
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "write",
+              "arguments": "{\"content\":\"# Repair Shop Work Orders\\n\\nA polished, responsive single-page app for one repair shop clerk to create,\\nedit, search and track work orders. Built with plain HTML, CSS and JavaScript —\\nno dependencies, no network access.\\n\\n## Features\\n\\n- Create and edit work orders with customer, equipment, job description,\\n  parts (USD), labor hours, hourly rate (USD) and status.\\n- Statuses: Received → Diagnosing → Repairing → Completed (changed via editing).\\n- Validation: text fields are trimmed and required; numbers must be finite,\\n  nonnegative, with at most two decimals.\\n- Total = parts + hours × rate, rounded to the nearest cent (half up),\\n  shown in USD.\\n- Orders persist in `localStorage` and survive reloads.\\n- Search by customer or equipment substring (case-insensitive), combined\\n  with a status filter.\\n- Same-name customers are supported (each order is a separate record).\\n- All user-entered text is rendered literally (no HTML injection).\\n- No blocking dialogs; errors appear inline.\\n- Responsive layout that fits 390px phones and 1280px desktops.\\n\\n## Files\\n\\n- `index.html` — page structure and form controls\\n- `style.css` — styling and responsive layout\\n- `app.js` — validation, persistence, rendering, search/filter\\n- `README.md` — this file\\n\\n## Launch\\n\\nOpen `index.html` directly in any modern browser (double-click it, or use a\\nlocal static server if you prefer):\\n\\n```\\n# Option 1: just open the file\\nopen index.html        # macOS\\nxdg-open index.html    # Linux\\n\\n# Option 2: serve locally (any static server works)\\npython3 -m http.server 8000\\n# then visit http://localhost:8000/\\n```\\n\\n## Test\\n\\n1. **Create**: fill Customer, Equipment, Description, Parts, Hours, Rate;\\n   pick a Status; click **Save Order**. The order appears in the list with\\n   its total (parts + hours × rate, rounded half-up to cents).\\n2. **Validate**: try blank text fields or values like `1.234`, `-5`, `abc` —\\n   an inline error appears and nothing is saved.\\n3. **Edit**: click **Edit** on an order; the form loads that record. Change\\n   the status (e.g. to Completed) and click **Update Order** — the order\\n   updates in place and the form resets to create mode.\\n4. **Persist**: reload the page; all orders, totals and statuses remain.\\n5. **Search/Filter**: type a customer or equipment substring in Search\\n   (case-insensitive) and combine with the Status filter (All + four\\n   statuses).\\n6. **Responsive**: resize the window (or use device emulation) at 390px and\\n   1280px — the layout adapts without horizontal scrolling.\",\"path\":\"README.md\"}"
+            },
+            "id": "ev3PTZur2kd0TBB1B4TxuXwFUdxToUX6"
+          }
+        ]
+      }
+    }
+  ],
+  "created": 1798570210,
+  "model": "qwen4-35b-a3b-ud-q3-k-xl",
+  "system_fingerprint": "b13743-7635c1fd4",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 678,
+    "prompt_tokens": 5753,
+    "total_tokens": 6431,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "id": "chatcmpl-9NxcIZNVMgWfhNcWtiv3nphw6mY8YIk4",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 5753,
+    "prompt_ms": 22438.409,
+    "prompt_per_token_ms": 3.900297062402225,
+    "prompt_per_second": 256.3907271678665,
+    "predicted_n": 678,
+    "predicted_ms": 17357.072,
+    "predicted_per_token_ms": 25.63821565731167,
+    "predicted_per_second": 39.00427445366361
+  }
+}

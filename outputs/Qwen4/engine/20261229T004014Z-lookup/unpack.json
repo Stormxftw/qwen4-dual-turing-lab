@@ -1,0 +1,84 @@
+{
+  "payload": {
+    "model": "qwen4-35b-a3b-ud-q3-k-xl",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write one plain JavaScript function. unpack(s) decodes a string of zero or more groups. Each group is a positive base-10 count (1 through 99, no leading zeros) followed by one lowercase ASCII letter. Repeat each letter by its count. Return null if the entire string does not match the grammar. Do not mutate inputs. Return only function source without tests, imports, exports, prose or Markdown."
+      }
+    ],
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 768,
+    "cache_prompt": false,
+    "stream": false,
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "reply": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "```javascript\nfunction unpack(s) {\n  let i = 0;\n  let result = '';\n  while (i < s.length) {\n    if (i + 1 >= s.length || s[i] < '1' || s[i] > '9') return null;\n    const count = s.charCodeAt(i) - 48;\n    let repeat;\n    if (i + 2 < s.length && s[i + 1] >= '0' && s[i + 1] <= '9') {\n      repeat = count * 10 + (s.charCodeAt(i + 1) - 48);\n      i += 2;\n    } else {\n      repeat = count;\n      i += 1;\n    }\n    if (i >= s.length || s[i] < 'a' || s[i] > 'z') return null;\n    result += s[i].repeat(repeat);\n    i += 1;\n  }\n  return result;\n}\n```"
+        }
+      }
+    ],
+    "created": 1798504857,
+    "model": "qwen4-35b-a3b-ud-q3-k-xl",
+    "system_fingerprint": "b13743-7635c1fd4",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 224,
+      "prompt_tokens": 109,
+      "total_tokens": 333,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-xf3pJsU1i8zTgXi0O3YUPvVOntjmvr8c",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 109,
+      "prompt_ms": 922.509,
+      "prompt_per_token_ms": 8.463385321100917,
+      "prompt_per_second": 118.15602883007102,
+      "predicted_n": 224,
+      "predicted_ms": 7247.291,
+      "predicted_per_token_ms": 32.49906278026906,
+      "predicted_per_second": 30.770118103440307,
+      "draft_n": 80,
+      "draft_n_accepted": 13
+    }
+  },
+  "wall": 8.208320099976845,
+  "gpu": [
+    {
+      "index": "0",
+      "name": "NVIDIA GeForce RTX 2070 SUPER",
+      "pci.bus_id": "00000000:01:00.0",
+      "memory.total": "8192",
+      "memory.used": "7485",
+      "memory.free": "505",
+      "utilization.gpu": "27",
+      "temperature.gpu": "52.20",
+      "clocks.sm": "1170",
+      "clocks.mem": "7000"
+    },
+    {
+      "index": "1",
+      "name": "NVIDIA GeForce RTX 2080",
+      "pci.bus_id": "00000000:03:00.0",
+      "memory.total": "8192",
+      "memory.used": "7226",
+      "memory.free": "764",
+      "utilization.gpu": "36",
+      "temperature.gpu": "46.60",
+      "clocks.sm": "1380",
+      "clocks.mem": "6800"
+    }
+  ]
+}

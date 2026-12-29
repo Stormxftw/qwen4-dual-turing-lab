@@ -1,0 +1,48 @@
+{
+  "results": [
+    [
+      {
+        "what": "job0",
+        "got": 1007,
+        "expected": 1008,
+        "ok": false
+      },
+      {
+        "what": "job1",
+        "got": 401,
+        "expected": 402,
+        "ok": false
+      },
+      {
+        "what": "job2",
+        "got": 290,
+        "expected": 290,
+        "ok": true
+      },
+      {
+        "what": "job3",
+        "got": 11258,
+        "expected": 11258,
+        "ok": true
+      },
+      {
+        "what": "job4",
+        "got": 12801,
+        "expected": 12801,
+        "ok": true
+      },
+      {
+        "what": "job5",
+        "got": 101,
+        "expected": 101,
+        "ok": true
+      }
+    ]
+  ],
+  "errors": [],
+  "ui": {
+    "width": 390,
+    "scroll": 390,
+    "text": "Repair Shop Work Orders\n\nClerk console \u2014 create, edit and track repair jobs\n\nWork Order Form\n\nCreating a new order.\n\nCustomer\nEquipment\nJob Description\nParts (USD)\nLabor Hours\nHourly Rate (USD)\nStatus\nReceived\nDiagnosing\nRepairing\nCompleted\nSave Order\nOrders\nSearch\nStatus Filter\nAll\nReceived\nDiagnosing\nRepairing\nCompleted\nTester\n\nEquipment: Job0\n\nInspect\n\nParts\n$10.00\nLabor\n0.5 h @ $0.15/h\nTotal\n$10.07\n\nStatus: Received\n\nEdit\nTester\n\nEquipment: Job1\n\nInspect\n\nParts\n$4.00\nLabor\n0.5 h @ $0.03/h\nTotal\n$4.01\n\nStatus: Received\n\nEdit\nTester\n\nEquipment: Job2\n\nInspect\n\nParts\n$1.23\nLabor\n0.5 h @ $3.33/"
+  }
+}

@@ -1,0 +1,13 @@
+--- protected/app.js
++++ draft/app.js
+@@ -51,9 +51,9 @@
+       const b = balances[name];
+       if (b > 0) creditors.push({ name, amount: b });
+       else if (b < 0) debtors.push({ name, amount: -b });
+     }
+-    creditors.sort((a, b) => b.amount - a.amount);
++    const names = raw.split(',').map(s => s.trim()).filter(s => s.length > 0);
+     debtors.sort((a, b) => b.amount - a.amount);
+     const transfers = [];
+     let ci = 0, di = 0;
+     while (ci < creditors.length && di < debtors.length) {

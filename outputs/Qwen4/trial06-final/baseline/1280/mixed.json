@@ -1,0 +1,166 @@
+{
+  "results": [
+    [
+      {
+        "what": "mixed stock",
+        "got": [
+          "7",
+          "2",
+          "17"
+        ],
+        "expected": [
+          "7",
+          "2",
+          "17"
+        ],
+        "ok": true
+      },
+      {
+        "what": "order",
+        "got": [
+          "Tape-2",
+          "Bolts-5",
+          "Pads+7"
+        ],
+        "expected": [
+          "Tape-2",
+          "Bolts-5",
+          "Pads+7"
+        ],
+        "ok": true
+      },
+      {
+        "what": "stored deltas",
+        "got": [
+          [
+            "P10",
+            7
+          ],
+          [
+            "B12",
+            -5
+          ],
+          [
+            "T04",
+            -2
+          ]
+        ],
+        "expected": [
+          [
+            "P10",
+            7
+          ],
+          [
+            "B12",
+            -5
+          ],
+          [
+            "T04",
+            -2
+          ]
+        ],
+        "ok": true
+      }
+    ],
+    [
+      {
+        "what": "reverse after reload",
+        "got": [
+          "7",
+          "0",
+          "17"
+        ],
+        "expected": [
+          "7",
+          "4",
+          "17"
+        ],
+        "ok": false
+      },
+      {
+        "what": "older rows",
+        "got": [
+          "Bolts-5",
+          "Pads+7"
+        ],
+        "expected": [
+          "Bolts-5",
+          "Pads+7"
+        ],
+        "ok": true
+      },
+      {
+        "what": "undo twice",
+        "got": [
+          "2",
+          "0",
+          "17"
+        ],
+        "expected": [
+          "12",
+          "4",
+          "17"
+        ],
+        "ok": false
+      },
+      {
+        "what": "remaining log",
+        "got": [
+          "Pads+7"
+        ],
+        "expected": [
+          "Pads+7"
+        ],
+        "ok": true
+      }
+    ],
+    [
+      {
+        "what": "undo persisted",
+        "got": [
+          "2",
+          "0",
+          "17"
+        ],
+        "expected": [
+          "12",
+          "4",
+          "17"
+        ],
+        "ok": false
+      },
+      {
+        "what": "all reversed",
+        "got": [
+          "2",
+          "0",
+          "10"
+        ],
+        "expected": [
+          "12",
+          "4",
+          "10"
+        ],
+        "ok": false
+      },
+      {
+        "what": "saved empty",
+        "got": [],
+        "expected": [],
+        "ok": true
+      },
+      {
+        "what": "undo locked",
+        "got": true,
+        "expected": true,
+        "ok": true
+      }
+    ]
+  ],
+  "errors": [],
+  "ui": {
+    "width": 1280,
+    "scroll": 1280,
+    "text": "\u25a5 \u00a0 BINWISE\nWorkshop \u00a0 / \u00a0 01\nSupply room\nBolts\n2\nTape\n0\nPads\n10\nMove stock\nItem\nBolts\nTape\nPads\nAction\nIssue\nReceive\nUnits\nRecord\nLast movement undone.\nMovement log\nUndo latest\nNo movements recorded.\nLOCAL INVENTORY \u00a0 / \u00a0 Stored in this browser"
+  }
+}

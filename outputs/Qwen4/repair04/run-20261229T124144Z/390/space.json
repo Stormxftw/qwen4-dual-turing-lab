@@ -1,0 +1,18 @@
+{
+  "results": [
+    [
+      {
+        "what": "reject A,   ,B",
+        "got": 0,
+        "expected": 0,
+        "ok": true
+      }
+    ]
+  ],
+  "errors": [],
+  "ui": {
+    "width": 390,
+    "scroll": 390,
+    "text": "Wayfare\n\nShared trip expenses, settled simply.\n\nAdd Expense\nDescription\nPaid by\nA\nB\nAmount (USD)\n Add Expense Reset Trip\nExpenses\nSummary\n\nTotal: $0.00\n\nA: $0.00\n\nB: $0.00\n\nSettlement"
+  }
+}

@@ -1,0 +1,184 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: #f5f5f5;
+  color: #333;
+  line-height: 1.5;
+  padding: 1rem;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+h1 {
+  font-size: 1.5rem;
+  color: #222;
+}
+
+h2 {
+  font-size: 1.2rem;
+  margin-bottom: 0.75rem;
+  color: #444;
+}
+
+main {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: grid;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  main {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+#form-section,
+#list-section {
+  background: #fff;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+label {
+  font-weight: 600;
+  font-size: 0.85rem;
+  margin-top: 0.25rem;
+}
+
+input, textarea, select {
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  width: 100%;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 60px;
+}
+
+button {
+  padding: 0.6rem 1rem;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  margin-top: 0.5rem;
+}
+
+#save {
+  background: #2563eb;
+  color: #fff;
+}
+
+#save:hover {
+  background: #1d4ed8;
+}
+
+#cancel {
+  background: #6b7280;
+  color: #fff;
+}
+
+#cancel:hover {
+  background: #4b5563;
+}
+
+#controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+#controls label {
+  margin-top: 0;
+  font-size: 0.8rem;
+}
+
+#controls input,
+#controls select {
+  width: auto;
+  flex: 1;
+  min-width: 120px;
+}
+
+.order {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  padding: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.order h3 {
+  font-size: 1rem;
+  margin-bottom: 0.25rem;
+}
+
+.order p {
+  font-size: 0.85rem;
+  margin: 0.15rem 0;
+}
+
+.order .total {
+  font-weight: 700;
+  color: #166534;
+}
+
+.order .stage {
+  display: inline-block;
+  background: #dbeafe;
+  color: #1e40af;
+  padding: 0.15rem 0.5rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.order button.edit {
+  background: #f59e0b;
+  color: #fff;
+  padding: 0.3rem 0.7rem;
+  font-size: 0.8rem;
+  margin-top: 0.5rem;
+}
+
+.order button.edit:hover {
+  background: #d97706;
+}
+
+@media (max-width: 390px) {
+  body {
+    padding: 0.5rem;
+  }
+  h1 {
+    font-size: 1.2rem;
+  }
+  #controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  #controls input,
+  #controls select {
+    width: 100%;
+  }
+}

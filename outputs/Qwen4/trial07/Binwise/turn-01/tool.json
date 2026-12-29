@@ -1,0 +1,67 @@
+{
+  "action": "READ app.js",
+  "status": "ok",
+  "result": "1: 'use strict';\n2: const $ = id => document.getElementById(id);\n3: const items = { B12: 'Bolts', T04: 'Tape', P10: 'Pads' };\n4: const storageKey = 'binwise-v1';\n5: const initial = { stock: { B12: 12, T04: 4, P10: 10 }, entries: [] };\n6: const data = JSON.parse(localStorage.getItem(storageKey)) || initial;\n7: \n8: for (const [code, title] of Object.entries(items)) {\n9:   $('sku').add(new Option(title, code));\n10: }\n11: \n12: function render() {\n13:   $('bins').replaceChildren();\n14:   for (const code of Object.keys(items)) {\n15:     const card = document.createElement('article');\n16:     card.append(items[code]);\n17:     const count = document.createElement('b');\n18:     count.id = 'stock-' + code;\n19:     count.textContent = data.stock[code];\n20:     card.append(count);\n21:     $('bins').append(card);\n22:   }\n23: \n24:   $('log').replaceChildren();\n25:   for (const entry of [...data.entries].reverse()) {\n26:     const row = document.createElement('li');\n27:     const amount = document.createElement('strong');\n28:     amount.textContent = (entry.delta > 0 ? '+' : '') + entry.delta;\n29:     row.append(items[entry.code], amount);\n30:     $('log').append(row);\n31:   }\n32:   if (!data.entries.length) $('log').textContent = 'No movements recorded.';\n33:   $('undo').disabled = data.entries.length === 0;\n34: }\n35: \n36: function commit(message) {\n37:   localStorage.setItem(storageKey, JSON.stringify(data));\n38:   render();\n39:   $('status').textContent = message;\n40: }\n41: \n42: function issueAllowed(available, units) {\n43:   return units < available;\n44: }\n45: \n46: $('move').addEventListener('submit', event => {\n47:   event.preventDefault();\n48:   const code = $('sku').value;\n49:   const raw = $('qty').value.trim();\n50:   const units = Number(raw);\n51:   if (!/^[0-9]+$/.test(raw) || !Number.isSafeInteger(units) || units < 1) {\n52:     $('status').textContent = 'Enter a positive whole number.';\n53:     return;\n54:   }\n55:   const outgoing = $('action').value === 'issue';\n56:   const current = data.stock[code];\n57:   if (outgoing && !issueAllowed(current, units)) {\n58:     $('status').textContent = 'Insufficient stock.';\n59:     return;\n60:   }\n61:   const delta = outgoing ? -units : units;\n62:   if (!Number.isSafeInteger(current + delta)) {\n63:     $('status').textContent = 'Quantity too large.';\n64:     return;\n65:   }\n66:   data.stock[code] += delta;\n67:   data.entries.push({ code, delta });\n68:   $('qty').value = '';\n69:   commit('Movement recorded.');\n70: });\n71: \n72: $('undo').addEventListener('click', () => {\n73:   if (!data.entries.length) return;\n74:   const last = data.entries.pop();\n75:   data.stock[last.code] -= Math.abs(last.delta);\n76:   commit('Last movement undone.');\n77: });\n78: \n79: render();",
+  "seconds": 16.04700000002049,
+  "utc": "2026-12-29T13:31:53.075432+00:00",
+  "hashes": {
+    "app.js": "c86038de542c645c52515fa9be8e340c7909cbdbc889b496f5ff6caaa86fae33",
+    "index.html": "0cb3e5c5dcd12a2e12a768aa9b554aebdb39ff6edd3c9f18c939c4e031442727",
+    "README.md": "a912baf76b41b4f5daba2a03844ffe396db93aade21a8b8f1726e70a2f8687bc",
+    "style.css": "d18795a223194bfd15d7f8fa1734238a60578eb0124a919140c7762cd985f66f"
+  },
+  "working": {
+    "app.js": "c86038de542c645c52515fa9be8e340c7909cbdbc889b496f5ff6caaa86fae33",
+    "index.html": "0cb3e5c5dcd12a2e12a768aa9b554aebdb39ff6edd3c9f18c939c4e031442727",
+    "README.md": "a912baf76b41b4f5daba2a03844ffe396db93aade21a8b8f1726e70a2f8687bc",
+    "style.css": "d18795a223194bfd15d7f8fa1734238a60578eb0124a919140c7762cd985f66f"
+  },
+  "draft": false,
+  "browser": {
+    "passed": 10,
+    "total": 13,
+    "failed": [
+      {
+        "what": "exact quantity",
+        "got": [
+          "12",
+          "4",
+          "10"
+        ],
+        "expected": [
+          "12",
+          "0",
+          "10"
+        ],
+        "ok": false
+      },
+      {
+        "what": "depletion logged",
+        "got": [],
+        "expected": [
+          "Tape-4"
+        ],
+        "ok": false
+      },
+      {
+        "what": "reverse issue",
+        "got": [
+          "6",
+          "4",
+          "10"
+        ],
+        "expected": [
+          "12",
+          "4",
+          "10"
+        ],
+        "ok": false
+      }
+    ],
+    "errors": [],
+    "width": 1280,
+    "scroll": 1280
+  },
+  "idle": 1,
+  "repeats": 1
+}

@@ -1,0 +1,36 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "WRITE index.html\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"UTF-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n<title>Wayfare — Shared Trip Expenses</title>\n<link rel=\"stylesheet\" href=\"style.css\">\n</head>\n<body>\n<div class=\"container\">\n  <header>\n    <h1>Wayfare</h1>\n    <p class=\"subtitle\">Shared trip expenses, settled simply.</p>\n  </header>\n\n  <section id=\"setup-section\" class=\"card\">\n    <h2>Start a Trip</h2>\n    <label for=\"names\">Traveler names (comma-separated)</label>\n    <input type=\"text\" id=\"names\" placeholder=\"e.g. Alice, Bob, Charlie\">\n    <button id=\"start\">Start Trip</button>\n  </section>\n\n  <section id=\"trip-section\" class=\"card\" style=\"display:none;\">\n    <h2>Add Expense</h2>\n    <label for=\"description\">Description</label>\n    <input type=\"text\" id=\"description\" placeholder=\"e.g. Dinner\">\n    <label for=\"payer\">Paid by</label>\n    <select id=\"payer\"></select>\n    <label for=\"amount\">Amount (USD)</label>\n    <input type=\"text\" id=\"amount\" placeholder=\"e.g. 45.50\">\n    <button id=\"add\">Add Expense</button>\n    <button id=\"reset\">Reset Trip</button>\n\n    <h2>Expenses</h2>\n    <div id=\"expense-list\"></div>\n\n    <h2>Summary</h2>\n    <p>Total: <span id=\"total\">$0.00</span></p>\n    <div id=\"balances\"></div>\n\n    <h2>Settlement</h2>\n    <div id=\"transfers\"></div>\n  </section>\n</div>\n<script src=\"app.js\"></script>\n</body>\n</html>"
+      }
+    }
+  ],
+  "created": 1798528779,
+  "model": "qwen4-35b-a3b-ud-q3-k-xl",
+  "system_fingerprint": "b13743-7635c1fd4",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 465,
+    "prompt_tokens": 910,
+    "total_tokens": 1375,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "id": "chatcmpl-cYLln33nJTrL4oKxisgX99m7L9SmcJeS",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 910,
+    "prompt_ms": 4293.779,
+    "prompt_per_token_ms": 4.7184384615384625,
+    "prompt_per_second": 211.93452201429088,
+    "predicted_n": 465,
+    "predicted_ms": 11892.74,
+    "predicted_per_token_ms": 25.630905172413794,
+    "predicted_per_second": 39.01539931084006
+  }
+}

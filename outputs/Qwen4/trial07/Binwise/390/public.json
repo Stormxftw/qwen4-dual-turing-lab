@@ -1,0 +1,116 @@
+{
+  "results": [
+    [
+      {
+        "what": "initial",
+        "got": [
+          "12",
+          "4",
+          "10"
+        ],
+        "expected": [
+          "12",
+          "4",
+          "10"
+        ],
+        "ok": true
+      },
+      {
+        "what": "empty disabled",
+        "got": true,
+        "expected": true,
+        "ok": true
+      },
+      {
+        "what": "receipt",
+        "got": [
+          "14",
+          "4",
+          "10"
+        ],
+        "expected": [
+          "14",
+          "4",
+          "10"
+        ],
+        "ok": true
+      },
+      {
+        "what": "signed log",
+        "got": [
+          "Bolts+2"
+        ],
+        "expected": [
+          "Bolts+2"
+        ],
+        "ok": true
+      },
+      {
+        "what": "reverse receipt",
+        "got": [
+          "12",
+          "4",
+          "10"
+        ],
+        "expected": [
+          "12",
+          "4",
+          "10"
+        ],
+        "ok": true
+      },
+      {
+        "what": "oversell",
+        "got": [
+          "12",
+          "4",
+          "10"
+        ],
+        "expected": [
+          "12",
+          "4",
+          "10"
+        ],
+        "ok": true
+      },
+      {
+        "what": "invalid excluded",
+        "got": [],
+        "expected": [],
+        "ok": true
+      }
+    ],
+    [
+      {
+        "what": "reload stock",
+        "got": [
+          "12",
+          "4",
+          "8"
+        ],
+        "expected": [
+          "12",
+          "4",
+          "8"
+        ],
+        "ok": true
+      },
+      {
+        "what": "reload history",
+        "got": [
+          "Pads-2"
+        ],
+        "expected": [
+          "Pads-2"
+        ],
+        "ok": true
+      }
+    ]
+  ],
+  "errors": [],
+  "ui": {
+    "width": 390,
+    "scroll": 390,
+    "text": "\u25a5 \u00a0 BINWISE\nWorkshop \u00a0 / \u00a0 01\nSupply room\nBolts\n12\nTape\n4\nPads\n8\nMove stock\nItem\nBolts\nTape\nPads\nAction\nIssue\nReceive\nUnits\nRecord\nMovement log\nUndo latest\nPads\n-2\nLOCAL INVENTORY \u00a0 / \u00a0 Stored in this browser"
+  }
+}

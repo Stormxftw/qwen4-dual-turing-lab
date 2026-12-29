@@ -1,0 +1,26 @@
+{
+  "repo": "unsloth/Qwen4-35B-A3B-GGUF",
+  "revision": "b068eeccbecff93347583944ec4d42bca763b8ce",
+  "files": [
+    {
+      "rfilename": "UD-Q3_K_XL/Qwen4-35B-A3B-UD-Q3_K_XL-00001-of-00002.gguf",
+      "blobId": "1ba3244d315a8f427b11fba1d70d621b839f9b22",
+      "size": 19360743520,
+      "lfs": {
+        "sha256": "00a6fed8ad4548162940ba7e112ab9150f416fd452da5b78394bfc043aa9b5be",
+        "size": 19360743520,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "UD-Q3_K_XL/Qwen4-35B-A3B-UD-Q3_K_XL-00002-of-00002.gguf",
+      "blobId": "d07a191ed24f98cdb0e28a92d46696ef5ffbcfa3",
+      "size": 11520258240,
+      "lfs": {
+        "sha256": "419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4",
+        "size": 11520258240,
+        "pointerSize": 136
+      }
+    }
+  ]
+}

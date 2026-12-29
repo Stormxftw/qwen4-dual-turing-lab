@@ -1,0 +1,9 @@
+{
+  "result": {
+    "returncode": 1,
+    "output": "9/12 passed\n",
+    "error": "[\"1a2b\"] Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ 'aaaaaaaaaabbbbbbbbbbbbbbbbbbbb'\n- 'abb'\n\n[\"99a1z\"] Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaazzzzzzzzzz'\n- 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaz'\n\n[\"2a1a\"] Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa'\n- 'aaa'\n      ^\n\n"
+  },
+  "tests": "8fcd1d636d77702f2bb7870375d1a263b38843b2500946651df303944c944144",
+  "code": "59ae897a6117e6b43a1c7048f533decace294342b7557d3ac06e5f5bee37c326"
+}

@@ -1,0 +1,33 @@
+sha256:dc26ae92c9fb15cf6b1d63e20f0944b2efe0f115b20e00be48fb23fceb061c54
+Evidence: G:\codexprojs\2026-12-28\arete-turing\outputs\Qwen4\study\B1\evidence\20261228T171715.209312Z
+{"run": 1, "seconds": 19.79700000002049, "finish": "stop", "usage": {"completion_tokens": 412, "prompt_tokens": 183, "total_tokens": 595, "prompt_tokens_details": {"cached_tokens": 0}}, "timings": {"cache_n": 0, "prompt_n": 183, "prompt_ms": 4515.159, "prompt_per_token_ms": 24.673, "prompt_per_second": 40.530134154744054, "predicted_n": 412, "predicted_ms": 15270.287, "predicted_per_token_ms": 37.15398296836983, "predicted_per_second": 26.915014760364357}}
+{"run": 2, "seconds": 15.890999999974156, "finish": "stop", "usage": {"completion_tokens": 412, "prompt_tokens": 183, "total_tokens": 595, "prompt_tokens_details": {"cached_tokens": 0}}, "timings": {"cache_n": 0, "prompt_n": 183, "prompt_ms": 1180.694, "prompt_per_token_ms": 6.4518797814207645, "prompt_per_second": 154.9935885165843, "predicted_n": 412, "predicted_ms": 14682.646, "predicted_per_token_ms": 35.724199513382, "predicted_per_second": 27.992229738427255}}
+{"run": 3, "seconds": 15.828000000008615, "finish": "stop", "usage": {"completion_tokens": 412, "prompt_tokens": 183, "total_tokens": 595, "prompt_tokens_details": {"cached_tokens": 0}}, "timings": {"cache_n": 0, "prompt_n": 183, "prompt_ms": 1265.792, "prompt_per_token_ms": 6.916896174863387, "prompt_per_second": 144.57351602790982, "predicted_n": 412, "predicted_ms": 14548.256, "predicted_per_token_ms": 35.397216545012164, "predicted_per_second": 28.25080889420698}}
+PASS empty day
+PASS overlaps and touching
+PASS clipped ends and short gaps
+PASS inclusive minimum
+PASS out of range and invalid bookings
+PASS fully booked
+PASS reversed day
+PASS duplicates and nested booking
+8/8 passed
+PASS empty day
+PASS overlaps and touching
+PASS clipped ends and short gaps
+PASS inclusive minimum
+PASS out of range and invalid bookings
+PASS fully booked
+PASS reversed day
+PASS duplicates and nested booking
+8/8 passed
+PASS empty day
+PASS overlaps and touching
+PASS clipped ends and short gaps
+PASS inclusive minimum
+PASS out of range and invalid bookings
+PASS fully booked
+PASS reversed day
+PASS duplicates and nested booking
+8/8 passed
+{'folder': '20261228T171715.209312Z', 'decode': [26.915, 27.992, 28.251], 'warm': 28.12151931631712, 'wall': 15.859499999991385, 'exact': [True, True, True], 'checks': [True, True, True], 'hashes': ['13366523a67ec6c67059a73ad8ad456998b41777e59f09ec9d7314c8a1113e76', '13366523a67ec6c67059a73ad8ad456998b41777e59f09ec9d7314c8a1113e76', '13366523a67ec6c67059a73ad8ad456998b41777e59f09ec9d7314c8a1113e76'], 'samples': 37, 'ws': 17.75503921508789, 'free': 0.4291725158691406, 'pages': 343.40473055833996}

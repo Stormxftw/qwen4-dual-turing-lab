@@ -1,0 +1,25 @@
+{
+  "action": "REPLACE app.js 180 180",
+  "status": "ok",
+  "result": "Saved app.js, 229 lines. Tail: eset').addEventListener('click', function() {\n    if (confirm('Reset this trip? All data will be cleared.')) {\n      clearStorage();\n      state = null;\n      render();\n    }\n  });\n\n  render();\n})();\n",
+  "seconds": 23.25,
+  "utc": "2026-12-29T12:57:18.281826+00:00",
+  "hashes": {
+    "PLAN.md": "ed695e163fc984c843e43c2560d8a10b44954798d705835c2584147655d9edbd",
+    "index.html": "d76ffc5463ef16269e84e19a619ab4270e61ddf6fe1c15353f3e74b00946aff3",
+    "app.js": "a1794e5c6ef5a56affabd1e9020819b804ecf21f2a7b7496d1677778dfc7a1c4",
+    "style.css": "0b83b990c462b4b70883d9c8349bcb391542446b2ff04df3e4f21e8fc015eb52",
+    "README.md": "a291290277b00bc637035ce70a880a7075543e9c32f09768533b3719d164fe8d"
+  },
+  "browser": {
+    "passed": 13,
+    "total": 13,
+    "failed": [],
+    "errors": [],
+    "width": 1280,
+    "scroll": 1280,
+    "mobile_width": 390
+  },
+  "idle": 0,
+  "repeats": 1
+}

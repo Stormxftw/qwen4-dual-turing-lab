@@ -1,0 +1,82 @@
+{
+  "payload": {
+    "model": "qwen4-35b-a3b-ud-q3-k-xl",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write one plain JavaScript function. lowerBound(a, x) returns the first index whose value is >= x in an ascending array of integers, or the length if none. Duplicates allowed. Use O(log n) time. Do not mutate inputs. Return only function source without tests, imports, exports, prose or Markdown."
+      }
+    ],
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 768,
+    "cache_prompt": false,
+    "stream": false,
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "reply": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "function lowerBound(a, x) {\n  let lo = 0;\n  let hi = a.length;\n  while (lo < hi) {\n    const mid = (lo + hi) >>> 1;\n    if (a[mid] < x) {\n      lo = mid + 1;\n    } else {\n      hi = mid;\n    }\n  }\n  return lo;\n}"
+        }
+      }
+    ],
+    "created": 1798498032,
+    "model": "qwen4-35b-a3b-ud-q3-k-xl",
+    "system_fingerprint": "b13743-7635c1fd4",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 92,
+      "prompt_tokens": 88,
+      "total_tokens": 180,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-6RkfVpNkvuxa7roTUBzGdGRsEGHSlPzZ",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 88,
+      "prompt_ms": 810.241,
+      "prompt_per_token_ms": 9.207284090909091,
+      "prompt_per_second": 108.60966058246866,
+      "predicted_n": 92,
+      "predicted_ms": 2176.368,
+      "predicted_per_token_ms": 23.916131868131867,
+      "predicted_per_second": 41.812781661924824
+    }
+  },
+  "wall": 3.026468800002476,
+  "gpu": [
+    {
+      "index": "0",
+      "name": "NVIDIA GeForce RTX 2070 SUPER",
+      "pci.bus_id": "00000000:01:00.0",
+      "memory.total": "8192",
+      "memory.used": "7361",
+      "memory.free": "629",
+      "utilization.gpu": "26",
+      "temperature.gpu": "53.30",
+      "clocks.sm": "1365",
+      "clocks.mem": "7000"
+    },
+    {
+      "index": "1",
+      "name": "NVIDIA GeForce RTX 2080",
+      "pci.bus_id": "00000000:03:00.0",
+      "memory.total": "8192",
+      "memory.used": "7226",
+      "memory.free": "764",
+      "utilization.gpu": "39",
+      "temperature.gpu": "44.30",
+      "clocks.sm": "1845",
+      "clocks.mem": "6800"
+    }
+  ]
+}

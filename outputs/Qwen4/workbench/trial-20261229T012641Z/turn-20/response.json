@@ -1,0 +1,36 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "APPEND style.css\n.ticket-info {\n  min-width: 0;\n  overflow-wrap: break-word;\n  word-break: break-word;\n}\n.ticket-info strong,\n.ticket-info span {\n  overflow-wrap: break-word;\n  word-break: break-word;\n}\n@media (max-width: 480px) {\n  .ticket {\n    flex-direction: column;\n    align-items: flex-start;\n  }\n  .ticket-info {\n    width: 100%;\n  }\n  .ticket-actions {\n    width: 100%;\n    justify-content: flex-end;\n  }\n}"
+      }
+    }
+  ],
+  "created": 1798507904,
+  "model": "qwen4-35b-a3b-ud-q3-k-xl",
+  "system_fingerprint": "b13743-7635c1fd4",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 145,
+    "prompt_tokens": 1118,
+    "total_tokens": 1263,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "id": "chatcmpl-OA9rNSnUFkbBWzHugROgzGRMlhH3kBl8",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 1118,
+    "prompt_ms": 5622.92,
+    "prompt_per_token_ms": 5.0294454382826475,
+    "prompt_per_second": 198.82907813022416,
+    "predicted_n": 145,
+    "predicted_ms": 3775.885,
+    "predicted_per_token_ms": 26.221423611111113,
+    "predicted_per_second": 38.13675469459477
+  }
+}

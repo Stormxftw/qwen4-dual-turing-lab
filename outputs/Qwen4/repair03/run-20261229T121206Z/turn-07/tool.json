@@ -1,0 +1,44 @@
+{
+  "action": "READ app.js 195 226",
+  "status": "ok",
+  "result": "195:   });\n196: \n197:   document.getElementById('add').addEventListener('click', function() {\n198:     if (!state) return;\n199:     const desc = document.getElementById('description').value.trim();\n200:     if (!desc) return;\n201:     const payer = document.getElementById('payer').value;\n202:     const amountStr = document.getElementById('amount').value.trim();\n203:     if (!amountStr) return;\n204:     const match = amountStr.match(/^(\\d+)(?:\\.(\\d{1,2}))?$/);\n205:     if (!match) return;\n206:     const dollars = parseInt(match[1], 10);\n207:     const centsStr = match[2] || '0';\n208:     const cents = dollars * 100 + parseInt(centsStr, 10);\n209:     if (cents <= 0) return;\n210:     state.expenses.push({ description: desc, payer: payer, cents: cents });\n211:     save(state);\n212:     document.getElementById('description').value = '';\n213:     document.getElementById('amount').value = '';\n214:     render();\n215:   });\n216: \n217:   document.getElementById('reset').addEventListener('click', function() {\n218:     if (confirm('Reset this trip? All data will be cleared.')) {\n219:       clearStorage();\n220:       state = null;\n221:       render();\n222:     }\n223:   });\n224: \n225:   render();\n226: })();",
+  "seconds": 6.60899999999674,
+  "utc": "2026-12-29T12:14:13.326281+00:00",
+  "hashes": {
+    "PLAN.md": "ed695e163fc984c843e43c2560d8a10b44954798d705835c2584147655d9edbd",
+    "index.html": "d76ffc5463ef16269e84e19a619ab4270e61ddf6fe1c15353f3e74b00946aff3",
+    "app.js": "3bfd1e2d4711726834d9134a1f44f8a81716a59a5586a06293a667e0daa8d629",
+    "style.css": "0b83b990c462b4b70883d9c8349bcb391542446b2ff04df3e4f21e8fc015eb52",
+    "README.md": "a291290277b00bc637035ce70a880a7075543e9c32f09768533b3719d164fe8d"
+  },
+  "browser": {
+    "passed": 11,
+    "total": 13,
+    "failed": [
+      {
+        "what": "total cents",
+        "got": 105,
+        "expected": 150,
+        "ok": false
+      },
+      {
+        "what": "net cents",
+        "got": [
+          -53,
+          53
+        ],
+        "expected": [
+          -75,
+          75
+        ],
+        "ok": false
+      }
+    ],
+    "errors": [],
+    "width": 1280,
+    "scroll": 1280,
+    "mobile_width": 390
+  },
+  "idle": 3,
+  "repeats": 1
+}

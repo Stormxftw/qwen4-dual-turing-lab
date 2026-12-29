@@ -1,0 +1,32 @@
+{
+  "lowerBound": {
+    "returncode": 0,
+    "output": "8/8 passed\n",
+    "error": ""
+  },
+  "unpack": {
+    "returncode": 1,
+    "output": "9/12 passed\n",
+    "error": "[\"1a2b\"] Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ 'aaaaaaaaaabbbbbbbbbbbbbbbbbbbb'\n- 'abb'\n\n[\"99a1z\"] Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaazzzzzzzzzz'\n- 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaz'\n\n[\"2a1a\"] Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa'\n- 'aaa'\n      ^\n\n"
+  },
+  "retryIds": {
+    "returncode": 0,
+    "output": "8/8 passed\n",
+    "error": ""
+  },
+  "rotate": {
+    "returncode": 0,
+    "output": "8/8 passed\n",
+    "error": ""
+  },
+  "minCoins": {
+    "returncode": 0,
+    "output": "8/8 passed\n",
+    "error": ""
+  },
+  "schedule": {
+    "returncode": 0,
+    "output": "PASS empty day\nPASS overlaps and touching\nPASS clipped ends and short gaps\nPASS inclusive minimum\nPASS out of range and invalid bookings\nPASS fully booked\nPASS reversed day\nPASS duplicates and nested booking\n8/8 passed\n",
+    "error": ""
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "lowerBound": {
+    "returncode": 0,
+    "output": "8/8 passed\n",
+    "error": "",
+    "answer_sha256": "11881c6b65e67c1cbf6cf4a809d102de55e55018e301199960e8e25ae0dd553a",
+    "tests_sha256": "9fce2ffe1ec44c3bf3516280dd4446ee9900505472d955ec3cca042d60070ba3"
+  },
+  "unpack": {
+    "returncode": 1,
+    "output": "9/12 passed\n",
+    "error": "[\"1a2b\"] Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ 'aaaaaaaaaabbbbbbbbbbbbbbbbbbbb'\n- 'abb'\n\n[\"99a1z\"] Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaazzzzzzzzzz'\n- 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaz'\n\n[\"2a1a\"] Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa'\n- 'aaa'\n      ^\n\n",
+    "answer_sha256": "27e7144dd42ba1d147f8d90ea15e3449de5c70ac8ce9293a7b3cd75047277e8d",
+    "tests_sha256": "8fcd1d636d77702f2bb7870375d1a263b38843b2500946651df303944c944144"
+  },
+  "retryIds": {
+    "returncode": 0,
+    "output": "8/8 passed\n",
+    "error": "",
+    "answer_sha256": "5719116172e90190c92d0e2f99d9a5fb794e5114cbd3dac705b120f5ab3f08d2",
+    "tests_sha256": "9f92115b4d018ef93e9055f3ee2e4b50f41a004440e698e0dffb1432a3eb6574"
+  },
+  "rotate": {
+    "returncode": 0,
+    "output": "8/8 passed\n",
+    "error": "",
+    "answer_sha256": "7528f408fff73063ba95d7b06705c60e4208e3ef9b17b2e7bd31996cf93e0376",
+    "tests_sha256": "a64873f6194f3685e22fbb10a8369f74e2d35372df805091502312a93210030d"
+  },
+  "minCoins": {
+    "returncode": 0,
+    "output": "8/8 passed\n",
+    "error": "",
+    "answer_sha256": "fb4c744f5d2caad8213389c4118cc88e7a02474838d3e865bc3c0cdc4e8c12da",
+    "tests_sha256": "147f4e6bece4d19564db05220b3750a0380ac3f3037d0add8b18e2996cc92d95"
+  },
+  "schedule": {
+    "returncode": 0,
+    "output": "PASS empty day\nPASS overlaps and touching\nPASS clipped ends and short gaps\nPASS inclusive minimum\nPASS out of range and invalid bookings\nPASS fully booked\nPASS reversed day\nPASS duplicates and nested booking\n8/8 passed\n",
+    "error": "",
+    "answer_sha256": "13366523a67ec6c67059a73ad8ad456998b41777e59f09ec9d7314c8a1113e76",
+    "tests_sha256": "bb30f7fdf9dec428f017a414bf6d91c128c70670fb92d3e159ca9b028b4de3f0"
+  }
+}

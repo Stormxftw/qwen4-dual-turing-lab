@@ -1,0 +1,282 @@
+{
+  "results": [
+    [
+      {
+        "what": "reject Lone",
+        "got": 0,
+        "expected": 0,
+        "ok": true
+      },
+      {
+        "what": "reject Bo, bo",
+        "got": 0,
+        "expected": 0,
+        "ok": true
+      },
+      {
+        "what": "reject Q,,Z",
+        "got": 2,
+        "expected": 0,
+        "ok": false
+      },
+      {
+        "what": "reject a,b,c,d,e,f,g",
+        "got": 2,
+        "expected": 0,
+        "ok": false
+      },
+      {
+        "what": "trim and retain order",
+        "got": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "expected": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "ok": true
+      },
+      {
+        "what": "zero opening balance",
+        "got": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "ok": true
+      },
+      {
+        "what": "reject amount ",
+        "got": 0,
+        "expected": 0,
+        "ok": true
+      },
+      {
+        "what": "reject amount 0",
+        "got": 0,
+        "expected": 0,
+        "ok": true
+      },
+      {
+        "what": "reject amount -5",
+        "got": 0,
+        "expected": 0,
+        "ok": true
+      },
+      {
+        "what": "reject amount 1.234",
+        "got": 0,
+        "expected": 0,
+        "ok": true
+      },
+      {
+        "what": "reject blank description",
+        "got": 0,
+        "expected": 0,
+        "ok": true
+      },
+      {
+        "what": "three expenses",
+        "got": 3,
+        "expected": 3,
+        "ok": true
+      },
+      {
+        "what": "total",
+        "got": 2225,
+        "expected": 2225,
+        "ok": true
+      },
+      {
+        "what": "whole-trip split",
+        "got": [
+          -557,
+          765,
+          246,
+          -454
+        ],
+        "expected": [
+          -557,
+          765,
+          246,
+          -454
+        ],
+        "ok": true
+      },
+      {
+        "what": "repayments",
+        "got": true,
+        "expected": true,
+        "ok": true
+      },
+      {
+        "what": "expense detail",
+        "got": true,
+        "expected": true,
+        "ok": true
+      }
+    ],
+    [
+      {
+        "what": "reload",
+        "got": [
+          -557,
+          765,
+          246,
+          -454
+        ],
+        "expected": [
+          -557,
+          765,
+          246,
+          -454
+        ],
+        "ok": true
+      },
+      {
+        "what": "delete correct duplicate",
+        "got": true,
+        "expected": true,
+        "ok": true
+      },
+      {
+        "what": "remaining net",
+        "got": [
+          -356,
+          965,
+          -356,
+          -253
+        ],
+        "expected": [
+          -356,
+          965,
+          -356,
+          -253
+        ],
+        "ok": true
+      },
+      {
+        "what": "remaining total",
+        "got": 1423,
+        "expected": 1423,
+        "ok": true
+      }
+    ],
+    [
+      {
+        "what": "persist deletion",
+        "got": 2,
+        "expected": 2,
+        "ok": true
+      }
+    ],
+    [
+      {
+        "what": "reset persisted",
+        "got": 0,
+        "expected": 0,
+        "ok": true
+      },
+      {
+        "what": "can restart",
+        "got": true,
+        "expected": true,
+        "ok": true
+      },
+      {
+        "what": "settled",
+        "got": [
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0
+        ],
+        "ok": true
+      },
+      {
+        "what": "settled no transfers",
+        "got": 0,
+        "expected": 0,
+        "ok": true
+      },
+      {
+        "what": "literal text",
+        "got": true,
+        "expected": true,
+        "ok": true
+      },
+      {
+        "what": "one penny",
+        "got": [
+          -1,
+          1
+        ],
+        "expected": [
+          -1,
+          1
+        ],
+        "ok": true
+      },
+      {
+        "what": "wrap long description",
+        "got": true,
+        "expected": true,
+        "ok": true
+      }
+    ],
+    [
+      {
+        "what": "six travelers",
+        "got": [
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          4
+        ],
+        "expected": [
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          4
+        ],
+        "ok": true
+      },
+      {
+        "what": "small repayments",
+        "got": true,
+        "expected": true,
+        "ok": true
+      },
+      {
+        "what": "mobile fit",
+        "got": true,
+        "expected": true,
+        "ok": true
+      }
+    ]
+  ],
+  "errors": [],
+  "ui": {
+    "width": 390,
+    "scroll": 390,
+    "text": "Wayfare\n\nShared trip expenses, settled simply.\n\nAdd Expense\nDescription\nPaid by\nA\nB\nC\nD\nE\nF\nAmount (USD)\n Add Expense Reset Trip\nExpenses\nStay\nF\n$0.04\nDelete\nSummary\n\nTotal: $0.04\n\nA\n-$0.01\nB\n-$0.01\nC\n-$0.01\nD\n-$0.01\nE\n$0.00\nF\n$0.04\nSettlement\nA → F$0.01\nB → F$0.01\nC → F$0.01\nD → F$0.01"
+  }
+}

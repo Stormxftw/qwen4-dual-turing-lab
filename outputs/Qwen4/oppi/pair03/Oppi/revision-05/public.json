@@ -1,0 +1,90 @@
+{
+  "results": [
+    [
+      {
+        "what": "three travelers",
+        "got": 3,
+        "expected": 3,
+        "ok": true
+      },
+      {
+        "what": "one visible expense",
+        "got": 1,
+        "expected": 1,
+        "ok": true
+      },
+      {
+        "what": "total cents",
+        "got": 1000,
+        "expected": 1000,
+        "ok": true
+      },
+      {
+        "what": "net cents",
+        "got": [
+          666,
+          -333,
+          -333
+        ],
+        "expected": [
+          666,
+          -333,
+          -333
+        ],
+        "ok": true
+      },
+      {
+        "what": "repayments settle",
+        "got": true,
+        "expected": true,
+        "ok": true
+      }
+    ],
+    [
+      {
+        "what": "restored expense",
+        "got": 1,
+        "expected": 1,
+        "ok": true
+      },
+      {
+        "what": "restored balances",
+        "got": [
+          666,
+          -333,
+          -333
+        ],
+        "expected": [
+          666,
+          -333,
+          -333
+        ],
+        "ok": true
+      },
+      {
+        "what": "deleted",
+        "got": 0,
+        "expected": 0,
+        "ok": true
+      },
+      {
+        "what": "total after deletion",
+        "got": 0,
+        "expected": 0,
+        "ok": true
+      },
+      {
+        "what": "no zero transfers",
+        "got": 0,
+        "expected": 0,
+        "ok": true
+      }
+    ]
+  ],
+  "errors": [],
+  "ui": {
+    "width": 1280,
+    "scroll": 1280,
+    "text": "Wayfare\n\nShared trip expenses, settled simply.\n\nAdd Expense\nDescription\nPaid by\nAna\nBen\nCy\nAmount (USD)\n Add Expense Reset Trip\nExpenses\nSummary\n\nTotal: $0.00\n\nAna\n$0.00\nBen\n$0.00\nCy\n$0.00\nSettlement\n\nAll settled up!"
+  }
+}

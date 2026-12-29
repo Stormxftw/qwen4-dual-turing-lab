@@ -1,0 +1,36 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "REPLACE app.js 12 14\n  function save(data) {\n    localStorage.setItem(STORAGE_KEY, JSON.stringify(data));\n  }\n\n  function parseNames(raw) {"
+      }
+    }
+  ],
+  "created": 1798548207,
+  "model": "qwen4-35b-a3b-ud-q3-k-xl",
+  "system_fingerprint": "b13743-7635c1fd4",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 4197,
+    "total_tokens": 4238,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "id": "chatcmpl-26E4Jw7kSSjrw5xJbT7wZwrTmMOPOyqJ",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 4197,
+    "prompt_ms": 19845.06,
+    "prompt_per_token_ms": 4.728391708363117,
+    "prompt_per_second": 211.48840063975618,
+    "predicted_n": 41,
+    "predicted_ms": 1055.484,
+    "predicted_per_token_ms": 26.387099999999997,
+    "predicted_per_second": 37.897305880524954
+  }
+}

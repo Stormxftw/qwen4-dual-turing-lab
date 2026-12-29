@@ -1,0 +1,89 @@
+[
+  {
+    "run": 1,
+    "seconds": 13.062999999994645,
+    "finish": "stop",
+    "usage": {
+      "completion_tokens": 412,
+      "prompt_tokens": 183,
+      "total_tokens": 595,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 183,
+      "prompt_ms": 2769.309,
+      "prompt_per_token_ms": 15.132836065573771,
+      "prompt_per_second": 66.0814665319038,
+      "predicted_n": 412,
+      "predicted_ms": 10303.187,
+      "predicted_per_token_ms": 25.068581508515816,
+      "predicted_per_second": 39.89056978195193
+    },
+    "check": {
+      "returncode": 0,
+      "output": "PASS empty day\nPASS overlaps and touching\nPASS clipped ends and short gaps\nPASS inclusive minimum\nPASS out of range and invalid bookings\nPASS fully booked\nPASS reversed day\nPASS duplicates and nested booking\n8/8 passed\n",
+      "error": ""
+    }
+  },
+  {
+    "run": 2,
+    "seconds": 11.46799999999348,
+    "finish": "stop",
+    "usage": {
+      "completion_tokens": 412,
+      "prompt_tokens": 183,
+      "total_tokens": 595,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 183,
+      "prompt_ms": 1165.592,
+      "prompt_per_token_ms": 6.369355191256831,
+      "prompt_per_second": 157.00176391052787,
+      "predicted_n": 412,
+      "predicted_ms": 10261.238,
+      "predicted_per_token_ms": 24.966515815085156,
+      "predicted_per_second": 40.05364654830149
+    },
+    "check": {
+      "returncode": 0,
+      "output": "PASS empty day\nPASS overlaps and touching\nPASS clipped ends and short gaps\nPASS inclusive minimum\nPASS out of range and invalid bookings\nPASS fully booked\nPASS reversed day\nPASS duplicates and nested booking\n8/8 passed\n",
+      "error": ""
+    }
+  },
+  {
+    "run": 3,
+    "seconds": 10.875,
+    "finish": "stop",
+    "usage": {
+      "completion_tokens": 412,
+      "prompt_tokens": 183,
+      "total_tokens": 595,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 183,
+      "prompt_ms": 1252.232,
+      "prompt_per_token_ms": 6.84279781420765,
+      "prompt_per_second": 146.13905410499012,
+      "predicted_n": 412,
+      "predicted_ms": 9622.298,
+      "predicted_per_token_ms": 23.411917274939174,
+      "predicted_per_second": 42.71328948656547
+    },
+    "check": {
+      "returncode": 0,
+      "output": "PASS empty day\nPASS overlaps and touching\nPASS clipped ends and short gaps\nPASS inclusive minimum\nPASS out of range and invalid bookings\nPASS fully booked\nPASS reversed day\nPASS duplicates and nested booking\n8/8 passed\n",
+      "error": ""
+    }
+  }
+]

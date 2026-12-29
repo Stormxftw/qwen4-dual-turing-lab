@@ -1,0 +1,46 @@
+{
+  "results": [
+    {
+      "empty": true,
+      "labels": true,
+      "defaultStatus": true,
+      "blankCustomer": true,
+      "blankDevice": true,
+      "negative": true,
+      "blankPrice": true,
+      "zeroPrice": true,
+      "threeJobs": true,
+      "cents": true,
+      "open": true,
+      "fit": true
+    },
+    {
+      "reloadCreate": true,
+      "editValues": true,
+      "editUnique": true,
+      "editTotal": true,
+      "customerSearch": true,
+      "deviceSearch": true,
+      "combined": true,
+      "globalTotals": true,
+      "statusFilter": true,
+      "collected": true
+    },
+    {
+      "reloadEdit": true,
+      "deleteCorrect": true
+    },
+    {
+      "reloadDelete": true,
+      "plainText": true,
+      "quoteLabel": false,
+      "longValueFits": false
+    }
+  ],
+  "errors": [],
+  "ui": {
+    "width": 739,
+    "scroll": 739,
+    "text": "Bench Repair\n\nTicket Manager\n\nJOBS\n5\nTOTAL QUOTED\n$32.80\nAdd Ticket\nCustomer\nDevice\nPrice ($)\nStatus\nOpen\nReady\nCollected\nSave\nSearch\nFilter\nAll\nOpen\nReady\nCollected\nTickets\nAda — Pocket radio\n$0.00Open\nEditDelete\nKaito — Camera Pro\n$18.55Collected\nEditDelete\n<b>Pat</b> — Phone\n$4.25Open\nEditDelete\nJo \"Jay\" Lane — Console\n$3.00Open\nEditDelete\nRen — XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX\n$7.00Open\nEditDelete"
+  }
+}

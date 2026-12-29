@@ -1,0 +1,5 @@
+task,arm,turns,wall,input,generated,first_input,peak,prefill,decode,stop,ok,1280,390
+Binwise,Oppi,3,70.61,4966,270,1100,2657,35.557,6.6,automatic submission,True,37,37
+Binwise,Pi,3,71.312,5933,261,1568,2872,37.622,6.354,automatic submission,True,37,37
+Wayfare,Oppi,5,118.406,13869,805,1124,6295,71.159,20.26,automatic submission,True,59,59
+Wayfare,Pi,5,121.781,16297,574,1592,5050,79.856,14.035,automatic submission,True,59,59

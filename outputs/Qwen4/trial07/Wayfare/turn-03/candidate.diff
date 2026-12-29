@@ -1,0 +1,14 @@
+--- protected/app.js
++++ draft/app.js
+@@ -202,10 +202,9 @@
+     if (!amountStr) return;
+     const match = amountStr.match(/^(\d+)(?:\.(\d{1,2}))?$/);
+     if (!match) return;
+     const dollars = parseInt(match[1], 10);
+-    const centsStr = (match[2] || '').padEnd(2, '0');
+-    const cents = dollars * 100 + parseInt(centsStr, 10);
++    var names = raw.split(',').map(function(s) { return s.trim(); }).filter(function(s) { return s.length > 0; });
+     if (cents <= 0) return;
+     state.expenses.push({ description: desc, payer: payer, cents: cents });
+     save(state);
+     document.getElementById('description').value = '';

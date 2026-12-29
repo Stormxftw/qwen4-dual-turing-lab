@@ -1,0 +1,32 @@
+{
+  "lowerBound": {
+    "returncode": 0,
+    "output": "8/8 passed\n",
+    "error": ""
+  },
+  "unpack": {
+    "returncode": 0,
+    "output": "12/12 passed\n",
+    "error": ""
+  },
+  "rotate": {
+    "returncode": 0,
+    "output": "8/8 passed\n",
+    "error": ""
+  },
+  "minCoins": {
+    "returncode": 0,
+    "output": "8/8 passed\n",
+    "error": ""
+  },
+  "retryIds": {
+    "returncode": 0,
+    "output": "8/8 passed\n",
+    "error": ""
+  },
+  "negative_control": {
+    "returncode": 1,
+    "output": "7/12 passed\n",
+    "error": "[\"\"] Expected values to be strictly deep-equal:\n\nnull !== ''\n\n[\"1a2b\"] Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ 'aaaaaaaaaabbbbbbbbbbbbbbbbbbbb'\n- 'abb'\n\n[\"12z\"] Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ null\n- 'zzzzzzzzzzzz'\n\n[\"99a1z\"] Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ null\n- 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaz'\n\n[\"2a1a\"] Expected values to be strictly deep-equal:\n\nnull !== 'aaa'\n\n"
+  }
+}

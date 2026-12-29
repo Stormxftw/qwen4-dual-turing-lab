@@ -1,0 +1,42 @@
+{
+  "results": [
+    [
+      {
+        "what": "literal",
+        "got": true,
+        "expected": true,
+        "ok": true
+      },
+      {
+        "what": "no markup",
+        "got": true,
+        "expected": true,
+        "ok": true
+      },
+      {
+        "what": "trimmed",
+        "got": "Eli",
+        "expected": "Eli",
+        "ok": true
+      },
+      {
+        "what": "long saved",
+        "got": true,
+        "expected": true,
+        "ok": true
+      },
+      {
+        "what": "fit",
+        "got": true,
+        "expected": true,
+        "ok": true
+      }
+    ]
+  ],
+  "errors": [],
+  "ui": {
+    "width": 1280,
+    "scroll": 1280,
+    "text": "Repair Shop Work Orders\n\nClerk console \u2014 create, edit and track repair jobs\n\nWork Order Form\n\nCreating a new order.\n\nCustomer\nEquipment\nJob Description\nParts (USD)\nLabor Hours\nHourly Rate (USD)\nStatus\nReceived\nDiagnosing\nRepairing\nCompleted\nSave Order\nOrders\nSearch\nStatus Filter\nAll\nReceived\nDiagnosing\nRepairing\nCompleted\nEli\n\nEquipment: Scope\n\nXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX\n\nParts\n$2.00\nLabor\n0.25 h @ $4.00/h\nTotal\n$3.00\n\nStatus: Received\n\nEdit"
+  }
+}

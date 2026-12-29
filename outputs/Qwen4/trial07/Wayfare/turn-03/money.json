@@ -1,0 +1,32 @@
+{
+  "results": [
+    [
+      {
+        "what": "total cents",
+        "got": 0,
+        "expected": 150,
+        "ok": false
+      },
+      {
+        "what": "net cents",
+        "got": [
+          0,
+          0
+        ],
+        "expected": [
+          -75,
+          75
+        ],
+        "ok": false
+      }
+    ]
+  ],
+  "errors": [
+    "ReferenceError: raw is not defined\n    at HTMLButtonElement.<anonymous> (http://127.0.0.1:34003/app.js:206:17)\n    at click (<anonymous>:7:56)\n    at add (<anonymous>:9:238)\n    at <anonymous>:24:29"
+  ],
+  "ui": {
+    "width": 1280,
+    "scroll": 1280,
+    "text": "Wayfare\n\nShared trip expenses, settled simply.\n\nAdd Expense\nDescription\nPaid by\nJo\nLee\nAmount (USD)\n Add Expense Reset Trip\nExpenses\nSummary\n\nTotal: $0.00\n\nJo\n$0.00\nLee\n$0.00\nSettlement\n\nAll settled up!"
+  }
+}

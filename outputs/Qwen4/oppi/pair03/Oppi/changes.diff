@@ -1,0 +1,27 @@
+--- seed/app.js
++++ final/app.js
+@@ -177,8 +177,11 @@
+ 
+   document.getElementById('start').addEventListener('click', function() {
+     const raw = document.getElementById('names').value;
+-    const parts = raw.split(',').map(s => s.trim()).filter(s => s.length > 0);
++    const parts = raw.split(',').map(s => s.trim());
+     if (parts.length < 2 || parts.length > 6) {
++      return;
++    }
++    if (parts.some(s => s.length === 0)) {
+       return;
+     }
+     const seen = new Set();
+@@ -203,8 +206,9 @@
+     const match = amountStr.match(/^(\d+)(?:\.(\d{1,2}))?$/);
+     if (!match) return;
+     const dollars = parseInt(match[1], 10);
+-    const centsStr = match[2] || '0';
+-    const cents = dollars * 100 + parseInt(centsStr, 10);
++    const fracStr = match[2] || '';
++    const fracCents = fracStr === '' ? 0 : parseInt(fracStr.padEnd(2, '0'), 10);
++    const cents = dollars * 100 + fracCents;
+     if (cents <= 0) return;
+     state.expenses.push({ description: desc, payer: payer, cents: cents });
+     save(state);

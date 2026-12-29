@@ -1,0 +1,72 @@
+{
+  "action": "READ app.js 1 231",
+  "status": "ok",
+  "result": "1: (function() {\n2:   const STORAGE_KEY = 'wayfare-trip';\n3: \n4:   function load() {\n5:     try {\n6:       const d = JSON.parse(localStorage.getItem(STORAGE_KEY));\n7:       if (d && Array.isArray(d.names) && Array.isArray(d.expenses)) return d;\n8:     } catch(e) {}\n9:     return null;\n10:   }\n11: \n12:   function save(data) {\n13:     localStorage.setItem(STORAGE_KEY, JSON.stringify(data));\n14: function parseNames(raw) {\n15:   var parts = raw.split(',');\n16:   var seen = {};\n17:   var names = [];\n18:   for (var i = 0; i < parts.length; i++) {\n19:     var trimmed = parts[i].trim();\n20:     if (trimmed === '') continue;\n21:     var key = trimmed.toLowerCase();\n22:     if (seen[key]) continue;\n23:     seen[key] = true;\n24:     names.push(trimmed);\n25:   }\n26:   return names;\n27: }\n28:   function formatMoney(cents) {\n29:     const abs = Math.abs(cents);\n30:     const dollars = Math.floor(abs / 100);\n31:     const c = abs % 100;\n32:     const sign = cents < 0 ? '-' : '';\n33:     return sign + '$' + dollars + '.' + (c < 10 ? '0' : '') + c;\n34:   }\n35: \n36:   function computeBalances(names, expenses) {\n37:     const n = names.length;\n38:     let totalCents = 0;\n39:     for (const e of expenses) totalCents += e.cents;\n40:     const baseCents = Math.floor(totalCents / n);\n41:     const remainder = totalCents % n;\n42:     const balances = {};\n43:     for (let i = 0; i < n; i++) {\n44:       const owed = baseCents + (i < remainder ? 1 : 0);\n45:       balances[names[i]] = -owed;\n46:     }\n47:     for (const e of expenses) {\n48:       balances[e.payer] += e.cents;\n49:     }\n50:     return balances;\n51:   }\n52: \n53:   function computeTransfers(balances, names) {\n54:     const creditors = [];\n55:     const debtors = [];\n56:     for (const name of names) {\n57:       const b = balances[name];\n58:       if (b > 0) creditors.push({ name, amount: b });\n59:       else if (b < 0) debtors.push({ name, amount: -b });\n60:     }\n61:     creditors.sort((a, b) => b.amount - a.amount);\n62:     debtors.sort((a, b) => b.amount - a.amount);\n63:     const transfers = [];\n64:     let ci = 0, di = 0;\n65:     while (ci < creditors.length && di < debtors.length) {\n66:       const pay = Math.min(creditors[ci].amount, debtors[di].amount);\n67:       if (pay > 0) {\n68:         transfers.push({ from: debtors[di].name, to: creditors[ci].name, cents: pay });\n69:       }\n70:       creditors[ci].amount -= pay;\n71:       debtors[di].amount -= pay;\n72:       if (creditors[ci].amount === 0) ci++;\n73:       if (debtors[di].amount === 0) di++;\n74:     }\n75:     return transfers;\n76:   }\n77: \n78:   function render() {\n79:     const setupSection = document.getElementById('setup-section');\n80:     const tripSection = document.getElementById('trip-section');\n81: \n82:     if (!state) {\n83:       setupSection.style.display = '';\n84:       tripSection.style.display = 'none';\n85:       return;\n86:     }\n87: \n88:     setupSection.style.display = 'none';\n89:     tripSection.style.display = '';\n90: \n91:     const payerSelect = document.getElementById('payer');\n92:     payerSelect.innerHTML = '';\n93:     for (const name of state.names) {\n94:       const opt = document.createElement('option');\n95:       opt.value = name;\n96:       opt.textContent = name;\n97:       payerSelect.appendChild(opt);\n98:     }\n99: \n100:     const expenseList = document.getElementById('expense-list');\n101:     expenseList.innerHTML = '';\n102:     for (let i = 0; i < state.expenses.length; i++) {\n103:       const e = state.expenses[i];\n104:       const row = document.createElement('div');\n105:       row.className = 'expense';\n106:       const desc = document.createElement('span');\n107:       desc.className = 'expense-desc';\n108:       desc.textContent = e.description;\n109:       const payer = document.createElement('span');\n110:       payer.className = 'expense-payer';\n111:       payer.textContent = e.payer;\n112:       const amt = document.createElement('span');\n113:       amt.className = 'expense-amount';\n114:       amt.textContent = formatMoney(e.cents);\n115:       const del = document.createElement('button');\n116:       del.className = 'delete';\n117:       del.textContent = 'Delete';\n118:       del.setAttribute('data-index', i);\n119:       del.addEventListener('click', function() {\n120:         state.expenses.splice(i, 1);\n121:         save(state);\n122:         render();\n123:       });\n124:       row.appendChild(desc);\n125:       row.appendChild(payer);\n126:       row.appendChild(amt);\n127:       row.appendChild(del);\n128:       expenseList.appendChild(row);\n129:     }\n130: \n131:     let totalCents = 0;\n132:     for (const e of state.expenses) totalCents += e.cents;\n133:     document.getElementById('total').textContent = formatMoney(totalCents);\n134: \n135:     const balances = computeBalances(state.names, state.expenses);\n136:     const balancesDiv = document.getElementById('balances');\n137:     balancesDiv.innerHTML = '';\n138:     for (const name of state.names) {\n139:       const row = document.createElement('div');\n140:       row.className = 'balance';\n141:       const nameSpan = document.createElement('span');\n142:       nameSpan.className = 'balance-name';\n143:       nameSpan.textContent = name;\n144:       const netSpan = document.createElement('span');\n145:       netSpan.className = 'net';\n146:       netSpan.textContent = formatMoney(balances[name]);\n147:       row.appendChild(nameSpan);\n148:       row.appendChild(netSpan);\n149:       balancesDiv.appendChild(row);\n150:     }\n151: \n152:     const transfers = computeTransfers(balances, state.names);\n153:     const transfersDiv = document.getElementById('transfers');\n154:     transfersDiv.innerHTML = '';\n155:     if (transfers.length === 0) {\n156:       const p = document.createElement('p');\n157:       p.className = 'settled';\n158:       p.textContent = 'All settled up!';\n159:       transfersDiv.appendChild(p);\n160:     } else {\n161:       for (const t of transfers) {\n162:         const row = document.createElement('div');\n163:         row.className = 'transfer';\n164:         const fromSpan = document.createElement('span');\n165:         fromSpan.className = 'from';\n166:         fromSpan.textContent = t.from;\n167:         const arrow = document.createElement('span');\n168:         arrow.textContent = ' → ';\n169:         const toSpan = document.createElement('span');\n170:         toSpan.className = 'to';\n171:         toSpan.textContent = t.to;\n172:         const sumSpan = document.createElement('span');\n173:         sumSpan.className = 'sum';\n174:         sumSpan.textContent = formatMoney(t.cents);\n175:         row.appendChild(fromSpan);\n176:         row.appendChild(arrow);\n177:         row.appendChild(toSpan);\n178:         row.appendChild(sumSpan);\n179:         transfersDiv.appendChild(row);\n180:       }\n181:     }\n182:   }\n183: \n184:   document.getElementById('start').addEventListener('click', function() {\n185:     const raw = document.getElementById('names').value;\n186:     const parts = raw.split(',').map(s => s.trim()).filter(s => s.length > 0);\n187:     if (parts.length < 2 || parts.length > 6) {\n188:       return;\n189:     }\n190:     const seen = new Set();\n191:     for (const p of parts) {\n192:       const lower = p.toLowerCase();\n193:       if (seen.has(lower)) return;\n194:       seen.add(lower);\n195:     }\n196:     state = { names: parts, expenses: [] };\n197:     save(state);\n198:     document.getElementById('names').value = '';\n199:     render();\n200:   });\n201: \n202:   document.getElementById('add').addEventListener('click', function() {\n203:     if (!state) return;\n204:     const desc = document.getElementById('description').value.trim();\n205:     if (!desc) return;\n206:     const payer = document.getElementById('payer').value;\n207:     const amountStr = document.getElementById('amount').value.trim();\n208:     if (!amountStr) return;\n209:     const match = amountStr.match(/^(\\d+)(?:\\.(\\d{1,2}))?$/);\n210:     if (!match) return;\n211:     const dollars = parseInt(match[1], 10);\n212:     const centsStr = (match[2] || '').padEnd(2, '0');\n213:     const cents = dollars * 100 + parseInt(centsStr, 10);\n214:     if (cents <= 0) return;\n215:     state.expenses.push({ description: desc, payer: payer, cents: cents });\n216:     save(state);\n217:     document.getElementById('description').value = '';\n218:     document.getElementById('amount').value = '';\n219:     render();\n220:   });\n221: \n222:   document.getElementById('reset').addEventListener('click', function() {\n223:     if (confirm('Reset this trip? All data will be cleared.')) {\n224:       clearStorage();\n225:       state = null;\n226:       render();\n227:     }\n228:   });\n229: \n230:   render();\n231: })();",
+  "seconds": 6.657000000006519,
+  "utc": "2026-12-29T12:43:06.423351+00:00",
+  "hashes": {
+    "PLAN.md": "ed695e163fc984c843e43c2560d8a10b44954798d705835c2584147655d9edbd",
+    "index.html": "d76ffc5463ef16269e84e19a619ab4270e61ddf6fe1c15353f3e74b00946aff3",
+    "app.js": "8b52ae96f6e82335de5b861784cd67a97b25c0141c56833e6eca501e5886c7c0",
+    "style.css": "0b83b990c462b4b70883d9c8349bcb391542446b2ff04df3e4f21e8fc015eb52",
+    "README.md": "a291290277b00bc637035ce70a880a7075543e9c32f09768533b3719d164fe8d"
+  },
+  "browser": {
+    "passed": 1,
+    "total": 7,
+    "failed": [
+      {
+        "what": "three travelers",
+        "got": 0,
+        "expected": 3,
+        "ok": false
+      },
+      {
+        "what": "workflow error",
+        "got": "Error: Missing payer Ana",
+        "expected": "no errors",
+        "ok": false
+      },
+      {
+        "what": "restored expense",
+        "got": 0,
+        "expected": 1,
+        "ok": false
+      },
+      {
+        "what": "restored balances",
+        "got": [],
+        "expected": [
+          666,
+          -333,
+          -333
+        ],
+        "ok": false
+      },
+      {
+        "what": "workflow error",
+        "got": "Error: Missing button",
+        "expected": "no errors",
+        "ok": false
+      },
+      {
+        "what": "workflow error",
+        "got": "Error: Missing payer Lee",
+        "expected": "no errors",
+        "ok": false
+      }
+    ],
+    "errors": [
+      "SyntaxError: Unexpected token ')'",
+      "SyntaxError: Unexpected token ')'",
+      "SyntaxError: Unexpected token ')'",
+      "SyntaxError: Unexpected token ')'",
+      "SyntaxError: Unexpected token ')'"
+    ],
+    "width": 1280,
+    "scroll": 1280,
+    "mobile_width": 390
+  },
+  "idle": 1,
+  "repeats": 1
+}

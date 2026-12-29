@@ -1,0 +1,57 @@
+{
+  "start": "2026-12-28T17:38:49.340186+00:00",
+  "seconds": 4.23399999999674,
+  "request": {
+    "model": "qwen4-35b-a3b-ud-q3-k-xl",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write one plain JavaScript function. rotate(grid) returns a new rectangular matrix rotated 90 degrees clockwise. Input is an array of equal-length rows of integers. Return [] for no rows or zero columns. Do not mutate inputs. Return only function source without tests, imports, exports, prose or Markdown."
+      }
+    ],
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 768,
+    "cache_prompt": false,
+    "stream": false,
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "```javascript\nfunction rotate(grid) {\n  if (!grid || grid.length === 0 || grid[0].length === 0) return [];\n  var rows = grid.length;\n  var cols = grid[0].length;\n  var result = [];\n  for (var c = 0; c < cols; c++) {\n    var row = [];\n    for (var r = rows - 1; r >= 0; r--) {\n      row.push(grid[r][c]);\n    }\n    result.push(row);\n  }\n  return result;\n}\n```"
+        }
+      }
+    ],
+    "created": 1798479533,
+    "model": "qwen4-35b-a3b-ud-q3-k-xl",
+    "system_fingerprint": "b13743-7635c1fd4",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 130,
+      "prompt_tokens": 84,
+      "total_tokens": 214,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-b26iXnpJHbcr7SDpW9EQCMgOaZhB6zB4",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 84,
+      "prompt_ms": 704.521,
+      "prompt_per_token_ms": 8.387154761904762,
+      "prompt_per_second": 119.22994488453858,
+      "predicted_n": 130,
+      "predicted_ms": 3484.596,
+      "predicted_per_token_ms": 27.012372093023256,
+      "predicted_per_second": 37.02007348915054
+    }
+  }
+}

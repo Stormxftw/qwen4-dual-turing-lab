@@ -1,0 +1,20 @@
+{
+  "results": [
+    [
+      {
+        "what": "reject Q,,Z",
+        "got": 0,
+        "expected": 0,
+        "ok": true
+      }
+    ]
+  ],
+  "errors": [
+    "SyntaxError: Unexpected token ')'"
+  ],
+  "ui": {
+    "width": 1280,
+    "scroll": 1280,
+    "text": "Wayfare\n\nShared trip expenses, settled simply.\n\nStart a Trip\nTraveler names (comma-separated)\n Start Trip"
+  }
+}

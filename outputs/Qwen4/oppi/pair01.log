@@ -1,0 +1,16 @@
+2026-12-29T13:41:22.822648+00:00 Oppi
+Released the server working set once after model load.
+Traceback (most recent call last):
+  File "G:\codexprojs\2026-12-28\arete-turing\outputs\Qwen4\oppi\lab.py", line 85, in <module>
+    for mode in modes:session(mode,out)
+                      ^^^^^^^^^^^^^^^^^
+  File "G:\codexprojs\2026-12-28\arete-turing\outputs\Qwen4\oppi\lab.py", line 67, in session
+    result=run(mode=='Oppi',files,task,d,handle)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\codexprojs\2026-12-28\arete-turing\outputs\Qwen4\oppi\bridge.py", line 27, in run
+    send(handle(obj))
+         ^^^^^^^^^^^
+  File "G:\codexprojs\2026-12-28\arete-turing\outputs\Qwen4\oppi\lab.py", line 48, in handle
+    assert all(isinstance(m.get('content'),(str,type(None))) for m in body['messages'])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

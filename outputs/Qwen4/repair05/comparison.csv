@@ -1,0 +1,4 @@
+run,reason,turns,wall_s,prompt,generated,peak,prefill_s,decode_s,decode_tps,errors,blocked
+run-20261229T121206Z,no progress stop,9,141.76,19960,508,4150,101.867,12.03,42.23,2,2
+run-20261229T124144Z,no progress stop,12,242.523,26558,2308,4238,139.011,62.733,36.79,0,2
+run-20261229T125527Z,automatic submission,5,112.249,11855,255,3984,68.632,6.274,40.64,0,0

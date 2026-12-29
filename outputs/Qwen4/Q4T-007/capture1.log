@@ -1,0 +1,24 @@
+ABI 80 192 56
+ggml_cuda_init: found 2 CUDA devices (Total VRAM: 16383 MiB):
+ggml_cuda_init: driver 13.5, runtime 12.5
+  Device 0: NVIDIA GeForce RTX 2080, compute capability 7.5, VMM: yes, VRAM: 8191 MiB
+  Device 1: NVIDIA GeForce RTX 2070 SUPER, compute capability 7.5, VMM: yes, VRAM: 8191 MiB
+load_backend: loaded CUDA backend from G:\codexprojs\2026-12-28\arete-turing\work\runtime\b13743-cuda12.4\ggml-cuda.dll
+load_backend: loaded RPC backend from G:\codexprojs\2026-12-28\arete-turing\work\runtime\b13743-cuda12.4\ggml-rpc.dll
+load_backend: loaded CPU backend from G:\codexprojs\2026-12-28\arete-turing\work\runtime\b13743-cuda12.4\ggml-cpu-haswell.dll
+['ggml-cpu-haswell.dll']
+[512, 2048, 512, 1, 0, 0, 1, 4, 4] [0, -1, -1, -1, -1] [1, -1, 1, 0]
+Traceback (most recent call last):
+  File "G:\codexprojs\2026-12-28\arete-turing\outputs\Qwen4\Q4T-007\capture.py", line 80, in <module>
+    bind(b.cpu, "ggml_backend_cpu_buffer_type", P)(),
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\codexprojs\2026-12-28\arete-turing\outputs\Qwen4\Q4T-007\../Q4T-005\backend.py", line 17, in bind
+    f = getattr(lib, name)
+        ^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\ctypes\__init__.py", line 392, in __getattr__
+    func = self.__getitem__(name)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\ctypes\__init__.py", line 397, in __getitem__
+    func = self._FuncPtr((name_or_ordinal, self))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: function 'ggml_backend_cpu_buffer_type' not found

@@ -1,0 +1,9 @@
+{
+  "result": {
+    "returncode": 0,
+    "output": "8/8 passed\n",
+    "error": ""
+  },
+  "tests": "a64873f6194f3685e22fbb10a8369f74e2d35372df805091502312a93210030d",
+  "code": "7528f408fff73063ba95d7b06705c60e4208e3ef9b17b2e7bd31996cf93e0376"
+}

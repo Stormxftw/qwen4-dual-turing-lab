@@ -1,0 +1,5 @@
+turn,input,output,prefill_ms,decode_ms,tools,finish
+1,1302,979,16304.228,25897.407,write,tool_calls
+2,2309,1378,9290.787,35987.314,write,tool_calls
+3,3716,1942,14270.062,55066.214,write,tool_calls
+4,5753,678,22438.409,17357.072,write,tool_calls

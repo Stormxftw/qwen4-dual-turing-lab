@@ -1,0 +1,9 @@
+automatic submission 4 turns. Source and controller verified.
+{'prompt': 5955, 'generated': 337, 'elapsed': 55.3289999999688, 'prefill_ms': 39099.784, 'decode_ms': 8728.539} peak 2151
+no progress stop 7 turns. Source and controller verified.
+{'prompt': 9291, 'generated': 1022, 'elapsed': 97.2500000000291, 'prefill_ms': 55837.117, 'decode_ms': 33390.861} peak 2188
+1 same payload True same reply True
+2 same payload True same reply True
+3 same payload False same reply False
+4 same payload False same reply False
+same final files False

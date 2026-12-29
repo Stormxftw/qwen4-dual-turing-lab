@@ -1,0 +1,57 @@
+{
+  "start": "2026-12-28T17:40:59.320093+00:00",
+  "seconds": 4.719000000011874,
+  "request": {
+    "model": "qwen4-35b-a3b-ud-q3-k-xl",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write one plain JavaScript function. minCoins(coins, total) returns the fewest coins needed to make the nonnegative integer total exactly, or -1 if impossible. Denominations are positive integers, unsorted, possibly duplicated. Unlimited copies. Use dynamic programming. Do not mutate inputs. Return only function source without tests, imports, exports, prose or Markdown."
+      }
+    ],
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 768,
+    "cache_prompt": false,
+    "stream": false,
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "```javascript\nfunction minCoins(coins, total) {\n  const dp = new Array(total + 1).fill(Infinity);\n  dp[0] = 0;\n  for (let amount = 1; amount <= total; amount++) {\n    for (let i = 0; i < coins.length; i++) {\n      const coin = coins[i];\n      if (coin <= amount && dp[amount - coin] + 1 < dp[amount]) {\n        dp[amount] = dp[amount - coin] + 1;\n      }\n    }\n  }\n  return dp[total] === Infinity ? -1 : dp[total];\n}\n```"
+        }
+      }
+    ],
+    "created": 1798479664,
+    "model": "qwen4-35b-a3b-ud-q3-k-xl",
+    "system_fingerprint": "b13743-7635c1fd4",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 152,
+      "prompt_tokens": 97,
+      "total_tokens": 249,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-uMD7q5tqplmweIWJHkE68dLnH7cXlpyE",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 97,
+      "prompt_ms": 738.11,
+      "prompt_per_token_ms": 7.609381443298969,
+      "prompt_per_second": 131.4167265041796,
+      "predicted_n": 152,
+      "predicted_ms": 3945.587,
+      "predicted_per_token_ms": 26.12971523178808,
+      "predicted_per_second": 38.27060460205288
+    }
+  }
+}

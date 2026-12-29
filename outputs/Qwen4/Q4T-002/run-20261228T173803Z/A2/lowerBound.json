@@ -1,0 +1,57 @@
+{
+  "start": "2026-12-28T17:41:18.367014+00:00",
+  "seconds": 3.1719999999913853,
+  "request": {
+    "model": "qwen4-35b-a3b-ud-q3-k-xl",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write one plain JavaScript function. lowerBound(a, x) returns the first index whose value is >= x in an ascending array of integers, or the length if none. Duplicates allowed. Use O(log n) time. Do not mutate inputs. Return only function source without tests, imports, exports, prose or Markdown."
+      }
+    ],
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 768,
+    "cache_prompt": false,
+    "stream": false,
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "```javascript\nfunction lowerBound(a, x) {\n  let lo = 0;\n  let hi = a.length;\n  while (lo < hi) {\n    const mid = (lo + hi) >>> 1;\n    if (a[mid] < x) {\n      lo = mid + 1;\n    } else {\n      hi = mid;\n    }\n  }\n  return lo;\n}\n```"
+        }
+      }
+    ],
+    "created": 1798479681,
+    "model": "qwen4-35b-a3b-ud-q3-k-xl",
+    "system_fingerprint": "b13743-7635c1fd4",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 97,
+      "prompt_tokens": 88,
+      "total_tokens": 185,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-K50sRrdKKe27hV1AR1zzFnMS1ypH22AM",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 88,
+      "prompt_ms": 693.885,
+      "prompt_per_token_ms": 7.885056818181818,
+      "prompt_per_second": 126.82216793849126,
+      "predicted_n": 97,
+      "predicted_ms": 2433.806,
+      "predicted_per_token_ms": 25.352145833333335,
+      "predicted_per_second": 39.44439285629175
+    }
+  }
+}

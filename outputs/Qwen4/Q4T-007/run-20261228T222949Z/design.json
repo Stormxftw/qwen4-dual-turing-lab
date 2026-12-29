@@ -1,0 +1,17 @@
+{
+  "python": "3.12.5 (tags/v3.12.5:ff3bc82, Aug  6 2024, 20:45:27) [MSC v.1940 64 bit (AMD64)]",
+  "numpy": "2.2.3",
+  "hashes": {
+    "trace.npz": "a2ad2537a210d73a29889fea7c264e13d9af12f7bf258abb89b1c39824a3cf92",
+    "capture.py": "3c2559c94d87b07380023b8e856ba3a540c70234fdc5da6a9b5be26ea50802f9",
+    "protocol.md": "f2211bcf3bbf54c65e942fcc888557246c7dde846fef78dbeb0c434880e2f9ee",
+    "replay.py": "bcbd88fbe6fec262a35719cb1ef0fc1fb028e38f4e1bc8dc382284b012d9379d",
+    "..\\Q4T-005\\backend.py": "121b1af194301f043a5df4b96137c38c6d32dbe245c83a2865562f1f30e5e439",
+    "..\\Q4T-006\\encoded.json": "98a1e0d45b31a1e16f4fca821c350a83f815fa150fea9502e7cfec5339675348",
+    "G:\\codexprojs\\2026-12-28\\arete-turing\\work\\runtime\\b13743-cuda12.4\\ggml-cpu-haswell.dll": "1bd02c80b800355a25bc14f52b135b8900d197c065c122d7438f741b3a45bcfe",
+    "G:\\codexprojs\\2026-12-28\\arete-turing\\work\\runtime\\b13743-cuda12.4\\ggml-base.dll": "4005553bb5a97f6b7a12d9c35a8a5f99e3ca51a15128b84b9a6cbfb86cd1f77f",
+    "G:\\codexprojs\\2026-12-28\\arete-turing\\work\\runtime\\b13743-cuda12.4\\llama.dll": "aff2de7c566a3d1fa8cbe2deca3573792ad32a391ff0a6564cccf39429329c80",
+    "G:\\codexprojs\\2026-12-28\\arete-turing\\work\\runtime\\b13743-cuda12.4\\ggml-cuda.dll": "051d314d5240cf1949512b1d0cd5d740ad1fbcf4cf097fbb2da05865481b2cb1",
+    "G:\\codexprojs\\2026-12-28\\arete-turing\\work\\runtime\\b13743-cuda12.4\\libomp.dll": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40"
+  }
+}

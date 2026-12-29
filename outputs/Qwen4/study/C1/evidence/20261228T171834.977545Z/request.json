@@ -1,0 +1,17 @@
+{
+  "model": "qwen4-35b-a3b-ud-q3-k-xl",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Implement this function in plain JavaScript for a calendar scheduling tool:\n\nfunction findFreeSlots(bookings, dayStart, dayEnd, minimumLength)\n\nAll values are integer minutes. Each booking is a two-element array [start, end].\nReturn the free half-open intervals within [dayStart, dayEnd) as arrays of two integers,\nin ascending order. Return only nonempty slots whose duration is at least minimumLength.\nBookings may be unsorted, overlap, touch, extend past either boundary, or lie outside\nthe day. Ignore empty or reversed bookings. Do not mutate the bookings array or its\nentries. Return [] if dayEnd <= dayStart. Assume minimumLength is nonnegative.\n\nReturn only the function source, without prose, exports, or Markdown fences."
+    }
+  ],
+  "temperature": 0,
+  "seed": 42,
+  "max_tokens": 768,
+  "cache_prompt": false,
+  "stream": false,
+  "chat_template_kwargs": {
+    "enable_thinking": false
+  }
+}

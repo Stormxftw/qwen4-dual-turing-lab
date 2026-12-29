@@ -1,0 +1,11 @@
+group,task,text,top5_stream
+P,lowerBound,True,True
+P,unpack,True,True
+P,retryIds,True,True
+P,rotate,True,True
+P,minCoins,True,True
+L,lowerBound,True,True
+L,unpack,True,True
+L,retryIds,True,True
+L,rotate,True,True
+L,minCoins,True,True

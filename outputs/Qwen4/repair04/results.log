@@ -1,0 +1,68 @@
+wall 242.522869
+baseline 1280 41 59 False
+run-20261229T124144Z 1280 28 59 False
+run-20261229T124144Z 390 28 59 False
+--- a/app.js
++++ b/app.js
+@@ -13,213 +13,210 @@
+     localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+   }
+ 
+-  function clearStorage() {
++  function parseNames(raw) {
++    var parts = raw.split(',');
++    var seen = {};
++    var names = [];
++    for (var i = 0; i < parts.length; i++) {
++      var trimmed = parts[i].trim();
++      if (trimmed === '') continue;
++      var key = trimmed.toLowerCase();
++      if (seen[key]) continue;
++      seen[key] = true;
++      names.push(trimmed);
++    }
++    return names;
++  }
++
++  function formatMoney(cents) {
++    var sign = cents < 0 ? '-' : '';
++    var abs = Math.abs(cents);
++    var dollars = Math.floor(abs / 100);
++    var rem = abs % 100;
++    return sign + '$' + dollars + '.' + (rem < 10 ? '0' : '') + rem;
++  }
++
++  var state = null;
++
++  function startTrip(names) {
++    state = { names: names, expenses: [] };
++    save(state);
++    document.getElementById('setup-section').style.display = 'none';
++    document.getElementById('trip-section').style.display = '';
++    populatePayer();
++    render();
++  }
++
++  function populatePayer() {
++    var sel = document.getElementById('payer');
++    sel.innerHTML = '';
++    for (var i = 0; i < state.names.length; i++) {
++      var opt = document.createElement('option');
++      opt.value = state.names[i];
++      opt.textContent = state.names[i];
++      sel.appendChild(opt);
++    }
++  }
++
++  function addExpense(desc, payer, amountStr) {
++    var match = amountStr.match(/^(\d+)(?:\.(\d{1,2}))?$/);
++    if (!match) return false;
++    var dollars = parseInt(match[1], 10);
++    var cents = 0;
++    if (match[2]) {
++      if (match[2].length === 1) cents = parseInt(match[2], 10) * 10;
++      else cents = parseInt(match[2], 10);
++    }
++    var totalCents = dollars * 100 + cents;
++    if (
+71 original hashes verified

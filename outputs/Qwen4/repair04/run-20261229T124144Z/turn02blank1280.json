@@ -1,0 +1,24 @@
+{
+  "results": [
+    [
+      {
+        "what": "setup remains visible",
+        "got": false,
+        "expected": true,
+        "ok": false
+      },
+      {
+        "what": "trip not saved",
+        "got": "{\"names\":[\"Q\",\"Z\"],\"expenses\":[]}",
+        "expected": null,
+        "ok": false
+      }
+    ]
+  ],
+  "errors": [],
+  "ui": {
+    "width": 1280,
+    "scroll": 1280,
+    "text": "Wayfare\n\nShared trip expenses, settled simply.\n\nAdd Expense\nDescription\nPaid by\nQ\nZ\nAmount (USD)\n Add Expense Reset Trip\nExpenses\nSummary\n\nTotal: $0.00\n\nQ\n$0.00\nZ\n$0.00\nSettlement\n\nAll settled up!"
+  }
+}

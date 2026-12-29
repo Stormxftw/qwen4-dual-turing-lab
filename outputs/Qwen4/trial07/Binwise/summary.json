@@ -1,0 +1,16 @@
+{
+  "task": "Binwise",
+  "stop": "automatic submission",
+  "turns": 4,
+  "drafts": 1,
+  "rescued": 1,
+  "diff_prompts": 2,
+  "diff_calls": 0,
+  "wall": 80.439,
+  "prompt": 5803,
+  "generated": 343,
+  "peak": 2151,
+  "prefill": 40.188,
+  "decode": 8.987,
+  "decode_rate": 38.17
+}

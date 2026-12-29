@@ -1,0 +1,62 @@
+{
+  "results": [
+    [
+      {
+        "what": "invalid storage",
+        "got": "{\"stock\":{\"B12\":12,\"T04\":6,\"P10\":10},\"entries\":[{\"code\":\"T04\",\"delta\":2}]}",
+        "expected": "{\"stock\":{\"B12\":12,\"T04\":6,\"P10\":10},\"entries\":[{\"code\":\"T04\",\"delta\":2}]}",
+        "ok": true
+      },
+      {
+        "what": "invalid log",
+        "got": [
+          "Tape+2"
+        ],
+        "expected": [
+          "Tape+2"
+        ],
+        "ok": true
+      },
+      {
+        "what": "invalid stock",
+        "got": [
+          "12",
+          "6",
+          "10"
+        ],
+        "expected": [
+          "12",
+          "6",
+          "10"
+        ],
+        "ok": true
+      },
+      {
+        "what": "above dynamic cap",
+        "got": [
+          "12",
+          "6",
+          "10"
+        ],
+        "expected": [
+          "12",
+          "6",
+          "10"
+        ],
+        "ok": true
+      },
+      {
+        "what": "still one",
+        "got": 1,
+        "expected": 1,
+        "ok": true
+      }
+    ]
+  ],
+  "errors": [],
+  "ui": {
+    "width": 1280,
+    "scroll": 1280,
+    "text": "\u25a5 \u00a0 BINWISE\nWorkshop \u00a0 / \u00a0 01\nSupply room\nBolts\n12\nTape\n6\nPads\n10\nMove stock\nItem\nBolts\nTape\nPads\nAction\nIssue\nReceive\nUnits\nRecord\nInsufficient stock.\nMovement log\nUndo latest\nTape\n+2\nLOCAL INVENTORY \u00a0 / \u00a0 Stored in this browser"
+  }
+}

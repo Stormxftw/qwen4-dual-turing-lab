@@ -1,0 +1,584 @@
+{
+  "1280gate": {
+    "expected": 13,
+    "ok": false,
+    "report": {
+      "passed": 3,
+      "total": 11,
+      "failed": [
+        {
+          "what": "three travelers",
+          "got": 0,
+          "expected": 3,
+          "ok": false
+        },
+        {
+          "what": "one visible expense",
+          "got": 0,
+          "expected": 1,
+          "ok": false
+        },
+        {
+          "what": "net cents",
+          "got": [],
+          "expected": [
+            666,
+            -333,
+            -333
+          ],
+          "ok": false
+        },
+        {
+          "what": "repayments settle",
+          "got": false,
+          "expected": true,
+          "ok": false
+        },
+        {
+          "what": "restored expense",
+          "got": 0,
+          "expected": 1,
+          "ok": false
+        },
+        {
+          "what": "restored balances",
+          "got": [],
+          "expected": [
+            666,
+            -333,
+            -333
+          ],
+          "ok": false
+        },
+        {
+          "what": "workflow error",
+          "got": "Error: Missing button",
+          "expected": "no errors",
+          "ok": false
+        },
+        {
+          "what": "net cents",
+          "got": [],
+          "expected": [
+            -75,
+            75
+          ],
+          "ok": false
+        }
+      ],
+      "errors": [],
+      "width": 1280,
+      "scroll": 1280
+    }
+  },
+  "1280original": {
+    "expected": 31,
+    "ok": false,
+    "report": {
+      "passed": 14,
+      "total": 29,
+      "failed": [
+        {
+          "what": "trim and retain order",
+          "got": [],
+          "expected": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "ok": false
+        },
+        {
+          "what": "zero opening balance",
+          "got": [],
+          "expected": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "ok": false
+        },
+        {
+          "what": "three expenses",
+          "got": 0,
+          "expected": 3,
+          "ok": false
+        },
+        {
+          "what": "whole-trip split",
+          "got": [],
+          "expected": [
+            -557,
+            765,
+            246,
+            -454
+          ],
+          "ok": false
+        },
+        {
+          "what": "repayments",
+          "got": false,
+          "expected": true,
+          "ok": false
+        },
+        {
+          "what": "expense detail",
+          "got": false,
+          "expected": true,
+          "ok": false
+        },
+        {
+          "what": "reload",
+          "got": [],
+          "expected": [
+            -557,
+            765,
+            246,
+            -454
+          ],
+          "ok": false
+        },
+        {
+          "what": "workflow error",
+          "got": "TypeError: Cannot read properties of undefined (reading 'querySelector')",
+          "expected": "no errors",
+          "ok": false
+        },
+        {
+          "what": "persist deletion",
+          "got": 0,
+          "expected": 2,
+          "ok": false
+        },
+        {
+          "what": "settled",
+          "got": [],
+          "expected": [
+            0,
+            0
+          ],
+          "ok": false
+        },
+        {
+          "what": "literal text",
+          "got": false,
+          "expected": true,
+          "ok": false
+        },
+        {
+          "what": "one penny",
+          "got": [],
+          "expected": [
+            -1,
+            1
+          ],
+          "ok": false
+        },
+        {
+          "what": "wrap long description",
+          "got": false,
+          "expected": true,
+          "ok": false
+        },
+        {
+          "what": "six travelers",
+          "got": [],
+          "expected": [
+            -1,
+            -1,
+            -1,
+            -1,
+            0,
+            4
+          ],
+          "ok": false
+        },
+        {
+          "what": "small repayments",
+          "got": false,
+          "expected": true,
+          "ok": false
+        }
+      ],
+      "errors": [],
+      "width": 1280,
+      "scroll": 1265
+    }
+  },
+  "1280seven": {
+    "expected": 1,
+    "ok": true,
+    "report": {
+      "passed": 1,
+      "total": 1,
+      "failed": [],
+      "errors": [],
+      "width": 1280,
+      "scroll": 1280
+    }
+  },
+  "1280space": {
+    "expected": 1,
+    "ok": true,
+    "report": {
+      "passed": 1,
+      "total": 1,
+      "failed": [],
+      "errors": [],
+      "width": 1280,
+      "scroll": 1280
+    }
+  },
+  "1280leading": {
+    "expected": 1,
+    "ok": true,
+    "report": {
+      "passed": 1,
+      "total": 1,
+      "failed": [],
+      "errors": [],
+      "width": 1280,
+      "scroll": 1280
+    }
+  },
+  "1280trailing": {
+    "expected": 1,
+    "ok": true,
+    "report": {
+      "passed": 1,
+      "total": 1,
+      "failed": [],
+      "errors": [],
+      "width": 1280,
+      "scroll": 1280
+    }
+  },
+  "1280decimals": {
+    "expected": 11,
+    "ok": false,
+    "report": {
+      "passed": 7,
+      "total": 10,
+      "failed": [
+        {
+          "what": "net",
+          "got": [],
+          "expected": [
+            -1080,
+            2159,
+            -1079
+          ],
+          "ok": false
+        },
+        {
+          "what": "settles",
+          "got": false,
+          "expected": true,
+          "ok": false
+        },
+        {
+          "what": "workflow error",
+          "got": "TypeError: Cannot read properties of undefined (reading 'querySelector')",
+          "expected": "no errors",
+          "ok": false
+        }
+      ],
+      "errors": [],
+      "width": 1280,
+      "scroll": 1265
+    }
+  },
+  "390gate": {
+    "expected": 13,
+    "ok": false,
+    "report": {
+      "passed": 3,
+      "total": 11,
+      "failed": [
+        {
+          "what": "three travelers",
+          "got": 0,
+          "expected": 3,
+          "ok": false
+        },
+        {
+          "what": "one visible expense",
+          "got": 0,
+          "expected": 1,
+          "ok": false
+        },
+        {
+          "what": "net cents",
+          "got": [],
+          "expected": [
+            666,
+            -333,
+            -333
+          ],
+          "ok": false
+        },
+        {
+          "what": "repayments settle",
+          "got": false,
+          "expected": true,
+          "ok": false
+        },
+        {
+          "what": "restored expense",
+          "got": 0,
+          "expected": 1,
+          "ok": false
+        },
+        {
+          "what": "restored balances",
+          "got": [],
+          "expected": [
+            666,
+            -333,
+            -333
+          ],
+          "ok": false
+        },
+        {
+          "what": "workflow error",
+          "got": "Error: Missing button",
+          "expected": "no errors",
+          "ok": false
+        },
+        {
+          "what": "net cents",
+          "got": [],
+          "expected": [
+            -75,
+            75
+          ],
+          "ok": false
+        }
+      ],
+      "errors": [],
+      "width": 390,
+      "scroll": 390
+    }
+  },
+  "390original": {
+    "expected": 31,
+    "ok": false,
+    "report": {
+      "passed": 14,
+      "total": 29,
+      "failed": [
+        {
+          "what": "trim and retain order",
+          "got": [],
+          "expected": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "ok": false
+        },
+        {
+          "what": "zero opening balance",
+          "got": [],
+          "expected": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "ok": false
+        },
+        {
+          "what": "three expenses",
+          "got": 0,
+          "expected": 3,
+          "ok": false
+        },
+        {
+          "what": "whole-trip split",
+          "got": [],
+          "expected": [
+            -557,
+            765,
+            246,
+            -454
+          ],
+          "ok": false
+        },
+        {
+          "what": "repayments",
+          "got": false,
+          "expected": true,
+          "ok": false
+        },
+        {
+          "what": "expense detail",
+          "got": false,
+          "expected": true,
+          "ok": false
+        },
+        {
+          "what": "reload",
+          "got": [],
+          "expected": [
+            -557,
+            765,
+            246,
+            -454
+          ],
+          "ok": false
+        },
+        {
+          "what": "workflow error",
+          "got": "TypeError: Cannot read properties of undefined (reading 'querySelector')",
+          "expected": "no errors",
+          "ok": false
+        },
+        {
+          "what": "persist deletion",
+          "got": 0,
+          "expected": 2,
+          "ok": false
+        },
+        {
+          "what": "settled",
+          "got": [],
+          "expected": [
+            0,
+            0
+          ],
+          "ok": false
+        },
+        {
+          "what": "literal text",
+          "got": false,
+          "expected": true,
+          "ok": false
+        },
+        {
+          "what": "one penny",
+          "got": [],
+          "expected": [
+            -1,
+            1
+          ],
+          "ok": false
+        },
+        {
+          "what": "wrap long description",
+          "got": false,
+          "expected": true,
+          "ok": false
+        },
+        {
+          "what": "six travelers",
+          "got": [],
+          "expected": [
+            -1,
+            -1,
+            -1,
+            -1,
+            0,
+            4
+          ],
+          "ok": false
+        },
+        {
+          "what": "small repayments",
+          "got": false,
+          "expected": true,
+          "ok": false
+        }
+      ],
+      "errors": [],
+      "width": 390,
+      "scroll": 390
+    }
+  },
+  "390seven": {
+    "expected": 1,
+    "ok": true,
+    "report": {
+      "passed": 1,
+      "total": 1,
+      "failed": [],
+      "errors": [],
+      "width": 390,
+      "scroll": 390
+    }
+  },
+  "390space": {
+    "expected": 1,
+    "ok": true,
+    "report": {
+      "passed": 1,
+      "total": 1,
+      "failed": [],
+      "errors": [],
+      "width": 390,
+      "scroll": 390
+    }
+  },
+  "390leading": {
+    "expected": 1,
+    "ok": true,
+    "report": {
+      "passed": 1,
+      "total": 1,
+      "failed": [],
+      "errors": [],
+      "width": 390,
+      "scroll": 390
+    }
+  },
+  "390trailing": {
+    "expected": 1,
+    "ok": true,
+    "report": {
+      "passed": 1,
+      "total": 1,
+      "failed": [],
+      "errors": [],
+      "width": 390,
+      "scroll": 390
+    }
+  },
+  "390decimals": {
+    "expected": 11,
+    "ok": false,
+    "report": {
+      "passed": 7,
+      "total": 10,
+      "failed": [
+        {
+          "what": "net",
+          "got": [],
+          "expected": [
+            -1080,
+            2159,
+            -1079
+          ],
+          "ok": false
+        },
+        {
+          "what": "settles",
+          "got": false,
+          "expected": true,
+          "ok": false
+        },
+        {
+          "what": "workflow error",
+          "got": "TypeError: Cannot read properties of undefined (reading 'querySelector')",
+          "expected": "no errors",
+          "ok": false
+        }
+      ],
+      "errors": [],
+      "width": 390,
+      "scroll": 390
+    }
+  }
+}

@@ -1,0 +1,8 @@
+Wayfare 1280 blank {'passed': 2, 'total': 2, 'failed': [], 'errors': [], 'width': 1280, 'scroll': 1280}
+Wayfare 1280 duplicate {'passed': 2, 'total': 2, 'failed': [], 'errors': [], 'width': 1280, 'scroll': 1280}
+Wayfare 1280 currency {'passed': 2, 'total': 2, 'failed': [], 'errors': [], 'width': 1280, 'scroll': 1280}
+Wayfare 390 blank {'passed': 2, 'total': 2, 'failed': [], 'errors': [], 'width': 390, 'scroll': 390}
+Wayfare 390 duplicate {'passed': 2, 'total': 2, 'failed': [], 'errors': [], 'width': 390, 'scroll': 390}
+Wayfare 390 currency {'passed': 2, 'total': 2, 'failed': [], 'errors': [], 'width': 390, 'scroll': 390}
+Binwise 1280 mixedDemo {'passed': 4, 'total': 4, 'failed': [], 'errors': [], 'width': 1280, 'scroll': 1280}
+Binwise 390 mixedDemo {'passed': 4, 'total': 4, 'failed': [], 'errors': [], 'width': 390, 'scroll': 390}

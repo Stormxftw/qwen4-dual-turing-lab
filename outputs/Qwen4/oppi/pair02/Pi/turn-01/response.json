@@ -1,0 +1,46 @@
+{
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "bash",
+              "arguments": "{\"command\":\"find . -type f -not -path '*/node_modules/*' -not -path '*/.git/*' | head -50\"}"
+            },
+            "id": "hrgLiAuuSGH9Wte0SyX38zfQvVescEna"
+          }
+        ]
+      }
+    }
+  ],
+  "created": 1798569036,
+  "model": "qwen4-35b-a3b-ud-q3-k-xl",
+  "system_fingerprint": "b13743-7635c1fd4",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 55,
+    "prompt_tokens": 1568,
+    "total_tokens": 1623,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "id": "chatcmpl-QKbtdv3tWQG8zaHwQ6flXAkyo1C976ht",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 1568,
+    "prompt_ms": 17891.008,
+    "prompt_per_token_ms": 11.410081632653062,
+    "prompt_per_second": 87.64179189903665,
+    "predicted_n": 55,
+    "predicted_ms": 1568.845,
+    "predicted_per_token_ms": 29.052685185185187,
+    "predicted_per_second": 34.4202263448588
+  }
+}

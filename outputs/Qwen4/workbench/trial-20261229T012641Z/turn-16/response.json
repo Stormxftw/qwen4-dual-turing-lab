@@ -1,0 +1,36 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I need to see the current app.js to understand the `esc` function and fix both issues.\n\nREAD app.js 1 50"
+      }
+    }
+  ],
+  "created": 1798507864,
+  "model": "qwen4-35b-a3b-ud-q3-k-xl",
+  "system_fingerprint": "b13743-7635c1fd4",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 1105,
+    "total_tokens": 1135,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "id": "chatcmpl-h0HX6sEvrmwBsYIhwj12kdByNJbGdATW",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 1105,
+    "prompt_ms": 6202.257,
+    "prompt_per_token_ms": 5.612902262443439,
+    "prompt_per_second": 178.16095011864232,
+    "predicted_n": 30,
+    "predicted_ms": 1514.767,
+    "predicted_per_token_ms": 52.23334482758621,
+    "predicted_per_second": 19.144858582210993
+  }
+}

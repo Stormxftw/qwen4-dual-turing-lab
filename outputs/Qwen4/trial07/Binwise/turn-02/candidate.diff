@@ -1,0 +1,26 @@
+--- protected/app.js
++++ draft/app.js
+@@ -39,9 +39,9 @@
+   $('status').textContent = message;
+ }
+ 
+ function issueAllowed(available, units) {
+-  return units < available;
++  return units <= available;
+ }
+ 
+ $('move').addEventListener('submit', event => {
+   event.preventDefault();
+@@ -71,9 +71,10 @@
+ 
+ $('undo').addEventListener('click', () => {
+   if (!data.entries.length) return;
+   const last = data.entries.pop();
+-  data.stock[last.code] -= Math.abs(last.delta);
++  data.stock[last.code] -= last.delta;
+   commit('Last movement undone.');
+ });
++});
+ 
+-render();
++render();

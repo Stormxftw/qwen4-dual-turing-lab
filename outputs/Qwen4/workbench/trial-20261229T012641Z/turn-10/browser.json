@@ -1,0 +1,18 @@
+{
+  "results": [
+    "created",
+    "reloaded and edited",
+    "deleted"
+  ],
+  "errors": [],
+  "ui": {
+    "width": 1280,
+    "scroll": 1280,
+    "text": "Bench Repair\n\nTicket Manager\n\nJOBS\n0\nTOTAL QUOTED\n$0.00\nAdd Ticket\nCustomer\nDevice\nPrice ($)\nStatus\nOpen\nReady\nCollected\nSave Ticket\nSearch\nFilter\nAll\nOpen\nReady\nCollected\nTickets\n\nNo tickets found"
+  },
+  "mobile": {
+    "width": 390,
+    "scroll": 390,
+    "text": "Bench Repair\n\nTicket Manager\n\nJOBS\n0\nTOTAL QUOTED\n$0.00\nAdd Ticket\nCustomer\nDevice\nPrice ($)\nStatus\nOpen\nReady\nCollected\nSave Ticket\nSearch\nFilter\nAll\nOpen\nReady\nCollected\nTickets\n\nNo tickets found"
+  }
+}

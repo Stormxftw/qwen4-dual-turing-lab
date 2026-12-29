@@ -1,0 +1,46 @@
+{
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I'll start by exploring the current directory structure to understand the app.",
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "bash",
+              "arguments": "{\"command\":\"find /tmp/task -type f | head -50\"}"
+            },
+            "id": "quzNzbN9EwIId7VeUc6DIHnpiDqviHJR"
+          }
+        ]
+      }
+    }
+  ],
+  "created": 1798569270,
+  "model": "qwen4-35b-a3b-ud-q3-k-xl",
+  "system_fingerprint": "b13743-7635c1fd4",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 51,
+    "prompt_tokens": 1124,
+    "total_tokens": 1175,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "id": "chatcmpl-i9PgVLnHFzeNceKhHB2ElnA3d9y0peoZ",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 1124,
+    "prompt_ms": 15934.543,
+    "prompt_per_token_ms": 14.176639679715302,
+    "prompt_per_second": 70.53857773015518,
+    "predicted_n": 51,
+    "predicted_ms": 1440.071,
+    "predicted_per_token_ms": 28.801419999999997,
+    "predicted_per_second": 34.72051030817231
+  }
+}

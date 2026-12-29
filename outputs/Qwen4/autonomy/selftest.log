@@ -1,0 +1,4 @@
+editing, allowlist, repeat counter and revision checks passed
+Expected failure on blank app {'what': 'workflow error', 'got': 'Error: Missing #names', 'expected': 'no errors', 'ok': False}
+Expected failure on blank app {'what': 'workflow error', 'got': 'Error: Missing #names', 'expected': 'no errors', 'ok': False}
+Expected failure on blank app {'what': 'workflow error', 'got': 'Error: Missing #names', 'expected': 'no errors', 'ok': False}

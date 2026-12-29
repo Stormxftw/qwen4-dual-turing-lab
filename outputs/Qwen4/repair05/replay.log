@@ -1,0 +1,9 @@
+turn-01 ok same request as 04 True
+turn-02 ok same request as 04 True
+10 12 12 0
+turn-03 rollback same request as 04 True
+12 1 12 13
+turn-04 ok same request as 04 False
+turn-05 ok same request as 04 False
+12 13 13 0
+All candidate and retained hashes verified

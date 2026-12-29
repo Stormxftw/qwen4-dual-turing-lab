@@ -1,0 +1,82 @@
+{
+  "payload": {
+    "model": "qwen4-35b-a3b-ud-q3-k-xl",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write one plain JavaScript function. minCoins(coins, total) returns the fewest coins needed to make the nonnegative integer total exactly, or -1 if impossible. Denominations are positive integers, unsorted, possibly duplicated. Unlimited copies. Use dynamic programming. Do not mutate inputs. Return only function source without tests, imports, exports, prose or Markdown."
+      }
+    ],
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 768,
+    "cache_prompt": false,
+    "stream": false,
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "reply": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "```javascript\nfunction minCoins(coins, total) {\n  const dp = new Array(total + 1).fill(Infinity);\n  dp[0] = 0;\n  for (let amount = 1; amount <= total; amount++) {\n    for (let i = 0; i < coins.length; i++) {\n      const coin = coins[i];\n      if (coin <= amount && dp[amount - coin] + 1 < dp[amount]) {\n        dp[amount] = dp[amount - coin] + 1;\n      }\n    }\n  }\n  return dp[total] === Infinity ? -1 : dp[total];\n}\n```"
+        }
+      }
+    ],
+    "created": 1798497873,
+    "model": "qwen4-35b-a3b-ud-q3-k-xl",
+    "system_fingerprint": "b13743-7635c1fd4",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 152,
+      "prompt_tokens": 97,
+      "total_tokens": 249,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-ZoUqeTtgvtj6vac21ZGk9qFOqTRxavbP",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 97,
+      "prompt_ms": 778.823,
+      "prompt_per_token_ms": 8.029103092783505,
+      "prompt_per_second": 124.54691245636045,
+      "predicted_n": 152,
+      "predicted_ms": 3760.686,
+      "predicted_per_token_ms": 24.905205298013247,
+      "predicted_per_second": 40.152248818433655
+    }
+  },
+  "wall": 4.5788874000136275,
+  "gpu": [
+    {
+      "index": "0",
+      "name": "NVIDIA GeForce RTX 2070 SUPER",
+      "pci.bus_id": "00000000:01:00.0",
+      "memory.total": "8192",
+      "memory.used": "7414",
+      "memory.free": "576",
+      "utilization.gpu": "32",
+      "temperature.gpu": "54.50",
+      "clocks.sm": "1185",
+      "clocks.mem": "7000"
+    },
+    {
+      "index": "1",
+      "name": "NVIDIA GeForce RTX 2080",
+      "pci.bus_id": "00000000:03:00.0",
+      "memory.total": "8192",
+      "memory.used": "6756",
+      "memory.free": "1234",
+      "utilization.gpu": "37",
+      "temperature.gpu": "47.80",
+      "clocks.sm": "1545",
+      "clocks.mem": "6800"
+    }
+  ]
+}

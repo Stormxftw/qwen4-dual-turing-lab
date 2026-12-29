@@ -1,0 +1,44 @@
+{
+  "file": "app.js",
+  "prior": "69f07579661ef09a15e0b47987b3d7bd1f059bbf795560554cd754c6f90cb01e",
+  "candidate": "0dd4b43023e2fb4101e1624c553e78b1267d2659376a0899ee967ea9b1915b8a",
+  "before": [
+    "money/net cents",
+    "money/total cents",
+    "public/deleted",
+    "public/net cents",
+    "public/no zero transfers",
+    "public/one visible expense",
+    "public/repayments settle",
+    "public/restored balances",
+    "public/restored expense",
+    "public/three travelers",
+    "public/total after deletion",
+    "public/total cents"
+  ],
+  "after": [
+    "blank/reject Q,,Z",
+    "money/net cents",
+    "money/total cents",
+    "public/deleted",
+    "public/net cents",
+    "public/no zero transfers",
+    "public/one visible expense",
+    "public/repayments settle",
+    "public/restored balances",
+    "public/restored expense",
+    "public/three travelers",
+    "public/total after deletion",
+    "public/total cents"
+  ],
+  "lost": [],
+  "report": {
+    "passed": 13,
+    "total": 13,
+    "failed": [],
+    "errors": [],
+    "width": 1280,
+    "scroll": 1280,
+    "mobile_width": 390
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "file": "app.js",
+  "prior": "3ed10e95ee925bbc9a5ed015aa48d36b0eafb1393dd12170bf4243c00659627b",
+  "candidate": "f958225de653c689bae8e4369ebd921716620246d877addfaf59c7b9865a4ba6",
+  "before": [],
+  "after": [
+    "deplete/depletion logged",
+    "deplete/exact quantity",
+    "public/empty disabled",
+    "public/initial",
+    "public/invalid excluded",
+    "public/oversell",
+    "public/receipt",
+    "public/reload history",
+    "public/reload stock",
+    "public/reverse receipt",
+    "public/signed log",
+    "undo/history restored",
+    "undo/reverse issue"
+  ],
+  "lost": [],
+  "report": {
+    "passed": 13,
+    "total": 13,
+    "failed": [],
+    "errors": [],
+    "width": 1280,
+    "scroll": 1280,
+    "mobile_width": 390
+  }
+}

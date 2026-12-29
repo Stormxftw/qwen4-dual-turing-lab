@@ -1,0 +1,70 @@
+{
+  "results": [
+    [
+      {
+        "what": "three travelers",
+        "got": 0,
+        "expected": 3,
+        "ok": false
+      },
+      {
+        "what": "one visible expense",
+        "got": 0,
+        "expected": 1,
+        "ok": false
+      },
+      {
+        "what": "total cents",
+        "got": 1000,
+        "expected": 1000,
+        "ok": true
+      },
+      {
+        "what": "net cents",
+        "got": [],
+        "expected": [
+          666,
+          -333,
+          -333
+        ],
+        "ok": false
+      },
+      {
+        "what": "repayments settle",
+        "got": false,
+        "expected": true,
+        "ok": false
+      }
+    ],
+    [
+      {
+        "what": "restored expense",
+        "got": 0,
+        "expected": 1,
+        "ok": false
+      },
+      {
+        "what": "restored balances",
+        "got": [],
+        "expected": [
+          666,
+          -333,
+          -333
+        ],
+        "ok": false
+      },
+      {
+        "what": "workflow error",
+        "got": "Error: Missing button",
+        "expected": "no errors",
+        "ok": false
+      }
+    ]
+  ],
+  "errors": [],
+  "ui": {
+    "width": 390,
+    "scroll": 390,
+    "text": "Wayfare\n\nShared trip expenses, settled simply.\n\nAdd Expense\nDescription\nPaid by\nAna\nBen\nCy\nAmount (USD)\n Add Expense Reset Trip\nExpenses\nLunch — paid by Ana — $10.00Delete\nSummary\n\nTotal: $10.00\n\nAna: $10.00\n\nBen: -$3.33\n\nCy: -$3.33\n\nSettlement\n\nBen → Ana: $3.33\n\nCy → Ana: $3.33"
+  }
+}

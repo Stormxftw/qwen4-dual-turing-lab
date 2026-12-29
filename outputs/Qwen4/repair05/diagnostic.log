@@ -1,0 +1,8 @@
+turn02 1280 blank {'passed': 0, 'total': 2, 'failed': [{'what': 'setup remains visible', 'got': False, 'expected': True, 'ok': False}, {'what': 'trip not saved', 'got': '{"names":["Q","Z"],"expenses":[]}', 'expected': None, 'ok': False}], 'errors': [], 'width': 1280, 'scroll': 1280}
+turn02 1280 cents {'passed': 3, 'total': 3, 'failed': [], 'errors': [], 'width': 1280, 'scroll': 1280}
+turn02 390 blank {'passed': 0, 'total': 2, 'failed': [{'what': 'setup remains visible', 'got': False, 'expected': True, 'ok': False}, {'what': 'trip not saved', 'got': '{"names":["Q","Z"],"expenses":[]}', 'expected': None, 'ok': False}], 'errors': [], 'width': 390, 'scroll': 390}
+turn02 390 cents {'passed': 3, 'total': 3, 'failed': [], 'errors': [], 'width': 390, 'scroll': 390}
+final 1280 blank {'passed': 2, 'total': 2, 'failed': [], 'errors': [], 'width': 1280, 'scroll': 1280}
+final 1280 cents {'passed': 3, 'total': 3, 'failed': [], 'errors': [], 'width': 1280, 'scroll': 1280}
+final 390 blank {'passed': 2, 'total': 2, 'failed': [], 'errors': [], 'width': 390, 'scroll': 390}
+final 390 cents {'passed': 3, 'total': 3, 'failed': [], 'errors': [], 'width': 390, 'scroll': 390}

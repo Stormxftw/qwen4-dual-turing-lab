@@ -1,0 +1,40 @@
+{
+  "action": "READ app.js 1 30",
+  "status": "ok",
+  "result": "1: (function() {\n2:   const STORAGE_KEY = 'wayfare-trip';\n3: \n4:   function load() {\n5:     try {\n6:       const d = JSON.parse(localStorage.getItem(STORAGE_KEY));\n7:       if (d && Array.isArray(d.names) && Array.isArray(d.expenses)) return d;\n8:     } catch(e) {}\n9:     return null;\n10:   }\n11: \n12:   function save(data) {\n13:     localStorage.setItem(STORAGE_KEY, JSON.stringify(data));\n14:   }\n15: \n16:   function clearStorage() {\n17:     localStorage.removeItem(STORAGE_KEY);\n18:   }\n19: \n20:   let state = load();\n21: \n22:   function formatMoney(cents) {\n23:     const abs = Math.abs(cents);\n24:     const dollars = Math.floor(abs / 100);\n25:     const c = abs % 100;\n26:     const sign = cents < 0 ? '-' : '';\n27:     return sign + '$' + dollars + '.' + (c < 10 ? '0' : '') + c;\n28:   }\n29: \n30:   function computeBalances(names, expenses) {",
+  "seconds": 8.687999999965541,
+  "utc": "2026-12-29T13:29:33.556698+00:00",
+  "hashes": {
+    "PLAN.md": "ed695e163fc984c843e43c2560d8a10b44954798d705835c2584147655d9edbd",
+    "index.html": "d76ffc5463ef16269e84e19a619ab4270e61ddf6fe1c15353f3e74b00946aff3",
+    "app.js": "56738ada1232bca281e5c82a04fd0958af5fbd85b952379b15965e0f3e0daf63",
+    "style.css": "0b83b990c462b4b70883d9c8349bcb391542446b2ff04df3e4f21e8fc015eb52",
+    "README.md": "a291290277b00bc637035ce70a880a7075543e9c32f09768533b3719d164fe8d"
+  },
+  "working": {
+    "PLAN.md": "ed695e163fc984c843e43c2560d8a10b44954798d705835c2584147655d9edbd",
+    "index.html": "d76ffc5463ef16269e84e19a619ab4270e61ddf6fe1c15353f3e74b00946aff3",
+    "app.js": "56738ada1232bca281e5c82a04fd0958af5fbd85b952379b15965e0f3e0daf63",
+    "style.css": "0b83b990c462b4b70883d9c8349bcb391542446b2ff04df3e4f21e8fc015eb52",
+    "README.md": "a291290277b00bc637035ce70a880a7075543e9c32f09768533b3719d164fe8d"
+  },
+  "draft": false,
+  "browser": {
+    "passed": 12,
+    "total": 13,
+    "failed": [
+      {
+        "what": "reject Q,,Z",
+        "got": 2,
+        "expected": 0,
+        "ok": false
+      }
+    ],
+    "errors": [],
+    "width": 1280,
+    "scroll": 1280,
+    "mobile_width": 390
+  },
+  "idle": 4,
+  "repeats": 1
+}

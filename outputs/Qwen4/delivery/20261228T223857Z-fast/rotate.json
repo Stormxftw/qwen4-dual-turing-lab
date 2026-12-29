@@ -1,0 +1,82 @@
+{
+  "payload": {
+    "model": "qwen4-35b-a3b-ud-q3-k-xl",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write one plain JavaScript function. rotate(grid) returns a new rectangular matrix rotated 90 degrees clockwise. Input is an array of equal-length rows of integers. Return [] for no rows or zero columns. Do not mutate inputs. Return only function source without tests, imports, exports, prose or Markdown."
+      }
+    ],
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 768,
+    "cache_prompt": false,
+    "stream": false,
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "reply": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "function rotate(grid) {\n  if (!grid || grid.length === 0 || grid[0].length === 0) return [];\n  const rows = grid.length;\n  const cols = grid[0].length;\n  const result = [];\n  for (let c = 0; c < cols; c++) {\n    const row = [];\n    for (let r = rows - 1; r >= 0; r--) {\n      row.push(grid[r][c]);\n    }\n    result.push(row);\n  }\n  return result;\n}"
+        }
+      }
+    ],
+    "created": 1798497579,
+    "model": "qwen4-35b-a3b-ud-q3-k-xl",
+    "system_fingerprint": "b13743-7635c1fd4",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 125,
+      "prompt_tokens": 84,
+      "total_tokens": 209,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-HPWFug02tMiABRVDZEzAoMVQ5s8gzJOp",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 84,
+      "prompt_ms": 656.371,
+      "prompt_per_token_ms": 7.813940476190476,
+      "prompt_per_second": 127.976403588824,
+      "predicted_n": 125,
+      "predicted_ms": 2796.619,
+      "predicted_per_token_ms": 22.553379032258064,
+      "predicted_per_second": 44.339253934840606
+    }
+  },
+  "wall": 3.489227700018091,
+  "gpu": [
+    {
+      "index": "0",
+      "name": "NVIDIA GeForce RTX 2070 SUPER",
+      "pci.bus_id": "00000000:01:00.0",
+      "memory.total": "8192",
+      "memory.used": "7385",
+      "memory.free": "605",
+      "utilization.gpu": "28",
+      "temperature.gpu": "52.60",
+      "clocks.sm": "1260",
+      "clocks.mem": "7000"
+    },
+    {
+      "index": "1",
+      "name": "NVIDIA GeForce RTX 2080",
+      "pci.bus_id": "00000000:03:00.0",
+      "memory.total": "8192",
+      "memory.used": "7370",
+      "memory.free": "620",
+      "utilization.gpu": "37",
+      "temperature.gpu": "45.70",
+      "clocks.sm": "1905",
+      "clocks.mem": "6800"
+    }
+  ]
+}

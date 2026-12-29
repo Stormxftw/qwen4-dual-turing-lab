@@ -1,0 +1,62 @@
+{
+  "action": "READ app.js 68 80",
+  "status": "ok",
+  "result": "68:   $('qty').value = '';\n69:   commit('Movement recorded.');\n70: });\n71: \n72: $('undo').addEventListener('click', () => {\n73:   if (!data.entries.length) return;\n74:   const last = data.entries.pop();\n75:   data.stock[last.code] -= last.delta;\n76:   commit('Last movement undone.');\n77: });\n78: });\n79: \n80: render();",
+  "seconds": 7.5,
+  "utc": "2026-12-29T13:32:23.121300+00:00",
+  "hashes": {
+    "app.js": "c6941fb37e7a384243a25e8a62b4b3285a09dd86e22d70cec31fa51403fc8d35",
+    "index.html": "0cb3e5c5dcd12a2e12a768aa9b554aebdb39ff6edd3c9f18c939c4e031442727",
+    "README.md": "a912baf76b41b4f5daba2a03844ffe396db93aade21a8b8f1726e70a2f8687bc",
+    "style.css": "d18795a223194bfd15d7f8fa1734238a60578eb0124a919140c7762cd985f66f"
+  },
+  "working": {
+    "app.js": "c86038de542c645c52515fa9be8e340c7909cbdbc889b496f5ff6caaa86fae33",
+    "index.html": "0cb3e5c5dcd12a2e12a768aa9b554aebdb39ff6edd3c9f18c939c4e031442727",
+    "README.md": "a912baf76b41b4f5daba2a03844ffe396db93aade21a8b8f1726e70a2f8687bc",
+    "style.css": "d18795a223194bfd15d7f8fa1734238a60578eb0124a919140c7762cd985f66f"
+  },
+  "draft": true,
+  "browser": {
+    "passed": 0,
+    "total": 4,
+    "failed": [
+      {
+        "what": "workflow error",
+        "got": "TypeError: Cannot read properties of null (reading 'innerText')",
+        "expected": "none",
+        "ok": false
+      },
+      {
+        "what": "workflow error",
+        "got": "TypeError: Cannot read properties of null (reading 'innerText')",
+        "expected": "none",
+        "ok": false
+      },
+      {
+        "what": "workflow error",
+        "got": "TypeError: Cannot read properties of null (reading 'innerText')",
+        "expected": "none",
+        "ok": false
+      },
+      {
+        "what": "workflow error",
+        "got": "TypeError: Cannot read properties of null (reading 'innerText')",
+        "expected": "none",
+        "ok": false
+      }
+    ],
+    "errors": [
+      "SyntaxError: Unexpected token '}'",
+      "SyntaxError: Unexpected token '}'",
+      "SyntaxError: Unexpected token '}'",
+      "SyntaxError: Unexpected token '}'",
+      "SyntaxError: Unexpected token '}'"
+    ],
+    "width": 1280,
+    "scroll": 1280,
+    "mobile_width": 390
+  },
+  "idle": 1,
+  "repeats": 1
+}

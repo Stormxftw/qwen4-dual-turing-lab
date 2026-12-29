@@ -1,0 +1,13 @@
+23 distinct experts 138 mean adjacent overlap 2.6282722513089007
+23 gate native max 0.0
+23 up native max 0.0
+24 distinct experts 112 mean adjacent overlap 3.3612565445026177
+24 gate native max 0.0
+24 up native max 0.0
+21 pooled 0.10964238005295418
+23 pooled 0.060748297417211904
+Fidelity True
+{'process': 1, 'iq3': 281.0299479166667, 'iq4': 135.32604166666667, 'ratio': 2.076687860337303, 'reduction': 51.846398339441514, 'wins': 4}
+{'process': 2, 'iq3': 272.41510416666665, 'iq4': 130.48151041666665, 'ratio': 2.087767863023377, 'reduction': 52.1019545462367, 'wins': 4}
+combined 276.7225260416667 132.90377604166667 2.0821268912247564 51.972187467797596
+Latency True

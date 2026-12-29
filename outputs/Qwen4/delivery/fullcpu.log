@@ -1,0 +1,10 @@
+G:\codexprojs\2026-12-28\arete-turing\outputs\Qwen4\delivery\20261228T224234Z-fast
+Released the server working set once after model load.
+{'name': 'warmup', 'tps': 37.89440259105513, 'tokens': 412, 'seconds': 13.850499400025, 'sha': '13366523a67ec6c67059a73ad8ad456998b41777e59f09ec9d7314c8a1113e76'}
+{'name': 'lowerBound', 'tps': 41.59269869883413, 'tokens': 92, 'seconds': 2.901258300000336, 'sha': '11881c6b65e67c1cbf6cf4a809d102de55e55018e301199960e8e25ae0dd553a'}
+{'name': 'unpack', 'tps': 42.920941358253394, 'tokens': 224, 'seconds': 5.953623699984746, 'sha': '3215fb13a1f7d0b41002085c75cc684153454a6972eaf903f848473f11cc4b54'}
+{'name': 'retryIds', 'tps': 43.08734175616576, 'tokens': 117, 'seconds': 3.6030978999915533, 'sha': 'e76192de6b07b51bba2bd61fc2684648522d7e6bf9255ab768722e936a8fcdbe'}
+{'name': 'rotate', 'tps': 43.82740485211785, 'tokens': 125, 'seconds': 3.5449366999964695, 'sha': '7528f408fff73063ba95d7b06705c60e4208e3ef9b17b2e7bd31996cf93e0376'}
+{'name': 'minCoins', 'tps': 42.1893070895462, 'tokens': 139, 'seconds': 4.081379999988712, 'sha': 'fb4c744f5d2caad8213389c4118cc88e7a02474838d3e865bc3c0cdc4e8c12da'}
+{'name': 'schedule', 'tps': 40.000062287201615, 'tokens': 412, 'seconds': 11.422343000012916, 'sha': '13366523a67ec6c67059a73ad8ad456998b41777e59f09ec9d7314c8a1113e76'}
+mean 42.26962600701982 seconds 31.506639599974733

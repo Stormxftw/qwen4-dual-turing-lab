@@ -1,0 +1,7 @@
+1280 gate 10 13 False [{'what': 'reject Q,,Z', 'got': 2, 'expected': 0, 'ok': False}, {'what': 'total cents', 'got': 105, 'expected': 150, 'ok': False}, {'what': 'net cents', 'got': [-53, 53], 'expected': [-75, 75], 'ok': False}]
+1280 original 29 31 False [{'what': 'reject Q,,Z', 'got': 2, 'expected': 0, 'ok': False}, {'what': 'reject a,b,c,d,e,f,g', 'got': 2, 'expected': 0, 'ok': False}]
+1280 seven 1 1 True []
+1280 space 0 1 False [{'what': 'reject A,   ,B', 'got': 2, 'expected': 0, 'ok': False}]
+1280 leading 0 1 False [{'what': 'reject ,Ada,Ben', 'got': 2, 'expected': 0, 'ok': False}]
+1280 trailing 0 1 False [{'what': 'reject Ada,Ben,', 'got': 2, 'expected': 0, 'ok': False}]
+1280 decimals 1 11 False [{'what': 'running total 0.1', 'got': 1, 'expected': 10, 'ok': False}, {'what': 'running total 12.3', 'got': 1204, 'expected': 1240, 'ok': False}, {'what': 'running total 2.09', 'got': 1413, 'expected': 1449, 'ok': False}, {'what': 'running total 10', 'got': 2413, 'expected': 2449, 'ok': False}, {'what': 'running total 0.9', 'got': 2422, 'expected': 2539, 'ok': False}, {'what': 'running total 7.00', 'got': 3122, 'expected': 3239, 'ok': False}, {'what': 'net', 'got': [-1041, 2081, -1040], 'expected': [-1080, 2159, -1079], 'ok': False}, {'what': 'settles', 'got': False, 'expected': True, 'ok': False}, {'what': 'reload', 'got': 3122, 'expected': 3239, 'ok': False}, {'what': 'delete', 'got': 1919, 'expected': 2009, 'ok': False}]

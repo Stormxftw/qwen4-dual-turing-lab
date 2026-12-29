@@ -1,0 +1,46 @@
+2026-12-29T18:31:48.463018+00:00 Pi
+Released the server working set once after model load.
+Pi {'turn': 1, 'input': 1592, 'output': 37, 'prefill_ms': 16894.111, 'decode_ms': 973.211, 'tools': 'bash', 'finish': 'tool_calls'}
+Pi {'turn': 2, 'input': 1667, 'output': 53, 'prefill_ms': 7118.144, 'decode_ms': 1218.625, 'tools': 'read,read', 'finish': 'tool_calls'}
+Pi {'turn': 3, 'input': 4146, 'output': 28, 'prefill_ms': 18137.071, 'decode_ms': 665.806, 'tools': 'read', 'finish': 'tool_calls'}
+Pi {'turn': 4, 'input': 4270, 'output': 28, 'prefill_ms': 18160.278, 'decode_ms': 699.111, 'tools': 'read', 'finish': 'tool_calls'}
+Pi {'turn': 5, 'input': 4622, 'output': 428, 'prefill_ms': 19545.912, 'decode_ms': 10477.935, 'tools': 'edit', 'finish': 'tool_calls'}
+Pi public 13 13
+Pi automatic submission 121.781
+2026-12-29T18:33:50.291026+00:00 Oppi
+Released the server working set once after model load.
+Oppi {'turn': 1, 'input': 1124, 'output': 51, 'prefill_ms': 15934.543, 'decode_ms': 1440.071, 'tools': 'bash', 'finish': 'tool_calls'}
+Oppi {'turn': 2, 'input': 1213, 'output': 55, 'prefill_ms': 5301.788, 'decode_ms': 1266.828, 'tools': 'read,read', 'finish': 'tool_calls'}
+Oppi {'turn': 3, 'input': 1682, 'output': 53, 'prefill_ms': 7257.885, 'decode_ms': 1158.827, 'tools': 'read,read', 'finish': 'tool_calls'}
+Oppi {'turn': 4, 'input': 4161, 'output': 40, 'prefill_ms': 18442.761, 'decode_ms': 1030.265, 'tools': 'read', 'finish': 'tool_calls'}
+Oppi {'turn': 5, 'input': 5689, 'output': 606, 'prefill_ms': 24221.695, 'decode_ms': 15363.798, 'tools': 'edit', 'finish': 'tool_calls'}
+Oppi public 13 13
+Oppi automatic submission 118.406
+1280 gate 13 13 True []
+1280 original 31 31 True []
+1280 seven 1 1 True []
+1280 space 1 1 True []
+1280 leading 1 1 True []
+1280 trailing 1 1 True []
+1280 decimals 11 11 True []
+390 gate 13 13 True []
+390 original 31 31 True []
+390 seven 1 1 True []
+390 space 1 1 True []
+390 leading 1 1 True []
+390 trailing 1 1 True []
+390 decimals 11 11 True []
+1280 gate 13 13 True []
+1280 original 31 31 True []
+1280 seven 1 1 True []
+1280 space 1 1 True []
+1280 leading 1 1 True []
+1280 trailing 1 1 True []
+1280 decimals 11 11 True []
+390 gate 13 13 True []
+390 original 31 31 True []
+390 seven 1 1 True []
+390 space 1 1 True []
+390 leading 1 1 True []
+390 trailing 1 1 True []
+390 decimals 11 11 True []

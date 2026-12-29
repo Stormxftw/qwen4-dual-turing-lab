@@ -1,0 +1,3 @@
+task,stop,turns,drafts,rescued,diff_prompts,diff_calls,wall,prompt,generated,peak,prefill,decode,decode_rate,passed_1280,passed_390
+Wayfare,automatic submission,15,4,0,4,0,212.719,27365,493,4049,149.981,12.777,38.59,59,59
+Binwise,automatic submission,4,1,1,2,0,80.439,5803,343,2151,40.188,8.987,38.17,37,37

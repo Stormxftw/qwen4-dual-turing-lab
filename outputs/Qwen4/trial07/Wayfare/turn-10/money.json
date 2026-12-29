@@ -1,0 +1,20 @@
+{
+  "results": [
+    [
+      {
+        "what": "workflow error",
+        "got": "Error: Missing payer Lee",
+        "expected": "no errors",
+        "ok": false
+      }
+    ]
+  ],
+  "errors": [
+    "SyntaxError: Identifier 'names' has already been declared"
+  ],
+  "ui": {
+    "width": 1280,
+    "scroll": 1280,
+    "text": "Wayfare\n\nShared trip expenses, settled simply.\n\nStart a Trip\nTraveler names (comma-separated)\n Start Trip"
+  }
+}

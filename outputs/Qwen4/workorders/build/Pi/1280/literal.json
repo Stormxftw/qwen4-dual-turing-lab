@@ -1,0 +1,42 @@
+{
+  "results": [
+    [
+      {
+        "what": "literal",
+        "got": true,
+        "expected": true,
+        "ok": true
+      },
+      {
+        "what": "no markup",
+        "got": true,
+        "expected": true,
+        "ok": true
+      },
+      {
+        "what": "trimmed",
+        "got": "Eli",
+        "expected": "Eli",
+        "ok": true
+      },
+      {
+        "what": "long saved",
+        "got": true,
+        "expected": true,
+        "ok": true
+      },
+      {
+        "what": "fit",
+        "got": true,
+        "expected": true,
+        "ok": true
+      }
+    ]
+  ],
+  "errors": [],
+  "ui": {
+    "width": 1280,
+    "scroll": 1280,
+    "text": "Repair Shop Work Orders\nNew Work Order\nCustomer\nEquipment\nJob Description\nParts (USD)\nLabor Hours\nHourly Rate (USD)\nStatus\nReceived\nDiagnosing\nRepairing\nCompleted\nSave Order\nWork Orders\nSearch\nFilter by Status\nAll\nReceived\nDiagnosing\nRepairing\nCompleted\nEli\n\nEquipment: Scope\n\nDescription: XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX\n\nParts: $2.00 | Hours: 0.25 | Rate: $4.00\n\n$3.00\n\nReceived\n\nEdit"
+  }
+}

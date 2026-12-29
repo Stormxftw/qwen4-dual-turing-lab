@@ -1,0 +1,13 @@
+{
+  "results": [
+    "0",
+    "4",
+    "4"
+  ],
+  "errors": [],
+  "ui": {
+    "width": 390,
+    "scroll": 390,
+    "text": "\u25a5 \u00a0 BINWISE\nWorkshop \u00a0 / \u00a0 01\nSupply room\nBolts\n12\nTape\n4\nPads\n10\nMove stock\nItem\nBolts\nTape\nPads\nAction\nIssue\nReceive\nUnits\nRecord\nMovement log\nUndo latest\nNo movements recorded.\nLOCAL INVENTORY \u00a0 / \u00a0 Stored in this browser"
+  }
+}

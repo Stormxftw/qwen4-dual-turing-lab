@@ -1,0 +1,57 @@
+{
+  "start": "2026-12-28T17:40:13.029090+00:00",
+  "seconds": 3.5780000000086147,
+  "request": {
+    "model": "qwen4-35b-a3b-ud-q3-k-xl",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write one plain JavaScript function. rotate(grid) returns a new rectangular matrix rotated 90 degrees clockwise. Input is an array of equal-length rows of integers. Return [] for no rows or zero columns. Do not mutate inputs. Return only function source without tests, imports, exports, prose or Markdown."
+      }
+    ],
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 768,
+    "cache_prompt": false,
+    "stream": false,
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "function rotate(grid) {\n  if (!grid || grid.length === 0 || grid[0].length === 0) return [];\n  const rows = grid.length;\n  const cols = grid[0].length;\n  const result = [];\n  for (let c = 0; c < cols; c++) {\n    const row = [];\n    for (let r = rows - 1; r >= 0; r--) {\n      row.push(grid[r][c]);\n    }\n    result.push(row);\n  }\n  return result;\n}"
+        }
+      }
+    ],
+    "created": 1798479616,
+    "model": "qwen4-35b-a3b-ud-q3-k-xl",
+    "system_fingerprint": "b13743-7635c1fd4",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 125,
+      "prompt_tokens": 84,
+      "total_tokens": 209,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-5lPFRcxjsQSQOtCADob0TmDpFYW7iCKU",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 84,
+      "prompt_ms": 676.954,
+      "prompt_per_token_ms": 8.05897619047619,
+      "prompt_per_second": 124.08524065150661,
+      "predicted_n": 125,
+      "predicted_ms": 2875.455,
+      "predicted_per_token_ms": 23.18915322580645,
+      "predicted_per_second": 43.1236100025909
+    }
+  }
+}

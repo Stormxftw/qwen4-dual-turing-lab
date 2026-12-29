@@ -1,0 +1,60 @@
+{
+  "action": "READ app.js 1 30",
+  "status": "ok",
+  "result": "1: (function() {\n2:   const STORAGE_KEY = 'wayfare-trip';\n3: \n4:   function load() {\n5:     try {\n6:       const d = JSON.parse(localStorage.getItem(STORAGE_KEY));\n7:       if (d && Array.isArray(d.names) && Array.isArray(d.expenses)) return d;\n8:     } catch(e) {}\n9:     return null;\n10:   }\n11: \n12:   function save(data) {\n13:     localStorage.setItem(STORAGE_KEY, JSON.stringify(data));\n14:   }\n15: \n16:   function parseNames(raw) {\n17:   var parts = raw.split(',');\n18:   var seen = {};\n19:   var names = [];\n20:   for (var i = 0; i < parts.length; i++) {\n21:     var trimmed = parts[i].trim();\n22:     if (trimmed === '') continue;\n23:     var key = trimmed.toLowerCase();\n24:     if (seen[key]) continue;\n25:     seen[key] = true;\n26:     names.push(trimmed);\n27:   }\n28:   return names;\n29: }\n30:   function formatMoney(cents) {",
+  "seconds": 9.547000000020489,
+  "utc": "2026-12-29T12:43:59.735757+00:00",
+  "hashes": {
+    "PLAN.md": "ed695e163fc984c843e43c2560d8a10b44954798d705835c2584147655d9edbd",
+    "index.html": "d76ffc5463ef16269e84e19a619ab4270e61ddf6fe1c15353f3e74b00946aff3",
+    "app.js": "fa912d94107c27b1c21ca580fd0e4b33081d4743c0608738df69d78462ee6c67",
+    "style.css": "0b83b990c462b4b70883d9c8349bcb391542446b2ff04df3e4f21e8fc015eb52",
+    "README.md": "a291290277b00bc637035ce70a880a7075543e9c32f09768533b3719d164fe8d"
+  },
+  "browser": {
+    "passed": 7,
+    "total": 11,
+    "failed": [
+      {
+        "what": "restored expense",
+        "got": 0,
+        "expected": 1,
+        "ok": false
+      },
+      {
+        "what": "restored balances",
+        "got": [],
+        "expected": [
+          666,
+          -333,
+          -333
+        ],
+        "ok": false
+      },
+      {
+        "what": "workflow error",
+        "got": "Error: Missing button",
+        "expected": "no errors",
+        "ok": false
+      },
+      {
+        "what": "reject Q,,Z",
+        "got": 2,
+        "expected": 0,
+        "ok": false
+      }
+    ],
+    "errors": [
+      "ReferenceError: state is not defined\n    at render (http://127.0.0.1:33613/app.js:84:5)\n    at http://127.0.0.1:33613/app.js:232:3\n    at http://127.0.0.1:33613/app.js:233:3",
+      "ReferenceError: state is not defined\n    at render (http://127.0.0.1:33613/app.js:84:5)\n    at http://127.0.0.1:33613/app.js:232:3\n    at http://127.0.0.1:33613/app.js:233:3",
+      "ReferenceError: state is not defined\n    at render (http://127.0.0.1:40679/app.js:84:5)\n    at http://127.0.0.1:40679/app.js:232:3\n    at http://127.0.0.1:40679/app.js:233:3",
+      "ReferenceError: state is not defined\n    at render (http://127.0.0.1:34675/app.js:84:5)\n    at http://127.0.0.1:34675/app.js:232:3\n    at http://127.0.0.1:34675/app.js:233:3",
+      "ReferenceError: state is not defined\n    at render (http://127.0.0.1:36171/app.js:84:5)\n    at http://127.0.0.1:36171/app.js:232:3\n    at http://127.0.0.1:36171/app.js:233:3"
+    ],
+    "width": 1280,
+    "scroll": 1280,
+    "mobile_width": 390
+  },
+  "idle": 3,
+  "repeats": 1
+}

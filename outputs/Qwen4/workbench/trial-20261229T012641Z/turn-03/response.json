@@ -1,0 +1,36 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "WRITE style.css\n*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }\n:root { --clr-bg: #f4f5f7; --clr-surface: #fff; --clr-primary: #1a73e8; --clr-danger: #d93025; --clr-text: #202124; --clr-muted: #5f6368; --clr-border: #dadce0; --radius: 8px; --shadow: 0 1px 3px rgba(0,0,0,.12); }\nbody { font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif; background: var(--clr-bg); color: var(--clr-text); line-height: 1.5; min-height: 100vh; }\nheader { background: var(--clr-primary); color: #fff; padding: 1.25rem 1rem; text-align: center; }\nheader h1 { font-size: 1.5rem; font-weight: 700; }\n.subtitle { font-size: .875rem; opacity: .85; margin-top: .15rem; }\nmain { max-width: 720px; margin: 0 auto; padding: 1rem; display: flex; flex-direction: column; gap: 1rem; }\n.summary { display: flex; gap: 1rem; }\n.summary-item { flex: 1; background: var(--clr-surface); border-radius: var(--radius); box-shadow: var(--shadow); padding: .75rem 1rem; display: flex; flex-direction: column; align-items: center; }\n.summary-label { font-size: .75rem; text-transform: uppercase; color: var(--clr-muted); letter-spacing: .04em; }\n.summary-value { font-size: 1.35rem; font-weight: 700; margin-top: .25rem; }\n.form-section { background: var(--clr-surface); border-radius: var(--radius); box-shadow: var(--shadow); padding: 1rem; }\n.form-section h2 { font-size: 1rem; margin-bottom: .75rem; }\n#ticket-form { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; }\n.form-group { display: flex; flex-direction: column; gap: .25rem; }\n.form-group label { font-size: .8rem; font-weight: 600; color: var(--clr-muted); }\n.form-group input, .form-group select { padding: .5rem .6rem; border: 1px solid var(--clr-border); border-radius: var(--radius); font-size: .9rem; outline: none; transition: border-color .15s; }\n.form-group input:focus, .form-group select:focus { border-color: var(--clr-primary); box-shadow: 0 0 0 2px rgba(26,115,232,.25); }\n#save, #cancel { grid-column: 1 / -1; padding: .6rem; border: none; border-radius: var(--radius); font-size: .9rem; font-weight: 600; cursor: pointer; }\n#save { background: var(--clr-primary); color: #fff; }\n#save:hover { background: #1558b0; }\n#save:focus-visible { outline: 2px solid var(--clr-primary); outline-offset: 2px; }\n#cancel { background: var(--clr-border); color: var(--clr-text); }\n#cancel:hover { background: #c0c0c0; }\n.hidden { display: none !important; }\n.toolbar { display: flex; gap: .75rem; flex-wrap: wrap; }\n.toolbar-group { flex: 1; min-width: 140px; display: flex; flex-direction: column; gap: .25rem; }\n.toolbar-group label { font-size: .8rem; font-weight: 600; color: var(--clr-muted); }\n.toolbar-group input, .toolbar-group select { padding: .5rem .6rem; border: 1px solid var(--clr-border); border-radius: var(--radius); font-size: .9rem; outline: none; }\n.toolbar-group input:focus, .toolbar-group select:focus { border-color: var(--clr-primary); box-shadow: 0 0 0 2px rgba(26,115,232,.25); }\n.ticket-list { background: var(--clr-surface); border-radius: var(--radius); box-shadow: var(--shadow); padding: 1rem; }\n.ticket-list h2 { font-size: 1rem; margin-bottom: .75rem; }\n#tickets { display: flex; flex-direction: column; gap: .5rem; }\n.ticket { display: flex; align-items: center; gap: .5rem; padding: .6rem .75rem; border: 1px solid var(--clr-border); border-radius: var(--radius); flex-wrap: wrap; }\n.ticket-info { flex: 1; min-width: 0; }\n.ticket-customer { font-weight: 600; }\n.ticket-device { color: var(--clr-muted); font-size: .85rem; }\n.ticket-price { font-weight: 700; white-space: nowrap; }\n.ticket-status { font-size: .75rem; padding: .15rem .5rem; border-radius: 999px; font-weight: 600; white-space: nowrap; }\n.ticket-status[data-status=\"Open\"] { background: #e8f0fe; color: #1a73e8; }\n.ticket-status[data-status=\"Ready\"] { background: #e6f4ea; color: #137333; }\n.ticket-status[data-status=\"Collected\"] { background: #fef7e0; color: #b05a00; }\n.ticket button { border: none; background: none; cursor: pointer; font-size: .85rem; padding: .3rem .5rem; border-radius: var(--radius); }\n.ticket .edit { color: var(--clr-primary); }\n.ticket .edit:hover { background: #e8f0fe; }\n.ticket .delete { color: var(--clr-danger); }\n.ticket .delete:hover { background: #fce8e6; }\n.ticket button:focus-visible { outline: 2px solid var(--clr-primary); outline-offset: 2px; }\n.empty-state { text-align: center; color: var(--clr-muted); padding: 1.5rem 0; font-size: .9rem; }\n@media (max-width: 480px) {\n  #ticket-form { grid-template-columns: 1fr; }\n  .toolbar { flex-direction: column; }\n  .ticket { flex-direction: column; align-items: flex-start; }\n}"
+      }
+    }
+  ],
+  "created": 1798507725,
+  "model": "qwen4-35b-a3b-ud-q3-k-xl",
+  "system_fingerprint": "b13743-7635c1fd4",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 1578,
+    "prompt_tokens": 1582,
+    "total_tokens": 3160,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "id": "chatcmpl-vI4I0USRhvxdssSoZ9zJXogHoyXOvuCG",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 1582,
+    "prompt_ms": 7704.048,
+    "prompt_per_token_ms": 4.869815423514538,
+    "prompt_per_second": 205.34659181770414,
+    "predicted_n": 1578,
+    "predicted_ms": 42558.031,
+    "predicted_per_token_ms": 26.98670323398859,
+    "predicted_per_second": 37.055285757933675
+  }
+}

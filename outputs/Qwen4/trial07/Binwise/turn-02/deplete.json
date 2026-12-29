@@ -1,0 +1,20 @@
+{
+  "results": [
+    [
+      {
+        "what": "workflow error",
+        "got": "TypeError: Cannot read properties of null (reading 'innerText')",
+        "expected": "none",
+        "ok": false
+      }
+    ]
+  ],
+  "errors": [
+    "SyntaxError: Unexpected token '}'"
+  ],
+  "ui": {
+    "width": 1280,
+    "scroll": 1280,
+    "text": "\u25a5 \u00a0 BINWISE\nWorkshop \u00a0 / \u00a0 01\nSupply room\nMove stock\nItem\nAction\nIssue\nReceive\nUnits\nRecord\nMovement log\nUndo latest\nLOCAL INVENTORY \u00a0 / \u00a0 Stored in this browser"
+  }
+}

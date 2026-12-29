@@ -1,0 +1,116 @@
+{
+  "file": "app.js",
+  "prior": "69f07579661ef09a15e0b47987b3d7bd1f059bbf795560554cd754c6f90cb01e",
+  "candidate": "9123efcf177d8932141152504437b7053a205b30569180e86de50f52986cc0ea",
+  "editing_draft": false,
+  "decision": "stage",
+  "lost": [
+    "money/net cents",
+    "money/total cents",
+    "public/deleted",
+    "public/net cents",
+    "public/no zero transfers",
+    "public/one visible expense",
+    "public/repayments settle",
+    "public/restored balances",
+    "public/restored expense",
+    "public/total after deletion",
+    "public/total cents",
+    "browser error"
+  ],
+  "report": {
+    "passed": 1,
+    "total": 11,
+    "failed": [
+      {
+        "what": "one visible expense",
+        "got": 0,
+        "expected": 1,
+        "ok": false
+      },
+      {
+        "what": "total cents",
+        "got": 0,
+        "expected": 1000,
+        "ok": false
+      },
+      {
+        "what": "net cents",
+        "got": [
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          666,
+          -333,
+          -333
+        ],
+        "ok": false
+      },
+      {
+        "what": "repayments settle",
+        "got": false,
+        "expected": true,
+        "ok": false
+      },
+      {
+        "what": "restored expense",
+        "got": 0,
+        "expected": 1,
+        "ok": false
+      },
+      {
+        "what": "restored balances",
+        "got": [
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          666,
+          -333,
+          -333
+        ],
+        "ok": false
+      },
+      {
+        "what": "workflow error",
+        "got": "Error: Missing button",
+        "expected": "no errors",
+        "ok": false
+      },
+      {
+        "what": "reject Q,,Z",
+        "got": 2,
+        "expected": 0,
+        "ok": false
+      },
+      {
+        "what": "total cents",
+        "got": 0,
+        "expected": 150,
+        "ok": false
+      },
+      {
+        "what": "net cents",
+        "got": [
+          0,
+          0
+        ],
+        "expected": [
+          -75,
+          75
+        ],
+        "ok": false
+      }
+    ],
+    "errors": [
+      "ReferenceError: raw is not defined\n    at HTMLButtonElement.<anonymous> (http://127.0.0.1:33213/app.js:206:17)\n    at click (<anonymous>:7:56)\n    at add (<anonymous>:9:238)\n    at <anonymous>:25:7",
+      "ReferenceError: raw is not defined\n    at HTMLButtonElement.<anonymous> (http://127.0.0.1:34003/app.js:206:17)\n    at click (<anonymous>:7:56)\n    at add (<anonymous>:9:238)\n    at <anonymous>:24:29"
+    ],
+    "width": 1280,
+    "scroll": 1280,
+    "mobile_width": 390
+  }
+}

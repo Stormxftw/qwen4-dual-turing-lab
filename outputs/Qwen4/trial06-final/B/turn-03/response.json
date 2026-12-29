@@ -1,0 +1,36 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "REPLACE app.js 42 76\nfunction issue(sku, qty) {\n  const item = state.items.find(i => i.sku === sku);\n  if (!item) return;\n  if (qty > item.qty) {\n    setStatus('Cannot issue ' + qty + ' – only ' + item.qty + ' in stock');\n    return;\n  }\n  item.qty -= qty;\n  state.log.unshift({ sku, action: 'issue', qty, ts: Date.now() });\n  save();\n  render();\n  setStatus('Issued ' + qty + ' × ' + sku);\n}\n\nfunction receive(sku, qty) {\n  const item = state.items.find(i => i.sku === sku);\n  if (!item) return;\n  item.qty += qty;\n  state.log.unshift({ sku, action: 'receive', qty, ts: Date.now() });\n  save();\n  render();\n  setStatus('Received ' + qty + ' × ' + sku);\n}\n\nfunction undo() {\n  if (state.log.length === 0) { setStatus('Nothing to undo'); return; }\n  const entry = state.log.shift();\n  const item = state.items.find(i => i.sku === entry.sku);\n  if (!item) { save(); render(); return; }\n  if (entry.action === 'issue') {\n    item.qty += entry.qty;\n  } else {\n    item.qty -= entry.qty;\n  }\n  save();\n  render();\n  setStatus('Undid ' + entry.action + ' of ' + entry.qty + ' × ' + entry.sku);\n}"
+      }
+    }
+  ],
+  "created": 1798549939,
+  "model": "qwen4-35b-a3b-ud-q3-k-xl",
+  "system_fingerprint": "b13743-7635c1fd4",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 361,
+    "prompt_tokens": 1236,
+    "total_tokens": 1597,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "id": "chatcmpl-ckt6FTjg0tFYslGdz41rMamjTOBdYPTP",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 1236,
+    "prompt_ms": 6063.525,
+    "prompt_per_token_ms": 4.905764563106795,
+    "prompt_per_second": 203.84182468118794,
+    "predicted_n": 361,
+    "predicted_ms": 9895.189,
+    "predicted_per_token_ms": 27.48663611111111,
+    "predicted_per_second": 36.38131621336389
+  }
+}

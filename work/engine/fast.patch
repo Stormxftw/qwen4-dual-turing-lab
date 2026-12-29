@@ -1,0 +1,43 @@
+--- a/ggml/src/ggml-cpu/ggml-cpu.c
++++ b/ggml/src/ggml-cpu/ggml-cpu.c
+@@ -1828,6 +1828,40 @@
+             }
+         }
+ #endif
++    }
++
++    // Single-token routed decode: process only active experts. Keep the stock
++    // activation conversion and dot product (including reduction order).
++    if (ids->type == GGML_TYPE_I32 && ids->ne[1] == 1 && ids->ne[2] == 1 && ids->ne[3] == 1 &&
++        n_ids == 8 && n_as == 256 && ne12 == 1 && ne13 == 1 && ne03 == 1 &&
++        src1->type == GGML_TYPE_F32 && dst->type == GGML_TYPE_F32 && dst->src[3] == NULL &&
++        ((type == GGML_TYPE_IQ4_XS && ne00 == 2048 && ne01 == 512 && ne11 == 1) ||
++         (type == GGML_TYPE_Q4_K && ne00 == 512 && ne01 == 2048 && ne11 == 8))) {
++        ggml_barrier(params->threadpool);
++        const size_t stride = ggml_row_size(vec_dot_type, ne10);
++        const ggml_vec_dot_t dot = type_traits_cpu[type].vec_dot;
++        const int total = n_ids * (int) ne01;
++        int first = (total * ith / nth) & ~15;
++        const int last = (total * (ith + 1) / nth) & ~15;
++        while (first < last) {
++            const int slot = first / ne01;
++            const int row = first % ne01;
++            const int count = MIN(last - first, ne01 - row);
++            const int32_t expert = *(const int32_t *) ((const char *) ids->data + slot * ids->nb[0]);
++            GGML_ASSERT(expert >= -1 && expert < n_as);
++            float * out = (float *) ((char *) dst->data + slot * nb1) + row;
++            if (expert == -1) {
++                memset(out, 0, count * sizeof(float));
++            } else {
++                const char * weights = (const char *) src0->data + expert * nb02 + row * nb01;
++                const char * input = (const char *) params->wdata + (slot % ne11) * stride;
++                for (int r = 0; r < count; ++r) {
++                    dot(ne00, out + r, 0, weights + r * nb01, 0, input, 0, 1);
++                }
++            }
++            first += count;
++        }
++        return;
+     }
+ 
+     if (ith == 0) {

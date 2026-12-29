@@ -1,0 +1,34 @@
+2026-12-29T18:43:21.298516+00:00 Pi
+Released the server working set once after model load.
+Pi {'turn': 1, 'input': 1770, 'output': 698, 'prefill_ms': 19233.116, 'decode_ms': 17953.57, 'tools': 'write', 'finish': 'tool_calls'}
+Pi {'turn': 2, 'input': 2485, 'output': 1171, 'prefill_ms': 9993.999, 'decode_ms': 32300.742, 'tools': 'write', 'finish': 'tool_calls'}
+Pi {'turn': 3, 'input': 3673, 'output': 1425, 'prefill_ms': 14282.971, 'decode_ms': 39703.854, 'tools': 'write', 'finish': 'tool_calls'}
+Pi public 15 15
+Pi {'turn': 4, 'input': 5181, 'output': 292, 'prefill_ms': 20431.54, 'decode_ms': 6838.351, 'tools': 'write', 'finish': 'tool_calls'}
+Pi public 15 15
+Pi automatic submission 188.125
+2026-12-29T18:46:29.468185+00:00 Oppi
+Released the server working set once after model load.
+Oppi {'turn': 1, 'input': 1302, 'output': 979, 'prefill_ms': 16304.228, 'decode_ms': 25897.407, 'tools': 'write', 'finish': 'tool_calls'}
+Oppi {'turn': 2, 'input': 2309, 'output': 1378, 'prefill_ms': 9290.787, 'decode_ms': 35987.314, 'tools': 'write', 'finish': 'tool_calls'}
+Oppi {'turn': 3, 'input': 3716, 'output': 1942, 'prefill_ms': 14270.062, 'decode_ms': 55066.214, 'tools': 'write', 'finish': 'tool_calls'}
+Oppi public 15 15
+Oppi {'turn': 4, 'input': 5753, 'output': 678, 'prefill_ms': 22438.409, 'decode_ms': 17357.072, 'tools': 'write', 'finish': 'tool_calls'}
+Oppi public 15 15
+Oppi automatic submission 224.453
+build\Pi 1280 gate 15 15 []
+build\Pi 1280 ledger 18 18 []
+build\Pi 1280 invalid 10 10 []
+build\Pi 1280 literal 5 5 []
+build\Pi 390 gate 15 15 []
+build\Pi 390 ledger 18 18 []
+build\Pi 390 invalid 10 10 []
+build\Pi 390 literal 5 5 []
+build\Oppi 1280 gate 15 15 []
+build\Oppi 1280 ledger 18 18 []
+build\Oppi 1280 invalid 10 10 []
+build\Oppi 1280 literal 5 5 []
+build\Oppi 390 gate 15 15 []
+build\Oppi 390 ledger 18 18 []
+build\Oppi 390 invalid 10 10 []
+build\Oppi 390 literal 5 5 []

@@ -1,0 +1,9 @@
+# Q4T-005 | Laboratory journal
+
+28 December 2026 UTC. Local workstation, no deployment or publication.
+
+- 18:18–18:19. Inspected the GGUF directory, prior loader metadata and pinned headers. Eight active experts out of 256. The B/C gate and up tensors use type IDs 21 and 23 with shape [2048,512,256,1]. Chose two block pairs separated by four layers, 20/24 and 23/27, to include both projection kinds in two layer contexts. The installed backend discovery selected ggml-cpu-haswell.dll. Discovery enumerates CUDA in a separate process. Timed children load the CPU DLL and ggml-base directly.
+- Before timing. Untimed seed-42 pilot used the first eight IDs and two gate tensors. Both reference checks were below 8e-8 relative L2. Fixed the protocol before benchmark execution. The reference rounds the activation through Q8_K, matching the dot-product input type from runtime traits. Keep a second unrounded activation comparison.
+- 18:20:36. Archived design hashes and started the two independent processes. The first swept thread counts upward, the second downward. Both loaded the same eight tensor hashes, activated the same route permutation and used the same synthetic seed-405 vector.
+- 18:21:11. Both processes completed. No failed calls or discarded latencies. The offline analysis showed four of four matched wins in both primary comparisons. Eight-thread results varied materially. Preserve both observations. Reuse changes the magnitude considerably, so retain rotating IDs as primary.
+- Closeout. Verified individual hashes and timing schedule, inspected the plotted results, and compared the isolated cost difference with the prior end-to-end gap as a descriptive scale check. A shared-source-matrix control remains necessary to distinguish encoding from tensor selection. No change to model files, CPU binaries or launchers.

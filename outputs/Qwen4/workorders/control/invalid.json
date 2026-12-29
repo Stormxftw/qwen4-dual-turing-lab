@@ -1,0 +1,26 @@
+{
+  "results": [
+    [
+      {
+        "what": "workflow error",
+        "got": "Error: Missing customer",
+        "expected": "no exception",
+        "ok": false
+      }
+    ],
+    [
+      {
+        "what": "no invalid saved",
+        "got": 0,
+        "expected": 0,
+        "ok": true
+      }
+    ]
+  ],
+  "errors": [],
+  "ui": {
+    "width": 980,
+    "scroll": 980,
+    "text": ""
+  }
+}

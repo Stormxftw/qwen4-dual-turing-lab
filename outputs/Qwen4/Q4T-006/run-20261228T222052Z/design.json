@@ -1,0 +1,26 @@
+{
+  "utc": "2026-12-28T22:20:56.076702+00:00",
+  "python": "3.12.5 (tags/v3.12.5:ff3bc82, Aug  6 2024, 20:45:27) [MSC v.1940 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "numpy": "2.2.3",
+  "cpu": "Intel64 Family 6 Model 158 Stepping 12, GenuineIntel",
+  "logical": 8,
+  "omp": {},
+  "detected": [
+    "ggml-cpu-haswell.dll"
+  ],
+  "sha256": {
+    "protocol.md": "75057922f359401fa7666a0d13a15ba3a8418697e798cba32ff6f34d7af8a587",
+    "measure.py": "2b291be461d04bf68a93b2199da1d0b13b9e63ea4cf495ad061b5cc859bf77af",
+    "encoded.json": "98a1e0d45b31a1e16f4fca821c350a83f815fa150fea9502e7cfec5339675348",
+    "source.json": "ffb4f4844ff76132090cefa3c11d4e0804e985d7ed4e443ade1e5d3a4b728949",
+    "fetch.py": "f0931f0a113e4592aa895afdfb91f601de72ae31e1bcfb7edc2003e873fac81a",
+    "encode.py": "9157e69e1b6c6d2a6476d0fc5f39867b99b46c79aeac5f913511fe9d66a2137a",
+    "bf16-products.npy": "f9a57dfde1d50c0cee5c855c7213c93041a05051dd308462b2c6864464d0f7e1",
+    "reconstruction.csv": "c32c350e23f4cf1b1b4998d7fbc582fd2036e2e71e18bb146a7b190492f94c23",
+    "ggml-cpu-haswell.dll": "1bd02c80b800355a25bc14f52b135b8900d197c065c122d7438f741b3a45bcfe",
+    "ggml-base.dll": "4005553bb5a97f6b7a12d9c35a8a5f99e3ca51a15128b84b9a6cbfb86cd1f77f",
+    "libomp.dll": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40",
+    "backend.py": "121b1af194301f043a5df4b96137c38c6d32dbe245c83a2865562f1f30e5e439"
+  }
+}

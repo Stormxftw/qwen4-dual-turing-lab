@@ -1,0 +1,85 @@
+{
+  "action": "READ app.js 1 222",
+  "status": "ok",
+  "result": "1: (function() {\n2:   const STORAGE_KEY = 'wayfare-trip';\n3: \n4:   function load() {\n5:     try {\n6:       const d = JSON.parse(localStorage.getItem(STORAGE_KEY));\n7:       if (d && Array.isArray(d.names) && Array.isArray(d.expenses)) return d;\n8:     } catch(e) {}\n9:     return null;\n10:   }\n11: \n12:   function save(data) {\n13:     localStorage.setItem(STORAGE_KEY, JSON.stringify(data));\n14:   }\n15: \n16:   function parseNames(raw) {\n17:     var parts = raw.split(',');\n18:     var seen = {};\n19:     var names = [];\n20:     for (var i = 0; i < parts.length; i++) {\n21:       var trimmed = parts[i].trim();\n22:       if (trimmed === '') continue;\n23:       var key = trimmed.toLowerCase();\n24:       if (seen[key]) continue;\n25:       seen[key] = true;\n26:       names.push(trimmed);\n27:     }\n28:     return names;\n29:   }\n30: \n31:   function formatMoney(cents) {\n32:     var sign = cents < 0 ? '-' : '';\n33:     var abs = Math.abs(cents);\n34:     var dollars = Math.floor(abs / 100);\n35:     var rem = abs % 100;\n36:     return sign + '$' + dollars + '.' + (rem < 10 ? '0' : '') + rem;\n37:   }\n38: \n39:   var state = null;\n40: \n41:   function startTrip(names) {\n42:     state = { names: names, expenses: [] };\n43:     save(state);\n44:     document.getElementById('setup-section').style.display = 'none';\n45:     document.getElementById('trip-section').style.display = '';\n46:     populatePayer();\n47:     render();\n48:   }\n49: \n50:   function populatePayer() {\n51:     var sel = document.getElementById('payer');\n52:     sel.innerHTML = '';\n53:     for (var i = 0; i < state.names.length; i++) {\n54:       var opt = document.createElement('option');\n55:       opt.value = state.names[i];\n56:       opt.textContent = state.names[i];\n57:       sel.appendChild(opt);\n58:     }\n59:   }\n60: \n61:   function addExpense(desc, payer, amountStr) {\n62:     var match = amountStr.match(/^(\\d+)(?:\\.(\\d{1,2}))?$/);\n63:     if (!match) return false;\n64:     var dollars = parseInt(match[1], 10);\n65:     var cents = 0;\n66:     if (match[2]) {\n67:       if (match[2].length === 1) cents = parseInt(match[2], 10) * 10;\n68:       else cents = parseInt(match[2], 10);\n69:     }\n70:     var totalCents = dollars * 100 + cents;\n71:     if (totalCents <= 0) return false;\n72:     state.expenses.push({ description: desc, payer: payer, cents: totalCents });\n73:     save(state);\n74:     render();\n75:     return true;\n76:   }\n77: \n78:   function deleteExpense(idx) {\n79:     state.expenses.splice(idx, 1);\n80:     save(state);\n81:     render();\n82:   }\n83: \n84:   function resetTrip() {\n85:     state = null;\n86:     localStorage.removeItem(STORAGE_KEY);\n87:     document.getElementById('setup-section').style.display = '';\n88:     document.getElementById('trip-section').style.display = 'none';\n89:     document.getElementById('expense-list').innerHTML = '';\n90:     document.getElementById('balances').innerHTML = '';\n91:     document.getElementById('transfers').innerHTML = '';\n92:     document.getElementById('total').textContent = '$0.00';\n93:     document.getElementById('names').value = '';\n94:     document.getElementById('description').value = '';\n95:     document.getElementById('amount').value = '';\n96:   }\n97: \n98:   function computeBalances() {\n99:     var n = state.names.length;\n100:     var balances = [];\n101:     for (var i = 0; i < n; i++) balances.push(0);\n102:     var totalCents = 0;\n103:     for (var e = 0; e < state.expenses.length; e++) {\n104:       var exp = state.expenses[e];\n105:       totalCents += exp.cents;\n106:       var payerIdx = state.names.indexOf(exp.payer);\n107:       if (payerIdx === -1) continue;\n108:       balances[payerIdx] += exp.cents;\n109:       var base = Math.floor(exp.cents / n);\n110:       var remainder = exp.cents % n;\n111:       for (var j = 0; j < n; j++) {\n112:         var share = base + (j < remainder ? 1 : 0);\n113:         if (j !== payerIdx) balances[j] -= share;\n114:       }\n115:     }\n116:     return { balances: balances, totalCents: totalCents };\n117:   }\n118: \n119:   function computeTransfers(balances) {\n120:     var n = balances.length;\n121:     var debtors = [];\n122:     var creditors = [];\n123:     for (var i = 0; i < n; i++) {\n124:       if (balances[i] < 0) debtors.push({ idx: i, amt: -balances[i] });\n125:       else if (balances[i] > 0) creditors.push({ idx: i, amt: balances[i] });\n126:     }\n127:     var transfers = [];\n128:     var di = 0, ci = 0;\n129:     while (di < debtors.length && ci < creditors.length) {\n130:       var pay = Math.min(debtors[di].amt, creditors[ci].amt);\n131:       transfers.push({ from: state.names[debtors[di].idx], to: state.names[creditors[ci].idx], cents: pay });\n132:       debtors[di].amt -= pay;\n133:       creditors[ci].amt -= pay;\n134:       if (debtors[di].amt === 0) di++;\n135:       if (creditors[ci].amt === 0) ci++;\n136:     }\n137:     return transfers;\n138:   }\n139: \n140:   function render() {\n141:     var list = document.getElementById('expense-list');\n142:     list.innerHTML = '';\n143:     for (var i = 0; i < state.expenses.length; i++) {\n144:       var exp = state.expenses[i];\n145:       var div = document.createElement('div');\n146:       div.className = 'expense-item';\n147:       var span = document.createElement('span');\n148:       span.textContent = exp.description + ' — paid by ' + exp.payer + ' — ' + formatMoney(exp.cents);\n149:       var btn = document.createElement('button');\n150:       btn.className = 'delete-btn';\n151:       btn.textContent = 'Delete';\n152:       btn.setAttribute('data-idx', i);\n153:       btn.addEventListener('click', function() {\n154:         deleteExpense(parseInt(this.getAttribute('data-idx'), 10));\n155:       });\n156:       div.appendChild(span);\n157:       div.appendChild(btn);\n158:       list.appendChild(div);\n159:     }\n160: \n161:     var result = computeBalances();\n162:     document.getElementById('total').textContent = formatMoney(result.totalCents);\n163: \n164:     var balDiv = document.getElementById('balances');\n165:     balDiv.innerHTML = '';\n166:     for (var i = 0; i < state.names.length; i++) {\n167:       var p = document.createElement('p');\n168:       p.textContent = state.names[i] + ': ' + formatMoney(result.balances[i]);\n169:       balDiv.appendChild(p);\n170:     }\n171: \n172:     var transfers = computeTransfers(result.balances);\n173:     var transDiv = document.getElementById('transfers');\n174:     transDiv.innerHTML = '';\n175:     for (var i = 0; i < transfers.length; i++) {\n176:       var t = transfers[i];\n177:       var p = document.createElement('p');\n178:       p.textContent = t.from + ' → ' + t.to + ': ' + formatMoney(t.cents);\n179:       transDiv.appendChild(p);\n180:     }\n181:   }\n182: \n183:   document.getElementById('start').addEventListener('click', function() {\n184:     var raw = document.getElementById('names').value;\n185:     var names = parseNames(raw);\n186:     if (names.length < 2 || names.length > 6) {\n187:       alert('Please enter 2 to 6 unique traveler names.');\n188:       return;\n189:     }\n190:     startTrip(names);\n191:   });\n192: \n193:   document.getElementById('add').addEventListener('click', function() {\n194:     var desc = document.getElementById('description').value.trim();\n195:     var payer = document.getElementById('payer').value;\n196:     var amount = document.getElementById('amount').value.trim();\n197:     if (!desc || !payer || !amount) {\n198:       alert('Please fill in all fields.');\n199:       return;\n200:     }\n201:     if (!addExpense(desc, payer, amount)) {\n202:       alert('Invalid amount. Use a positive number with up to two decimal places.');\n203:       return;\n204:     }\n205:     document.getElementById('description').value = '';\n206:     document.getElementById('amount').value = '';\n207:   });\n208: \n209:   document.getElementById('reset').addEventListener('click', function() {\n210:     resetTrip();\n211:   });\n212: \n213:   // Restore from localStorage on load\n214:   var saved = load();\n215:   if (saved) {\n216:     state = saved;\n217:     document.getElementById('setup-section').style.display = 'none';\n218:     document.getElementById('trip-section').style.display = '';\n219:     populatePayer();\n220:     render();\n221:   }\n222: })();",
+  "seconds": 7.953000000008615,
+  "utc": "2026-12-29T12:45:17.176598+00:00",
+  "hashes": {
+    "PLAN.md": "ed695e163fc984c843e43c2560d8a10b44954798d705835c2584147655d9edbd",
+    "index.html": "d76ffc5463ef16269e84e19a619ab4270e61ddf6fe1c15353f3e74b00946aff3",
+    "app.js": "1a5845930af657161131deeddba3e38bfae7f05a94b00d2164f2ce8c00307a35",
+    "style.css": "0b83b990c462b4b70883d9c8349bcb391542446b2ff04df3e4f21e8fc015eb52",
+    "README.md": "a291290277b00bc637035ce70a880a7075543e9c32f09768533b3719d164fe8d"
+  },
+  "browser": {
+    "passed": 3,
+    "total": 11,
+    "failed": [
+      {
+        "what": "three travelers",
+        "got": 0,
+        "expected": 3,
+        "ok": false
+      },
+      {
+        "what": "one visible expense",
+        "got": 0,
+        "expected": 1,
+        "ok": false
+      },
+      {
+        "what": "net cents",
+        "got": [],
+        "expected": [
+          666,
+          -333,
+          -333
+        ],
+        "ok": false
+      },
+      {
+        "what": "repayments settle",
+        "got": false,
+        "expected": true,
+        "ok": false
+      },
+      {
+        "what": "restored expense",
+        "got": 0,
+        "expected": 1,
+        "ok": false
+      },
+      {
+        "what": "restored balances",
+        "got": [],
+        "expected": [
+          666,
+          -333,
+          -333
+        ],
+        "ok": false
+      },
+      {
+        "what": "workflow error",
+        "got": "Error: Missing button",
+        "expected": "no errors",
+        "ok": false
+      },
+      {
+        "what": "net cents",
+        "got": [],
+        "expected": [
+          -75,
+          75
+        ],
+        "ok": false
+      }
+    ],
+    "errors": [],
+    "width": 1280,
+    "scroll": 1280,
+    "mobile_width": 390
+  },
+  "idle": 1,
+  "repeats": 1
+}

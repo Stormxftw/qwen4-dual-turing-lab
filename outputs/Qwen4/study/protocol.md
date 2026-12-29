@@ -1,0 +1,7 @@
+# Q4T-001 | Placement and decode rate on two 8 GiB Turing devices
+
+Protocol recorded before the first new control. 2026-12-28 UTC. Exploratory single-host systems experiment. No changes to weights, runtime, chat template, prompt, cache precision, context, or generation parameters. Preserve baseline.py. The fixed historical reference is evidence/20261228T170025.244789Z.
+
+Primary endpoint is the arithmetic mean of server predicted_per_second for requests 2 and 3 after a fresh launch. Keep request 1 separate. Require >40 tokens/s on two separate candidate launches and exact assistant content versus the historical response plus all eight isolated tests on all three requests each time. Report individual timings and failures. A throughput increase alone does not establish reduced memory pressure.
+
+Use the stock auto-fit as a contemporaneous control before screening and repeat it near confirmation. Screen manual placement to reduce host experts and CPU/GPU transitions, then thread count if needed. Record each command before launch. Select on warm speed subject to correctness. Compare warm median server working set and minimum available system RAM during requests 2 and 3 against fresh controls. Seek lower working set and higher host headroom. Record system page reads as a secondary indicator, including mapped file reads. Do not infer pagefile activity from free RAM. Retain failed and divergent trials. Report limitations of shared desktop load, sequential measurements and selection. No claims about general model quality.

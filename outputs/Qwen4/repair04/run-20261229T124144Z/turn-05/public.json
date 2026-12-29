@@ -1,0 +1,77 @@
+{
+  "results": [
+    [
+      {
+        "what": "three travelers",
+        "got": 3,
+        "expected": 3,
+        "ok": true
+      },
+      {
+        "what": "one visible expense",
+        "got": 1,
+        "expected": 1,
+        "ok": true
+      },
+      {
+        "what": "total cents",
+        "got": 1000,
+        "expected": 1000,
+        "ok": true
+      },
+      {
+        "what": "net cents",
+        "got": [
+          666,
+          -333,
+          -333
+        ],
+        "expected": [
+          666,
+          -333,
+          -333
+        ],
+        "ok": true
+      },
+      {
+        "what": "repayments settle",
+        "got": true,
+        "expected": true,
+        "ok": true
+      }
+    ],
+    [
+      {
+        "what": "restored expense",
+        "got": 0,
+        "expected": 1,
+        "ok": false
+      },
+      {
+        "what": "restored balances",
+        "got": [],
+        "expected": [
+          666,
+          -333,
+          -333
+        ],
+        "ok": false
+      },
+      {
+        "what": "workflow error",
+        "got": "Error: Missing button",
+        "expected": "no errors",
+        "ok": false
+      }
+    ]
+  ],
+  "errors": [
+    "ReferenceError: state is not defined\n    at render (http://127.0.0.1:33613/app.js:84:5)\n    at http://127.0.0.1:33613/app.js:232:3\n    at http://127.0.0.1:33613/app.js:233:3",
+    "ReferenceError: state is not defined\n    at render (http://127.0.0.1:33613/app.js:84:5)\n    at http://127.0.0.1:33613/app.js:232:3\n    at http://127.0.0.1:33613/app.js:233:3"
+  ],
+  "ui": {
+    "width": 1280,
+    "scroll": 1280,
+    "text": "Wayfare\n\nShared trip expenses, settled simply.\n\nStart a Trip\nTraveler names (comma-separated)\n Start Trip"
+  }
+}

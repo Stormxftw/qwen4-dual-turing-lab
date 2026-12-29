@@ -1,0 +1,36 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "PATCH app.js\n    const div=document.createElement('div');\n    div.className='ticket';\n    const safeAttr=esc(t.customer).replace(/\"/g,'&quot;');\n    div.innerHTML=`<div class=\"ticket-info\"><strong>${esc(t.customer)}</strong> — ${esc(t.device)}</div><div class=\"ticket-meta\"><span class=\"ticket-price\">$${(t.price/100).toFixed(2)}</span><span class=\"ticket-status status-${t.status.toLowerCase()}\">${t.status}</span></div><div class=\"ticket-actions\"><button class=\"edit\" data-id=\"${t.id}\" aria-label=\"Edit ticket for ${safeAttr}\">Edit</button><button class=\"delete\" data-id=\"${t.id}\" aria-label=\"Delete ticket for ${safeAttr}\">Delete</button></div>`;\n    list.appendChild(div);\n===\n    const div=document.createElement('div');\n    div.className='ticket';\n    const safeAttr=esc(t.customer).replace(/\"/g,'&quot;');\n    div.innerHTML=`<div class=\"ticket-info\"><strong>${esc(t.customer)}</strong> — ${esc(t.device)}</div><div class=\"ticket-meta\"><span class=\"ticket-price\">$${(t.price/100).toFixed(2)}</span><span class=\"ticket-status status-${t.status.toLowerCase()}\">${t.status}</span></div><div class=\"ticket-actions\"><button class=\"edit\" data-id=\"${t.id}\" aria-label=\"Edit ticket for ${safeAttr}\">Edit</button><button class=\"delete\" data-id=\"${t.id}\" aria-label=\"Delete ticket for ${safeAttr}\">Delete</button></div>`;\n    list.appendChild(div);"
+      }
+    }
+  ],
+  "created": 1798507885,
+  "model": "qwen4-35b-a3b-ud-q3-k-xl",
+  "system_fingerprint": "b13743-7635c1fd4",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 358,
+    "prompt_tokens": 1456,
+    "total_tokens": 1814,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "id": "chatcmpl-Sa36B9UHzUiDkgt9h58toIYzG9wokyaI",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 1456,
+    "prompt_ms": 6198.179,
+    "prompt_per_token_ms": 4.256991071428572,
+    "prompt_per_second": 234.9077043434854,
+    "predicted_n": 358,
+    "predicted_ms": 9033.429,
+    "predicted_per_token_ms": 25.30372268907563,
+    "predicted_per_second": 39.5198766714168
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "file": "app.js",
+  "prior": "69f07579661ef09a15e0b47987b3d7bd1f059bbf795560554cd754c6f90cb01e",
+  "candidate": "3240a087c60e71bf5997b95955e9c682ccc197a1d8e7a9f77f9ed77400eac183",
+  "editing_draft": false,
+  "decision": "stage",
+  "lost": [
+    "money/net cents",
+    "money/total cents",
+    "public/deleted",
+    "public/net cents",
+    "public/no zero transfers",
+    "public/one visible expense",
+    "public/repayments settle",
+    "public/restored balances",
+    "public/restored expense",
+    "public/three travelers",
+    "public/total after deletion",
+    "public/total cents",
+    "browser error"
+  ],
+  "report": {
+    "passed": 1,
+    "total": 7,
+    "failed": [
+      {
+        "what": "three travelers",
+        "got": 0,
+        "expected": 3,
+        "ok": false
+      },
+      {
+        "what": "workflow error",
+        "got": "Error: Missing payer Ana",
+        "expected": "no errors",
+        "ok": false
+      },
+      {
+        "what": "restored expense",
+        "got": 0,
+        "expected": 1,
+        "ok": false
+      },
+      {
+        "what": "restored balances",
+        "got": [],
+        "expected": [
+          666,
+          -333,
+          -333
+        ],
+        "ok": false
+      },
+      {
+        "what": "workflow error",
+        "got": "Error: Missing button",
+        "expected": "no errors",
+        "ok": false
+      },
+      {
+        "what": "workflow error",
+        "got": "Error: Missing payer Lee",
+        "expected": "no errors",
+        "ok": false
+      }
+    ],
+    "errors": [
+      "SyntaxError: Identifier 'names' has already been declared",
+      "SyntaxError: Identifier 'names' has already been declared",
+      "SyntaxError: Identifier 'names' has already been declared",
+      "SyntaxError: Identifier 'names' has already been declared",
+      "SyntaxError: Identifier 'names' has already been declared"
+    ],
+    "width": 1280,
+    "scroll": 1280,
+    "mobile_width": 390
+  }
+}

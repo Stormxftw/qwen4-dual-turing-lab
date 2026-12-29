@@ -1,0 +1,476 @@
+{
+  "1280gate": {
+    "expected": 13,
+    "ok": false,
+    "report": {
+      "passed": 10,
+      "total": 13,
+      "failed": [
+        {
+          "what": "exact quantity",
+          "got": [
+            "12",
+            "4",
+            "10"
+          ],
+          "expected": [
+            "12",
+            "0",
+            "10"
+          ],
+          "ok": false
+        },
+        {
+          "what": "depletion logged",
+          "got": [],
+          "expected": [
+            "Tape-4"
+          ],
+          "ok": false
+        },
+        {
+          "what": "reverse issue",
+          "got": [
+            "6",
+            "4",
+            "10"
+          ],
+          "expected": [
+            "12",
+            "4",
+            "10"
+          ],
+          "ok": false
+        }
+      ],
+      "errors": [],
+      "width": 1280,
+      "scroll": 1280
+    }
+  },
+  "1280mixed": {
+    "expected": 11,
+    "ok": false,
+    "report": {
+      "passed": 7,
+      "total": 11,
+      "failed": [
+        {
+          "what": "reverse after reload",
+          "got": [
+            "7",
+            "0",
+            "17"
+          ],
+          "expected": [
+            "7",
+            "4",
+            "17"
+          ],
+          "ok": false
+        },
+        {
+          "what": "undo twice",
+          "got": [
+            "2",
+            "0",
+            "17"
+          ],
+          "expected": [
+            "12",
+            "4",
+            "17"
+          ],
+          "ok": false
+        },
+        {
+          "what": "undo persisted",
+          "got": [
+            "2",
+            "0",
+            "17"
+          ],
+          "expected": [
+            "12",
+            "4",
+            "17"
+          ],
+          "ok": false
+        },
+        {
+          "what": "all reversed",
+          "got": [
+            "2",
+            "0",
+            "10"
+          ],
+          "expected": [
+            "12",
+            "4",
+            "10"
+          ],
+          "ok": false
+        }
+      ],
+      "errors": [],
+      "width": 1280,
+      "scroll": 1280
+    }
+  },
+  "1280edge": {
+    "expected": 8,
+    "ok": false,
+    "report": {
+      "passed": 0,
+      "total": 8,
+      "failed": [
+        {
+          "what": "dynamic exact",
+          "got": [
+            "12",
+            "4",
+            "16"
+          ],
+          "expected": [
+            "12",
+            "4",
+            "0"
+          ],
+          "ok": false
+        },
+        {
+          "what": "zero blocked",
+          "got": [
+            "Pads-1",
+            "Pads+6"
+          ],
+          "expected": [
+            "Pads-16",
+            "Pads+6"
+          ],
+          "ok": false
+        },
+        {
+          "what": "zero stored",
+          "got": 15,
+          "expected": 0,
+          "ok": false
+        },
+        {
+          "what": "zero reload",
+          "got": [
+            "12",
+            "4",
+            "15"
+          ],
+          "expected": [
+            "12",
+            "4",
+            "0"
+          ],
+          "ok": false
+        },
+        {
+          "what": "undo depletion",
+          "got": [
+            "12",
+            "4",
+            "14"
+          ],
+          "expected": [
+            "12",
+            "4",
+            "16"
+          ],
+          "ok": false
+        },
+        {
+          "what": "second exact",
+          "got": [
+            "12",
+            "4",
+            "14"
+          ],
+          "expected": [
+            "0",
+            "4",
+            "16"
+          ],
+          "ok": false
+        },
+        {
+          "what": "restock",
+          "got": [
+            "13",
+            "4",
+            "14"
+          ],
+          "expected": [
+            "1",
+            "4",
+            "16"
+          ],
+          "ok": false
+        },
+        {
+          "what": "saved restock",
+          "got": 13,
+          "expected": 1,
+          "ok": false
+        }
+      ],
+      "errors": [],
+      "width": 1280,
+      "scroll": 1280
+    }
+  },
+  "1280invalid": {
+    "expected": 5,
+    "ok": true,
+    "report": {
+      "passed": 5,
+      "total": 5,
+      "failed": [],
+      "errors": [],
+      "width": 1280,
+      "scroll": 1280
+    }
+  },
+  "390gate": {
+    "expected": 13,
+    "ok": false,
+    "report": {
+      "passed": 10,
+      "total": 13,
+      "failed": [
+        {
+          "what": "exact quantity",
+          "got": [
+            "12",
+            "4",
+            "10"
+          ],
+          "expected": [
+            "12",
+            "0",
+            "10"
+          ],
+          "ok": false
+        },
+        {
+          "what": "depletion logged",
+          "got": [],
+          "expected": [
+            "Tape-4"
+          ],
+          "ok": false
+        },
+        {
+          "what": "reverse issue",
+          "got": [
+            "6",
+            "4",
+            "10"
+          ],
+          "expected": [
+            "12",
+            "4",
+            "10"
+          ],
+          "ok": false
+        }
+      ],
+      "errors": [],
+      "width": 390,
+      "scroll": 390
+    }
+  },
+  "390mixed": {
+    "expected": 11,
+    "ok": false,
+    "report": {
+      "passed": 7,
+      "total": 11,
+      "failed": [
+        {
+          "what": "reverse after reload",
+          "got": [
+            "7",
+            "0",
+            "17"
+          ],
+          "expected": [
+            "7",
+            "4",
+            "17"
+          ],
+          "ok": false
+        },
+        {
+          "what": "undo twice",
+          "got": [
+            "2",
+            "0",
+            "17"
+          ],
+          "expected": [
+            "12",
+            "4",
+            "17"
+          ],
+          "ok": false
+        },
+        {
+          "what": "undo persisted",
+          "got": [
+            "2",
+            "0",
+            "17"
+          ],
+          "expected": [
+            "12",
+            "4",
+            "17"
+          ],
+          "ok": false
+        },
+        {
+          "what": "all reversed",
+          "got": [
+            "2",
+            "0",
+            "10"
+          ],
+          "expected": [
+            "12",
+            "4",
+            "10"
+          ],
+          "ok": false
+        }
+      ],
+      "errors": [],
+      "width": 390,
+      "scroll": 390
+    }
+  },
+  "390edge": {
+    "expected": 8,
+    "ok": false,
+    "report": {
+      "passed": 0,
+      "total": 8,
+      "failed": [
+        {
+          "what": "dynamic exact",
+          "got": [
+            "12",
+            "4",
+            "16"
+          ],
+          "expected": [
+            "12",
+            "4",
+            "0"
+          ],
+          "ok": false
+        },
+        {
+          "what": "zero blocked",
+          "got": [
+            "Pads-1",
+            "Pads+6"
+          ],
+          "expected": [
+            "Pads-16",
+            "Pads+6"
+          ],
+          "ok": false
+        },
+        {
+          "what": "zero stored",
+          "got": 15,
+          "expected": 0,
+          "ok": false
+        },
+        {
+          "what": "zero reload",
+          "got": [
+            "12",
+            "4",
+            "15"
+          ],
+          "expected": [
+            "12",
+            "4",
+            "0"
+          ],
+          "ok": false
+        },
+        {
+          "what": "undo depletion",
+          "got": [
+            "12",
+            "4",
+            "14"
+          ],
+          "expected": [
+            "12",
+            "4",
+            "16"
+          ],
+          "ok": false
+        },
+        {
+          "what": "second exact",
+          "got": [
+            "12",
+            "4",
+            "14"
+          ],
+          "expected": [
+            "0",
+            "4",
+            "16"
+          ],
+          "ok": false
+        },
+        {
+          "what": "restock",
+          "got": [
+            "13",
+            "4",
+            "14"
+          ],
+          "expected": [
+            "1",
+            "4",
+            "16"
+          ],
+          "ok": false
+        },
+        {
+          "what": "saved restock",
+          "got": 13,
+          "expected": 1,
+          "ok": false
+        }
+      ],
+      "errors": [],
+      "width": 390,
+      "scroll": 390
+    }
+  },
+  "390invalid": {
+    "expected": 5,
+    "ok": true,
+    "report": {
+      "passed": 5,
+      "total": 5,
+      "failed": [],
+      "errors": [],
+      "width": 390,
+      "scroll": 390
+    }
+  }
+}

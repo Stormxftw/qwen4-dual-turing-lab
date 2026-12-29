@@ -1,0 +1,11 @@
+pair,task,raw_equal,source_equal,first_score,first_rank,first_token,checked,p_id,l_id,p_piece,l_piece,p_margin,l_margin,first_step_delta
+1,lowerBound,True,True,1,1,,92,,,,,,,0.15001735091209412
+1,unpack,False,False,1,3,65,65,1042,713,' let',' const',0.600341796875,0.1337948441505432,0.013104446232318878
+1,retryIds,True,True,1,1,,93,,,,,,,0.026504598557949066
+1,rotate,False,False,1,1,1,1,71093,1628,'```','function',0.16199296712875366,0.5088557600975037,0.1444212794303894
+1,minCoins,True,True,1,1,,139,,,,,,,0.03229242563247681
+2,lowerBound,True,True,1,1,,92,,,,,,,0.15001735091209412
+2,unpack,False,False,1,3,65,65,1042,713,' let',' const',0.600341796875,0.1337948441505432,0.013104446232318878
+2,retryIds,True,True,1,1,,93,,,,,,,0.026504598557949066
+2,rotate,False,False,1,1,1,1,71093,1628,'```','function',0.16199296712875366,0.5088557600975037,0.1444212794303894
+2,minCoins,True,True,1,1,,139,,,,,,,0.03229242563247681

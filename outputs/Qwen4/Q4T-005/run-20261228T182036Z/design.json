@@ -1,0 +1,21 @@
+{
+  "utc": "2026-12-28T18:20:36.690637+00:00",
+  "python": "3.12.5 (tags/v3.12.5:ff3bc82, Aug  6 2024, 20:45:27) [MSC v.1940 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "numpy": "2.2.3",
+  "cpu": "Intel64 Family 6 Model 158 Stepping 12, GenuineIntel",
+  "logical": 8,
+  "omp": {},
+  "detected": [
+    "ggml-cpu-haswell.dll"
+  ],
+  "sha256": {
+    "protocol.md": "43813ebdfa26f6d74fc899db5d8ef4141442fdb1fbcd3d19f9e510c4856aeefe",
+    "backend.py": "121b1af194301f043a5df4b96137c38c6d32dbe245c83a2865562f1f30e5e439",
+    "bench.py": "0370b8f1ef456f4dcf77d699b07dc7713396c7b5edf99dc810ff505f7a74414c",
+    "ggml-cpu-haswell.dll": "1bd02c80b800355a25bc14f52b135b8900d197c065c122d7438f741b3a45bcfe",
+    "ggml-base.dll": "4005553bb5a97f6b7a12d9c35a8a5f99e3ca51a15128b84b9a6cbfb86cd1f77f",
+    "libomp.dll": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40",
+    "qwen-assets.json": "a3cef99f243d533cb2bbb2cfaa4c0280e987dc88fc0e47faf775bb4addbd3656"
+  }
+}

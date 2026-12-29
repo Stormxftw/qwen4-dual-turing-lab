@@ -1,0 +1,65 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 662B done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/library/node:24.22.3-bookworm-slim
+#2 DONE 0.4s
+
+#3 [1/9] FROM docker.io/library/node:24.22.3-bookworm-slim@sha256:873f586f3794f52281bd039bf02c048a0be08fde619338f9941bad1eb6b34530
+#3 resolve docker.io/library/node:24.22.3-bookworm-slim@sha256:873f586f3794f52281bd039bf02c048a0be08fde619338f9941bad1eb6b34530 0.0s done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 81.27kB 0.0s done
+#4 DONE 0.2s
+
+#5 [2/9] WORKDIR /opt/oppi/lock
+#5 CACHED
+
+#6 [3/9] COPY lock/package*.json ./
+#6 DONE 0.1s
+
+#7 [4/9] RUN npm ci --ignore-scripts --no-audit --no-fund --fetch-retries=1 && npm cache clean --force
+#7 2.456 npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead
+#7 8.862 
+#7 8.862 added 121 packages in 9s
+#7 8.864 npm notice
+#7 8.864 npm notice New major version of npm available! 11.19.1 -> 12.2.3
+#7 8.864 npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+#7 8.864 npm notice To update run: npm install -g npm@12.2.3
+#7 8.864 npm notice
+#7 8.981 npm warn using --force Recommended protections disabled.
+#7 DONE 9.4s
+
+#8 [5/9] WORKDIR /opt/oppi
+#8 DONE 0.2s
+
+#9 [6/9] COPY extension/oppi.ts extension/
+#9 DONE 0.1s
+
+#10 [7/9] COPY bin/oppi bin/
+#10 DONE 0.1s
+
+#11 [8/9] RUN sed -i 's/\r$//' bin/oppi && chmod +x bin/oppi && ./bin/oppi --version
+#11 0.561 1.12.0
+#11 DONE 0.6s
+
+#12 [9/9] WORKDIR /tmp
+#12 DONE 0.1s
+
+#13 exporting to image
+#13 exporting layers
+#13 exporting layers 4.4s done
+#13 exporting manifest sha256:82d93fa92d0e11dfa425e7dac80f3aa43bf7dfa26065c0d462204ddffd882a91 0.0s done
+#13 exporting config sha256:da7fd05d9b64451a00298b1be3ecc9aaff903a40b6d3af2c04395dac2fc8ef2d 0.0s done
+#13 exporting attestation manifest sha256:2362adcacf3eba3653686126ddd245c93d32fa3a09bbc9453470077cfd1fa8d1 0.0s done
+#13 exporting manifest list sha256:c14ee6909f8d24a995da7fb30a593d292799015e1ddd30f316c3d3d283071675
+#13 exporting manifest list sha256:c14ee6909f8d24a995da7fb30a593d292799015e1ddd30f316c3d3d283071675 0.0s done
+#13 naming to docker.io/library/q4t-oppi:7524422-pi1.12.0 done
+#13 unpacking to docker.io/library/q4t-oppi:7524422-pi1.12.0
+#13 unpacking to docker.io/library/q4t-oppi:7524422-pi1.12.0 3.8s done
+#13 DONE 8.4s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/9lm8ic1mw32o0txsrcd2hnxl4

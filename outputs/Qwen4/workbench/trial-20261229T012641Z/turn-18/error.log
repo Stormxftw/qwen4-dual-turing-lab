@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "G:\codexprojs\2026-12-28\arete-turing\outputs\Qwen4\workbench\agent.py", line 146, in run
+    raise ValueError(
+ValueError: Patch context must match exactly once

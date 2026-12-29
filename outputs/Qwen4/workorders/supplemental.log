@@ -1,0 +1,8 @@
+Pi 1280 {'passed': 4, 'total': 6, 'failed': [{'what': 'job0', 'got': 1007, 'expected': 1008, 'ok': False}, {'what': 'job1', 'got': 401, 'expected': 402, 'ok': False}], 'errors': [], 'width': 1280, 'scroll': 1265}
+demo {'passed': 3, 'total': 3, 'failed': [], 'errors': [], 'width': 1280, 'scroll': 1280}
+Pi 390 {'passed': 4, 'total': 6, 'failed': [{'what': 'job0', 'got': 1007, 'expected': 1008, 'ok': False}, {'what': 'job1', 'got': 401, 'expected': 402, 'ok': False}], 'errors': [], 'width': 390, 'scroll': 390}
+demo {'passed': 3, 'total': 3, 'failed': [], 'errors': [], 'width': 390, 'scroll': 390}
+Oppi 1280 {'passed': 4, 'total': 6, 'failed': [{'what': 'job0', 'got': 1007, 'expected': 1008, 'ok': False}, {'what': 'job1', 'got': 401, 'expected': 402, 'ok': False}], 'errors': [], 'width': 1280, 'scroll': 1265}
+demo {'passed': 3, 'total': 3, 'failed': [], 'errors': [], 'width': 1280, 'scroll': 1280}
+Oppi 390 {'passed': 4, 'total': 6, 'failed': [{'what': 'job0', 'got': 1007, 'expected': 1008, 'ok': False}, {'what': 'job1', 'got': 401, 'expected': 402, 'ok': False}], 'errors': [], 'width': 390, 'scroll': 390}
+demo {'passed': 3, 'total': 3, 'failed': [], 'errors': [], 'width': 390, 'scroll': 390}

@@ -1,0 +1,9 @@
+# Q4T-002 | Paired validation on new coding problems
+
+2026-12-28. Prospective local protocol. Question: can Q4T-001 condition E sustain a warm mean above 40 tokens/s across different tasks, with unchanged responses, functional correctness and better host memory headroom than A?
+
+Use four fresh, sequential server processes A1 E1 E2 A2. A uses baseline.py. E uses tuned.py with one post-load process working-set release. Keep the stock model, slot, 4096 context, CPU threads, KV cache, verbosity 5 and generation settings unchanged. Run one excluded scheduling warm-up from the historical request, then all five fixed tasks once per process. Reverse task order in pair 2. No prompt reuse. Store full replies and test each distinct source in the existing isolated Node container after timing. No retries for slow or incorrect outputs. New means new to this lab, without any claim about training data.
+
+Primary speed outcome is the arithmetic mean of five server decode rates within each launch. Require both E means strictly above 40 and above their paired A. Also report individual misses and end-to-end HTTP times. Quality gates: both E launches pass every case with normal stops and identical full assistant content to the paired A, including fences. Report stock correctness separately and flag any cached prompt tokens. No repair of source beyond stripping a single enclosing JS fence and surrounding whitespace. Freeze nested inputs to check for mutation. Memory gates: in both pairs E reduces median warm server working set and increases minimum sampled warm host available RAM by at least 1 GiB each. Report private commit and system pages input separately. No claim of causal attribution to quantization alone.
+
+Count launches as the unit of replication. Pair 1 and pair 2 are descriptive, without significance testing. Retain failed trials and full logs. Stop on infrastructure failure and document any recovery. Do not change flags based on observed results.

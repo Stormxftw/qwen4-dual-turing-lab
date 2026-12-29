@@ -1,0 +1,24 @@
+{
+  "action": "REPLACE app.js 78 78",
+  "status": "ok",
+  "result": "Saved app.js, 80 lines. Tail: ventListener('click', () => {\n  if (!data.entries.length) return;\n  const last = data.entries.pop();\n  data.stock[last.code] -= last.delta;\n  commit('Last movement undone.');\n});\nrender();\n\nrender();\n",
+  "seconds": 12.546999999991385,
+  "utc": "2026-12-29T13:10:59.878736+00:00",
+  "hashes": {
+    "app.js": "c752c43b5214b7627a61bfa75da97cffaa3e9abaca839480f7e2573723ef6915",
+    "index.html": "0cb3e5c5dcd12a2e12a768aa9b554aebdb39ff6edd3c9f18c939c4e031442727",
+    "README.md": "a912baf76b41b4f5daba2a03844ffe396db93aade21a8b8f1726e70a2f8687bc",
+    "style.css": "d18795a223194bfd15d7f8fa1734238a60578eb0124a919140c7762cd985f66f"
+  },
+  "browser": {
+    "passed": 13,
+    "total": 13,
+    "failed": [],
+    "errors": [],
+    "width": 1280,
+    "scroll": 1280,
+    "mobile_width": 390
+  },
+  "idle": 0,
+  "repeats": 1
+}

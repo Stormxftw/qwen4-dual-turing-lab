@@ -1,0 +1,23 @@
+--- a/app.js
++++ b/app.js
+@@ -40,7 +40,7 @@
+ }
+ 
+ function issueAllowed(available, units) {
+-  return units < available;
++  return units <= available;
+ }
+ 
+ $('move').addEventListener('submit', event => {
+@@ -72,8 +72,9 @@
+ $('undo').addEventListener('click', () => {
+   if (!data.entries.length) return;
+   const last = data.entries.pop();
+-  data.stock[last.code] -= Math.abs(last.delta);
++  data.stock[last.code] -= last.delta;
+   commit('Last movement undone.');
+ });
++render();
+ 
+-render();
++render();

@@ -1,0 +1,11 @@
+pair,task,raw_equal,source_equal,stock_repeat,tuned_repeat
+1,lowerBound,False,True,True,True
+1,unpack,False,False,True,True
+1,retryIds,False,False,True,True
+1,rotate,False,False,True,True
+1,minCoins,False,False,True,True
+2,lowerBound,False,True,True,True
+2,unpack,False,False,True,True
+2,retryIds,False,False,True,True
+2,rotate,False,False,True,True
+2,minCoins,False,False,True,True

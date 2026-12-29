@@ -1,0 +1,6 @@
+turn,input,output,prefill_ms,decode_ms,tools,finish
+1,1592,37,16894.111,973.211,bash,tool_calls
+2,1667,53,7118.144,1218.625,"read,read",tool_calls
+3,4146,28,18137.071,665.806,read,tool_calls
+4,4270,28,18160.278,699.111,read,tool_calls
+5,4622,428,19545.912,10477.935,edit,tool_calls

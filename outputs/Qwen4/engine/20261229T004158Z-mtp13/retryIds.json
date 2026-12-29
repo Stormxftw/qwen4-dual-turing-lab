@@ -1,0 +1,84 @@
+{
+  "payload": {
+    "model": "qwen4-35b-a3b-ud-q3-k-xl",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write one plain JavaScript function. retryIds(events) takes an array of [id,status] pairs in chronological order. The id is an arbitrary string and status is 'fail' or 'ok'. Return the ids whose last status is 'fail', in order of their FIRST appearance, once each. Do not mutate inputs. Return only function source without tests, imports, exports, prose or Markdown."
+      }
+    ],
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 768,
+    "cache_prompt": false,
+    "stream": false,
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "reply": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "```javascript\nfunction retryIds(events) {\n  const lastStatus = new Map();\n  const firstSeen = [];\n  for (const [id, status] of events) {\n    if (!lastStatus.has(id)) {\n      firstSeen.push(id);\n    }\n    lastStatus.set(id, status);\n  }\n  return firstSeen.filter(id => lastStatus.get(id) === 'fail');\n}\n```"
+        }
+      }
+    ],
+    "created": 1798504971,
+    "model": "qwen4-35b-a3b-ud-q3-k-xl",
+    "system_fingerprint": "b13743-7635c1fd4",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 93,
+      "prompt_tokens": 102,
+      "total_tokens": 195,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-ADe8lgxwuO8oxXBpbsU8c1mAKvT8UdPB",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 102,
+      "prompt_ms": 990.011,
+      "prompt_per_token_ms": 9.705990196078432,
+      "prompt_per_second": 103.0291582618779,
+      "predicted_n": 93,
+      "predicted_ms": 1403.198,
+      "predicted_per_token_ms": 15.252152173913045,
+      "predicted_per_second": 65.56451762331474,
+      "draft_n": 62,
+      "draft_n_accepted": 62
+    }
+  },
+  "wall": 2.4411829999880865,
+  "gpu": [
+    {
+      "index": "0",
+      "name": "NVIDIA GeForce RTX 2070 SUPER",
+      "pci.bus_id": "00000000:01:00.0",
+      "memory.total": "8192",
+      "memory.used": "7482",
+      "memory.free": "508",
+      "utilization.gpu": "19",
+      "temperature.gpu": "54.40",
+      "clocks.sm": "1905",
+      "clocks.mem": "7000"
+    },
+    {
+      "index": "1",
+      "name": "NVIDIA GeForce RTX 2080",
+      "pci.bus_id": "00000000:03:00.0",
+      "memory.total": "8192",
+      "memory.used": "6900",
+      "memory.free": "1090",
+      "utilization.gpu": "42",
+      "temperature.gpu": "44.50",
+      "clocks.sm": "1695",
+      "clocks.mem": "6800"
+    }
+  ]
+}

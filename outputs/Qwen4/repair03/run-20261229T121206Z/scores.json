@@ -1,0 +1,346 @@
+{
+  "1280gate": {
+    "expected": 13,
+    "ok": false,
+    "report": {
+      "passed": 11,
+      "total": 13,
+      "failed": [
+        {
+          "what": "total cents",
+          "got": 105,
+          "expected": 150,
+          "ok": false
+        },
+        {
+          "what": "net cents",
+          "got": [
+            -53,
+            53
+          ],
+          "expected": [
+            -75,
+            75
+          ],
+          "ok": false
+        }
+      ],
+      "errors": [],
+      "width": 1280,
+      "scroll": 1280
+    }
+  },
+  "1280original": {
+    "expected": 31,
+    "ok": true,
+    "report": {
+      "passed": 31,
+      "total": 31,
+      "failed": [],
+      "errors": [],
+      "width": 1280,
+      "scroll": 1265
+    }
+  },
+  "1280seven": {
+    "expected": 1,
+    "ok": true,
+    "report": {
+      "passed": 1,
+      "total": 1,
+      "failed": [],
+      "errors": [],
+      "width": 1280,
+      "scroll": 1280
+    }
+  },
+  "1280space": {
+    "expected": 1,
+    "ok": true,
+    "report": {
+      "passed": 1,
+      "total": 1,
+      "failed": [],
+      "errors": [],
+      "width": 1280,
+      "scroll": 1280
+    }
+  },
+  "1280leading": {
+    "expected": 1,
+    "ok": true,
+    "report": {
+      "passed": 1,
+      "total": 1,
+      "failed": [],
+      "errors": [],
+      "width": 1280,
+      "scroll": 1280
+    }
+  },
+  "1280trailing": {
+    "expected": 1,
+    "ok": true,
+    "report": {
+      "passed": 1,
+      "total": 1,
+      "failed": [],
+      "errors": [],
+      "width": 1280,
+      "scroll": 1280
+    }
+  },
+  "1280decimals": {
+    "expected": 11,
+    "ok": false,
+    "report": {
+      "passed": 1,
+      "total": 11,
+      "failed": [
+        {
+          "what": "running total 0.1",
+          "got": 1,
+          "expected": 10,
+          "ok": false
+        },
+        {
+          "what": "running total 12.3",
+          "got": 1204,
+          "expected": 1240,
+          "ok": false
+        },
+        {
+          "what": "running total 2.09",
+          "got": 1413,
+          "expected": 1449,
+          "ok": false
+        },
+        {
+          "what": "running total 10",
+          "got": 2413,
+          "expected": 2449,
+          "ok": false
+        },
+        {
+          "what": "running total 0.9",
+          "got": 2422,
+          "expected": 2539,
+          "ok": false
+        },
+        {
+          "what": "running total 7.00",
+          "got": 3122,
+          "expected": 3239,
+          "ok": false
+        },
+        {
+          "what": "net",
+          "got": [
+            -1041,
+            2081,
+            -1040
+          ],
+          "expected": [
+            -1080,
+            2159,
+            -1079
+          ],
+          "ok": false
+        },
+        {
+          "what": "settles",
+          "got": false,
+          "expected": true,
+          "ok": false
+        },
+        {
+          "what": "reload",
+          "got": 3122,
+          "expected": 3239,
+          "ok": false
+        },
+        {
+          "what": "delete",
+          "got": 1919,
+          "expected": 2009,
+          "ok": false
+        }
+      ],
+      "errors": [],
+      "width": 1280,
+      "scroll": 1265
+    }
+  },
+  "390gate": {
+    "expected": 13,
+    "ok": false,
+    "report": {
+      "passed": 11,
+      "total": 13,
+      "failed": [
+        {
+          "what": "total cents",
+          "got": 105,
+          "expected": 150,
+          "ok": false
+        },
+        {
+          "what": "net cents",
+          "got": [
+            -53,
+            53
+          ],
+          "expected": [
+            -75,
+            75
+          ],
+          "ok": false
+        }
+      ],
+      "errors": [],
+      "width": 390,
+      "scroll": 390
+    }
+  },
+  "390original": {
+    "expected": 31,
+    "ok": true,
+    "report": {
+      "passed": 31,
+      "total": 31,
+      "failed": [],
+      "errors": [],
+      "width": 390,
+      "scroll": 390
+    }
+  },
+  "390seven": {
+    "expected": 1,
+    "ok": true,
+    "report": {
+      "passed": 1,
+      "total": 1,
+      "failed": [],
+      "errors": [],
+      "width": 390,
+      "scroll": 390
+    }
+  },
+  "390space": {
+    "expected": 1,
+    "ok": true,
+    "report": {
+      "passed": 1,
+      "total": 1,
+      "failed": [],
+      "errors": [],
+      "width": 390,
+      "scroll": 390
+    }
+  },
+  "390leading": {
+    "expected": 1,
+    "ok": true,
+    "report": {
+      "passed": 1,
+      "total": 1,
+      "failed": [],
+      "errors": [],
+      "width": 390,
+      "scroll": 390
+    }
+  },
+  "390trailing": {
+    "expected": 1,
+    "ok": true,
+    "report": {
+      "passed": 1,
+      "total": 1,
+      "failed": [],
+      "errors": [],
+      "width": 390,
+      "scroll": 390
+    }
+  },
+  "390decimals": {
+    "expected": 11,
+    "ok": false,
+    "report": {
+      "passed": 1,
+      "total": 11,
+      "failed": [
+        {
+          "what": "running total 0.1",
+          "got": 1,
+          "expected": 10,
+          "ok": false
+        },
+        {
+          "what": "running total 12.3",
+          "got": 1204,
+          "expected": 1240,
+          "ok": false
+        },
+        {
+          "what": "running total 2.09",
+          "got": 1413,
+          "expected": 1449,
+          "ok": false
+        },
+        {
+          "what": "running total 10",
+          "got": 2413,
+          "expected": 2449,
+          "ok": false
+        },
+        {
+          "what": "running total 0.9",
+          "got": 2422,
+          "expected": 2539,
+          "ok": false
+        },
+        {
+          "what": "running total 7.00",
+          "got": 3122,
+          "expected": 3239,
+          "ok": false
+        },
+        {
+          "what": "net",
+          "got": [
+            -1041,
+            2081,
+            -1040
+          ],
+          "expected": [
+            -1080,
+            2159,
+            -1079
+          ],
+          "ok": false
+        },
+        {
+          "what": "settles",
+          "got": false,
+          "expected": true,
+          "ok": false
+        },
+        {
+          "what": "reload",
+          "got": 3122,
+          "expected": 3239,
+          "ok": false
+        },
+        {
+          "what": "delete",
+          "got": 1919,
+          "expected": 2009,
+          "ok": false
+        }
+      ],
+      "errors": [],
+      "width": 390,
+      "scroll": 390
+    }
+  }
+}

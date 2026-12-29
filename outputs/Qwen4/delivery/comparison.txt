@@ -1,0 +1,12 @@
+placements ['--fit', 'on', '-fitt', '640,512'] ['--fit', 'off', '-ngl', '99', '-ts', '15,27', '-ot', '^blk\\.(2[4-9]|3[0-4])\\.ffn_.*_exps\\.weight=CPU']
+20261228T224338Z-stock mean t/s 39.273 total seconds 34.575 generated 1127 min post-request free MiB [561, 1234]
+20261228T224642Z-fast-cmd mean t/s 42.483 total seconds 31.706 generated 1109 min post-request free MiB [568, 764]
+different ['lowerBound', 'unpack', 'retryIds', 'rotate', 'minCoins']
+6 tasks [34.575027099985164, 31.706442900002003] time saved % 8.29669400312456 rate gain % 8.173725163822354
+1 tasks [12.557439900003374, 11.291238300007535] time saved % 10.08327820064262 rate gain % 12.56818595989806
+placements ['--fit', 'off', '-ngl', '99', '-ts', '15,27', '-ot', '^blk\\.(2[4-9]|3[0-4])\\.ffn_.*_exps\\.weight=CPU'] ['--fit', 'off', '-ngl', '99', '-ts', '15,27', '-ot', '^blk\\.(2[4-9]|3[0-4])\\.ffn_.*_exps\\.weight=CPU']
+20261228T224126Z-tuned-cmd mean t/s 44.464 total seconds 30.018 generated 1109 min post-request free MiB [599, 764]
+20261228T224642Z-fast-cmd mean t/s 42.483 total seconds 31.706 generated 1109 min post-request free MiB [568, 764]
+different []
+6 tasks [30.017827500007115, 31.706442900002003] time saved % -5.62537512081609 rate gain % -4.455200614067801
+6 tasks [30.017827500007115, 31.706442900002003] time saved % -5.62537512081609 rate gain % -4.455200614067801

@@ -1,0 +1,36 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "WRITE PLAN.md\nWayfare: single-page trip expense splitter. Store group names and expenses in localStorage. Compute equal splits in integer cents, assign remainder cents to earliest names. Show total, per-person balance, and minimal transfer list. UI: input names to start, add expenses with description/payer/amount, list expenses with delete, reset button. Responsive layout with CSS grid. Safe rendering via textContent. README with usage notes."
+      }
+    }
+  ],
+  "created": 1798528763,
+  "model": "qwen4-35b-a3b-ud-q3-k-xl",
+  "system_fingerprint": "b13743-7635c1fd4",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 89,
+    "prompt_tokens": 955,
+    "total_tokens": 1044,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "id": "chatcmpl-AmUgJzEkH0lm5fMCn3dR4pqj5lpGXeC6",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 955,
+    "prompt_ms": 11957.334,
+    "prompt_per_token_ms": 12.520768586387435,
+    "prompt_per_second": 79.86730152390156,
+    "predicted_n": 89,
+    "predicted_ms": 2193.659,
+    "predicted_per_token_ms": 24.927943181818183,
+    "predicted_per_second": 40.115624169481215
+  }
+}

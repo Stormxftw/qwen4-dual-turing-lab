@@ -1,0 +1,88 @@
+{
+  "results": [
+    [
+      {
+        "what": "running total 0.1",
+        "got": 10,
+        "expected": 10,
+        "ok": true
+      },
+      {
+        "what": "running total 12.3",
+        "got": 1240,
+        "expected": 1240,
+        "ok": true
+      },
+      {
+        "what": "running total 2.09",
+        "got": 1449,
+        "expected": 1449,
+        "ok": true
+      },
+      {
+        "what": "running total 10",
+        "got": 2449,
+        "expected": 2449,
+        "ok": true
+      },
+      {
+        "what": "running total 0.9",
+        "got": 2539,
+        "expected": 2539,
+        "ok": true
+      },
+      {
+        "what": "running total 7.00",
+        "got": 3239,
+        "expected": 3239,
+        "ok": true
+      },
+      {
+        "what": "net",
+        "got": [
+          -1080,
+          2159,
+          -1079
+        ],
+        "expected": [
+          -1080,
+          2159,
+          -1079
+        ],
+        "ok": true
+      },
+      {
+        "what": "settles",
+        "got": true,
+        "expected": true,
+        "ok": true
+      }
+    ],
+    [
+      {
+        "what": "reload",
+        "got": 3239,
+        "expected": 3239,
+        "ok": true
+      },
+      {
+        "what": "delete",
+        "got": 2009,
+        "expected": 2009,
+        "ok": true
+      },
+      {
+        "what": "reject precision",
+        "got": 5,
+        "expected": 5,
+        "ok": true
+      }
+    ]
+  ],
+  "errors": [],
+  "ui": {
+    "width": 1280,
+    "scroll": 1265,
+    "text": "Wayfare\n\nShared trip expenses, settled simply.\n\nAdd Expense\nDescription\nPaid by\nAda\nBen\nCyd\nAmount (USD)\n Add Expense Reset Trip\nExpenses\nitem 0.1\nBen\n$0.10\nDelete\nitem 2.09\nBen\n$2.09\nDelete\nitem 10\nBen\n$10.00\nDelete\nitem 0.9\nBen\n$0.90\nDelete\nitem 7.00\nBen\n$7.00\nDelete\nSummary\n\nTotal: $20.09\n\nAda\n-$6.70\nBen\n$13.39\nCyd\n-$6.69\nSettlement\nAda → Ben$6.70\nCyd → Ben$6.69"
+  }
+}

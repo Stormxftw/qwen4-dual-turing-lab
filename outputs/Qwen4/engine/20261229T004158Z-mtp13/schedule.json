@@ -1,0 +1,84 @@
+{
+  "payload": {
+    "model": "qwen4-35b-a3b-ud-q3-k-xl",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Implement this function in plain JavaScript for a calendar scheduling tool:\n\nfunction findFreeSlots(bookings, dayStart, dayEnd, minimumLength)\n\nAll values are integer minutes. Each booking is a two-element array [start, end].\nReturn the free half-open intervals within [dayStart, dayEnd) as arrays of two integers,\nin ascending order. Return only nonempty slots whose duration is at least minimumLength.\nBookings may be unsorted, overlap, touch, extend past either boundary, or lie outside\nthe day. Ignore empty or reversed bookings. Do not mutate the bookings array or its\nentries. Return [] if dayEnd <= dayStart. Assume minimumLength is nonnegative.\n\nReturn only the function source, without prose, exports, or Markdown fences."
+      }
+    ],
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 768,
+    "cache_prompt": false,
+    "stream": false,
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "reply": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "```javascript\nfunction findFreeSlots(bookings, dayStart, dayEnd, minimumLength) {\n  if (dayEnd <= dayStart) return [];\n\n  const valid = [];\n  for (let i = 0; i < bookings.length; i++) {\n    const b = bookings[i];\n    if (Array.isArray(b) && b.length >= 2 && b[0] < b[1]) {\n      valid.push([b[0], b[1]]);\n    }\n  }\n\n  if (valid.length === 0) {\n    return dayEnd - dayStart >= minimumLength ? [[dayStart, dayEnd]] : [];\n  }\n\n  valid.sort((a, b) => a[0] - b[0] || a[1] - b[1]);\n\n  const merged = [valid[0].slice()];\n  for (let i = 1; i < valid.length; i++) {\n    const last = merged[merged.length - 1];\n    if (valid[i][0] <= last[1]) {\n      if (valid[i][1] > last[1]) last[1] = valid[i][1];\n    } else {\n      merged.push(valid[i].slice());\n    }\n  }\n\n  const free = [];\n  let cursor = dayStart;\n  for (let i = 0; i < merged.length; i++) {\n    const bs = merged[i][0];\n    const be = merged[i][1];\n    if (bs >= dayEnd) break;\n    if (be <= dayStart) continue;\n    const clampedStart = Math.max(bs, dayStart);\n    if (cursor < clampedStart) {\n      if (clampedStart - cursor >= minimumLength) {\n        free.push([cursor, clampedStart]);\n      }\n    }\n    if (be > cursor) cursor = be;\n  }\n  if (cursor < dayEnd && dayEnd - cursor >= minimumLength) {\n    free.push([cursor, dayEnd]);\n  }\n\n  return free;\n}\n```"
+        }
+      }
+    ],
+    "created": 1798504985,
+    "model": "qwen4-35b-a3b-ud-q3-k-xl",
+    "system_fingerprint": "b13743-7635c1fd4",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 462,
+      "prompt_tokens": 183,
+      "total_tokens": 645,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-xF6hlY6pENUZ9semfK4K0vr0JlaCQDFL",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 183,
+      "prompt_ms": 1360.056,
+      "prompt_per_token_ms": 7.432,
+      "prompt_per_second": 134.55328310010765,
+      "predicted_n": 462,
+      "predicted_ms": 7467.309,
+      "predicted_per_token_ms": 16.198067245119308,
+      "predicted_per_second": 61.73576049953202,
+      "draft_n": 318,
+      "draft_n_accepted": 302
+    }
+  },
+  "wall": 8.905762300011702,
+  "gpu": [
+    {
+      "index": "0",
+      "name": "NVIDIA GeForce RTX 2070 SUPER",
+      "pci.bus_id": "00000000:01:00.0",
+      "memory.total": "8192",
+      "memory.used": "7482",
+      "memory.free": "508",
+      "utilization.gpu": "29",
+      "temperature.gpu": "53.50",
+      "clocks.sm": "1170",
+      "clocks.mem": "7000"
+    },
+    {
+      "index": "1",
+      "name": "NVIDIA GeForce RTX 2080",
+      "pci.bus_id": "00000000:03:00.0",
+      "memory.total": "8192",
+      "memory.used": "6902",
+      "memory.free": "1088",
+      "utilization.gpu": "38",
+      "temperature.gpu": "45.80",
+      "clocks.sm": "1515",
+      "clocks.mem": "6800"
+    }
+  ]
+}

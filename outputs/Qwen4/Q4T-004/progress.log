@@ -1,0 +1,40 @@
+2026-12-28T18:03:59.850850+00:00 A1
+Released the server working set once after model load.
+A1 warmup 14.031 36.292
+A1 fixed1 6.485 30.808
+A1 fixed2 6.656 29.888
+2026-12-28T18:04:38.021749+00:00 B1
+Released the server working set once after model load.
+B1 warmup 14.641 35.179
+B1 fixed1 6.391 31.233
+B1 fixed2 6.328 31.541
+2026-12-28T18:05:16.348031+00:00 C1
+Released the server working set once after model load.
+C1 warmup 13.907 37.686
+C1 fixed1 5.921 33.808
+C1 fixed2 6.016 33.152
+2026-12-28T18:05:52.618817+00:00 D1
+Released the server working set once after model load.
+D1 warmup 13.562 37.987
+D1 fixed1 5.953 33.646
+D1 fixed2 6.094 32.714
+2026-12-28T18:06:28.720494+00:00 D2
+Released the server working set once after model load.
+D2 warmup 13.531 38.246
+D2 fixed1 6.078 32.942
+D2 fixed2 6.063 32.829
+2026-12-28T18:07:04.924251+00:00 C2
+Released the server working set once after model load.
+C2 warmup 13.672 37.92
+C2 fixed1 5.953 33.579
+C2 fixed2 6.125 32.505
+2026-12-28T18:07:41.158432+00:00 B2
+Released the server working set once after model load.
+B2 warmup 14.235 36.169
+B2 fixed1 6.578 30.304
+B2 fixed2 6.453 30.939
+2026-12-28T18:08:18.902581+00:00 A2
+Released the server working set once after model load.
+A2 warmup 14.11 36.453
+A2 fixed1 6.578 30.332
+A2 fixed2 6.765 29.449

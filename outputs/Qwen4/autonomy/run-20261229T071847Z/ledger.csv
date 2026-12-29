@@ -1,0 +1,6 @@
+turn,action,status,prompt,generated,combined,prefill_ms,decode_ms,elapsed,finish,browser
+turn-01,WRITE PLAN.md,ok,955,89,1044,11957.334,2193.659,14.155999999988126,stop,
+turn-02,WRITE index.html,ok,910,465,1375,4293.779,11892.74,16.187000000005355,stop,
+turn-03,WRITE app.js,ok,1425,1953,3378,6762.084,49588.8,56.35899999999674,stop,
+turn-04,WRITE style.css,ok,1414,1481,2895,6640.586,37673.197,47.10999999998603,stop,10
+turn-05,WRITE README.md,ok,1518,317,1835,7334.071,7907.384,15.312999999994645,stop,10

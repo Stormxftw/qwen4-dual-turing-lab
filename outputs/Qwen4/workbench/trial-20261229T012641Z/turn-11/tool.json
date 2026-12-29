@@ -1,0 +1,14 @@
+{
+  "action": "READ app.js 20 42",
+  "status": "ok",
+  "result": "  const formTitle=$('form-title');\n\n  function persist(){localStorage.setItem(KEY,JSON.stringify(tickets));}\n\n  function render(){\n    const q=search.value.toLowerCase();\n    const f=filter.value;\n    const filtered=tickets.filter(t=>{\n      const matchQ=!q||t.customer.toLowerCase().includes(q)||t.device.toLowerCase().includes(q);\n      const matchF=f==='All'||t.status===f;\n      return matchQ&&matchF;\n    });\n    list.innerHTML='';\n    filtered.forEach(t=>{\n      const div=document.createElement('div');\n      div.className='ticket';\n      div.innerHTML=`<div class=\"ticket-info\"><strong>${esc(t.customer)}</strong> — ${esc(t.device)}</div><div class=\"ticket-meta\"><span class=\"ticket-price\">$${(t.price/100).toFixed(2)}</span><span class=\"ticket-status status-${t.status.toLowerCase()}\">${t.status}</span></div><div class=\"ticket-actions\"><button class=\"edit\" data-id=\"${t.id}\" aria-label=\"Edit ticket for ${esc(t.customer)}\">Edit</button><button class=\"delete\" data-id=\"${t.id}\" aria-label=\"Delete ticket for ${esc(t.customer)}\">Delete</button></div>`;\n      list.appendChild(div);\n    });\n    empty.classList.toggle('hidden',filtered.length>0);\n    count.textContent=tickets.length;\n    const sum=tickets.reduce((a,t)=>a+t.price,0);\n    total.textContent='$'+(sum/100).toFixed(2);",
+  "seconds": 6.2810000000172295,
+  "utc": "2026-12-29T01:30:18.162083+00:00",
+  "hashes": {
+    "PLAN.md": "6930d6e8b4bbbddece65adff3b27c02f338be3c834023997053c5d4e6a1a4668",
+    "index.html": "985aa375f1af9936ae494b0b0aa88955e595e1f9781ec70cda0a0e3e0feb570c",
+    "style.css": "f0398dc41610754f403bbc13a53b3be3da6b3d61be38fcc996f855eb5b0e0fb0",
+    "app.js": "e8588f06501a84f068fce4c0f3733a8579605cf9f65b917f5db3d9a184978899",
+    "README.md": "8f838b357158a96c24c5744a593694fe6c08aca6ea7bb40b3f188ef1c90e805e"
+  }
+}

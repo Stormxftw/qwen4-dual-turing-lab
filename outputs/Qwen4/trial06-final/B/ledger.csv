@@ -1,0 +1,8 @@
+turn,action,status,prompt,generated,combined,prefill_ms,decode_ms,elapsed,finish,browser
+turn-01,READ app.js,ok,1102,4,1106,15217.979,159.203,15.39100000000326,stop,10
+turn-02,REPLACE app.js 42 76,rollback,1836,315,2151,10612.955,11242.694,25.639999999984866,stop,10
+turn-03,REPLACE app.js 42 76,rollback,1236,361,1597,6063.525,9895.189,20.0,stop,10
+turn-04,READ app.js 1 79,ok,1249,9,1258,5800.124,200.191,6.062000000005355,stop,10
+turn-05,REPLACE app.js 42 76,blocked,1873,315,2188,9142.237,11401.433,20.578000000008615,stop,10
+turn-06,READ app.js 1 79,blocked,992,9,1001,4485.307,266.639,4.797000000020489,stop,10
+turn-07,READ app.js 1 79,blocked,1003,9,1012,4514.99,225.512,4.782000000006519,stop,10

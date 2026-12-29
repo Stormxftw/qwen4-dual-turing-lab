@@ -1,0 +1,16 @@
+turn,action,status,diff_in_prompt,draft_after,protected,input,output,combined,prefill_ms,decode_ms,turn_seconds,same_prior_request,same_prior_reply
+turn-01,READ app.js,ok,False,False,10,1344,4,1348,18247.66,249.261,18.51600000000326,True,True
+turn-02,REPLACE app.js 206 207,promote,False,False,12,3922,55,3977,20680.98,1542.584,26.594000000011874,True,True
+turn-03,REPLACE app.js 206 207,stage,False,True,12,1188,45,1233,6430.898,1304.108,11.85899999999674,False,False
+turn-04,DISCARD,discard,True,False,12,1898,3,1901,9187.861,59.763,9.312000000005355,False,False
+turn-05,READ app.js 1 50,ok,False,False,12,1149,9,1158,5227.966,191.026,5.4689999999827705,False,False
+turn-06,READ app.js 100 140,ok,False,False,12,1710,12,1722,8210.554,256.781,8.53100000001723,False,False
+turn-07,READ app.js 1 30,ok,False,False,12,1693,9,1702,8389.067,254.718,8.687999999965541,False,False
+turn-08,REPLACE app.js 55 55,stage,False,True,12,1487,35,1522,7454.794,893.041,12.952999999979511,False,False
+turn-09,DISCARD,discard,True,False,12,1795,3,1798,9588.29,78.792,9.75,False,False
+turn-10,REPLACE app.js 55 55,stage,False,True,12,1183,95,1278,6374.203,2476.585,13.0,False,False
+turn-11,DISCARD,discard,True,False,12,1851,3,1854,9383.329,67.571,9.51500000001397,False,False
+turn-12,REPLACE app.js 55 55,stage,False,True,12,1181,95,1276,6111.997,2248.374,12.172000000020489,False,False
+turn-13,DISCARD,discard,True,False,12,1853,3,1856,9362.306,75.518,9.5,False,False
+turn-14,READ app.js 1 225,ok,False,False,12,1174,10,1184,6042.774,374.332,6.4689999999827705,False,False
+turn-15,REPLACE app.js 180 180,promote,False,False,13,3937,112,4049,19288.575,2704.121,26.56299999996554,False,False

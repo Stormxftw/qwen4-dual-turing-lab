@@ -1,0 +1,84 @@
+{
+  "payload": {
+    "model": "qwen4-35b-a3b-ud-q3-k-xl",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Implement this function in plain JavaScript for a calendar scheduling tool:\n\nfunction findFreeSlots(bookings, dayStart, dayEnd, minimumLength)\n\nAll values are integer minutes. Each booking is a two-element array [start, end].\nReturn the free half-open intervals within [dayStart, dayEnd) as arrays of two integers,\nin ascending order. Return only nonempty slots whose duration is at least minimumLength.\nBookings may be unsorted, overlap, touch, extend past either boundary, or lie outside\nthe day. Ignore empty or reversed bookings. Do not mutate the bookings array or its\nentries. Return [] if dayEnd <= dayStart. Assume minimumLength is nonnegative.\n\nReturn only the function source, without prose, exports, or Markdown fences."
+      }
+    ],
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 768,
+    "cache_prompt": false,
+    "stream": false,
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "reply": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "```javascript\nfunction findFreeSlots(bookings, dayStart, dayEnd, minimumLength) {\n  if (dayEnd <= dayStart) return [];\n\n  const valid = [];\n  for (let i = 0; i < bookings.length; i++) {\n    const b = bookings[i];\n    if (Array.isArray(b) && b.length >= 2 && b[0] < b[1]) {\n      valid.push([b[0], b[1]]);\n    }\n  }\n\n  valid.sort((a, b) => a[0] - b[0] || a[1] - b[1]);\n\n  const merged = [];\n  for (let i = 0; i < valid.length; i++) {\n    if (merged.length === 0 || valid[i][0] > merged[merged.length - 1][1]) {\n      merged.push([valid[i][0], valid[i][1]]);\n    } else {\n      merged[merged.length - 1][1] = Math.max(merged[merged.length - 1][1], valid[i][1]);\n    }\n  }\n\n  const free = [];\n  let cursor = dayStart;\n  for (let i = 0; i < merged.length; i++) {\n    const bs = Math.max(merged[i][0], dayStart);\n    const be = Math.min(merged[i][1], dayEnd);\n    if (bs >= dayEnd) break;\n    if (cursor < bs) {\n      if (bs - cursor >= minimumLength) {\n        free.push([cursor, bs]);\n      }\n    }\n    cursor = Math.max(cursor, be);\n  }\n  if (cursor < dayEnd && dayEnd - cursor >= minimumLength) {\n    free.push([cursor, dayEnd]);\n  }\n\n  return free;\n}\n```"
+        }
+      }
+    ],
+    "created": 1798505103,
+    "model": "qwen4-35b-a3b-ud-q3-k-xl",
+    "system_fingerprint": "b13743-7635c1fd4",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 412,
+      "prompt_tokens": 183,
+      "total_tokens": 595,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-KMsA2CYI10Pfnp7QToMkIWHYjNJleKd5",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 183,
+      "prompt_ms": 1253.345,
+      "prompt_per_token_ms": 6.848879781420766,
+      "prompt_per_second": 146.0092791689439,
+      "predicted_n": 412,
+      "predicted_ms": 8241.31,
+      "predicted_per_token_ms": 20.05184914841849,
+      "predicted_per_second": 49.870712301806385,
+      "draft_n": 208,
+      "draft_n_accepted": 204
+    }
+  },
+  "wall": 9.57160210001166,
+  "gpu": [
+    {
+      "index": "0",
+      "name": "NVIDIA GeForce RTX 2070 SUPER",
+      "pci.bus_id": "00000000:01:00.0",
+      "memory.total": "8192",
+      "memory.used": "7488",
+      "memory.free": "502",
+      "utilization.gpu": "33",
+      "temperature.gpu": "54.30",
+      "clocks.sm": "1170",
+      "clocks.mem": "7000"
+    },
+    {
+      "index": "1",
+      "name": "NVIDIA GeForce RTX 2080",
+      "pci.bus_id": "00000000:03:00.0",
+      "memory.total": "8192",
+      "memory.used": "7298",
+      "memory.free": "692",
+      "utilization.gpu": "35",
+      "temperature.gpu": "47.80",
+      "clocks.sm": "1335",
+      "clocks.mem": "6800"
+    }
+  ]
+}

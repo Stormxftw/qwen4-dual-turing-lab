@@ -1,0 +1,62 @@
+{
+  "action": "REPLACE app.js 42 76",
+  "status": "stage",
+  "result": "Staged failed edit. Saved app.js, 80 lines. Tail: ).addEventListener('click', () => {\n  if (!data.entries.length) return;\n  const last = data.entries.pop();\n  data.stock[last.code] -= last.delta;\n  commit('Last movement undone.');\n});\n});\n\nrender();\n",
+  "seconds": 22.51600000000326,
+  "utc": "2026-12-29T13:32:15.600950+00:00",
+  "hashes": {
+    "app.js": "c6941fb37e7a384243a25e8a62b4b3285a09dd86e22d70cec31fa51403fc8d35",
+    "index.html": "0cb3e5c5dcd12a2e12a768aa9b554aebdb39ff6edd3c9f18c939c4e031442727",
+    "README.md": "a912baf76b41b4f5daba2a03844ffe396db93aade21a8b8f1726e70a2f8687bc",
+    "style.css": "d18795a223194bfd15d7f8fa1734238a60578eb0124a919140c7762cd985f66f"
+  },
+  "working": {
+    "app.js": "c86038de542c645c52515fa9be8e340c7909cbdbc889b496f5ff6caaa86fae33",
+    "index.html": "0cb3e5c5dcd12a2e12a768aa9b554aebdb39ff6edd3c9f18c939c4e031442727",
+    "README.md": "a912baf76b41b4f5daba2a03844ffe396db93aade21a8b8f1726e70a2f8687bc",
+    "style.css": "d18795a223194bfd15d7f8fa1734238a60578eb0124a919140c7762cd985f66f"
+  },
+  "draft": true,
+  "browser": {
+    "passed": 0,
+    "total": 4,
+    "failed": [
+      {
+        "what": "workflow error",
+        "got": "TypeError: Cannot read properties of null (reading 'innerText')",
+        "expected": "none",
+        "ok": false
+      },
+      {
+        "what": "workflow error",
+        "got": "TypeError: Cannot read properties of null (reading 'innerText')",
+        "expected": "none",
+        "ok": false
+      },
+      {
+        "what": "workflow error",
+        "got": "TypeError: Cannot read properties of null (reading 'innerText')",
+        "expected": "none",
+        "ok": false
+      },
+      {
+        "what": "workflow error",
+        "got": "TypeError: Cannot read properties of null (reading 'innerText')",
+        "expected": "none",
+        "ok": false
+      }
+    ],
+    "errors": [
+      "SyntaxError: Unexpected token '}'",
+      "SyntaxError: Unexpected token '}'",
+      "SyntaxError: Unexpected token '}'",
+      "SyntaxError: Unexpected token '}'",
+      "SyntaxError: Unexpected token '}'"
+    ],
+    "width": 1280,
+    "scroll": 1280,
+    "mobile_width": 390
+  },
+  "idle": 0,
+  "repeats": 1
+}

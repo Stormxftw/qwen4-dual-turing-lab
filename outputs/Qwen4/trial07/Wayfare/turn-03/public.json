@@ -1,0 +1,80 @@
+{
+  "results": [
+    [
+      {
+        "what": "three travelers",
+        "got": 3,
+        "expected": 3,
+        "ok": true
+      },
+      {
+        "what": "one visible expense",
+        "got": 0,
+        "expected": 1,
+        "ok": false
+      },
+      {
+        "what": "total cents",
+        "got": 0,
+        "expected": 1000,
+        "ok": false
+      },
+      {
+        "what": "net cents",
+        "got": [
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          666,
+          -333,
+          -333
+        ],
+        "ok": false
+      },
+      {
+        "what": "repayments settle",
+        "got": false,
+        "expected": true,
+        "ok": false
+      }
+    ],
+    [
+      {
+        "what": "restored expense",
+        "got": 0,
+        "expected": 1,
+        "ok": false
+      },
+      {
+        "what": "restored balances",
+        "got": [
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          666,
+          -333,
+          -333
+        ],
+        "ok": false
+      },
+      {
+        "what": "workflow error",
+        "got": "Error: Missing button",
+        "expected": "no errors",
+        "ok": false
+      }
+    ]
+  ],
+  "errors": [
+    "ReferenceError: raw is not defined\n    at HTMLButtonElement.<anonymous> (http://127.0.0.1:33213/app.js:206:17)\n    at click (<anonymous>:7:56)\n    at add (<anonymous>:9:238)\n    at <anonymous>:25:7"
+  ],
+  "ui": {
+    "width": 1280,
+    "scroll": 1280,
+    "text": "Wayfare\n\nShared trip expenses, settled simply.\n\nAdd Expense\nDescription\nPaid by\nAna\nBen\nCy\nAmount (USD)\n Add Expense Reset Trip\nExpenses\nSummary\n\nTotal: $0.00\n\nAna\n$0.00\nBen\n$0.00\nCy\n$0.00\nSettlement\n\nAll settled up!"
+  }
+}

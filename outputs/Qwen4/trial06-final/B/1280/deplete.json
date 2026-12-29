@@ -1,0 +1,34 @@
+{
+  "results": [
+    [
+      {
+        "what": "exact quantity",
+        "got": [
+          "12",
+          "4",
+          "10"
+        ],
+        "expected": [
+          "12",
+          "0",
+          "10"
+        ],
+        "ok": false
+      },
+      {
+        "what": "depletion logged",
+        "got": [],
+        "expected": [
+          "Tape-4"
+        ],
+        "ok": false
+      }
+    ]
+  ],
+  "errors": [],
+  "ui": {
+    "width": 1280,
+    "scroll": 1280,
+    "text": "\u25a5 \u00a0 BINWISE\nWorkshop \u00a0 / \u00a0 01\nSupply room\nBolts\n12\nTape\n4\nPads\n10\nMove stock\nItem\nBolts\nTape\nPads\nAction\nIssue\nReceive\nUnits\nRecord\nInsufficient stock.\nMovement log\nUndo latest\nNo movements recorded.\nLOCAL INVENTORY \u00a0 / \u00a0 Stored in this browser"
+  }
+}

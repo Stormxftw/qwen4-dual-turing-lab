@@ -1,0 +1,38 @@
+{
+  "results": [
+    [
+      {
+        "what": "empty",
+        "got": 0,
+        "expected": 0,
+        "ok": true
+      },
+      {
+        "what": "workflow error",
+        "got": "TypeError: Cannot read properties of null (reading 'value')",
+        "expected": "no exception",
+        "ok": false
+      }
+    ],
+    [
+      {
+        "what": "persisted",
+        "got": false,
+        "expected": true,
+        "ok": false
+      },
+      {
+        "what": "workflow error",
+        "got": "TypeError: Cannot read properties of undefined (reading 'querySelector')",
+        "expected": "no exception",
+        "ok": false
+      }
+    ]
+  ],
+  "errors": [],
+  "ui": {
+    "width": 980,
+    "scroll": 980,
+    "text": ""
+  }
+}

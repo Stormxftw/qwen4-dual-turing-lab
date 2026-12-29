@@ -1,0 +1,17 @@
+{
+  "file": "app.js",
+  "prior": "61301a455204eef6930bf3fa88323bf880669c3d65994441eb32d99cfd0b6a1c",
+  "candidate": "f958225de653c689bae8e4369ebd921716620246d877addfaf59c7b9865a4ba6",
+  "editing_draft": true,
+  "decision": "promote",
+  "lost": [],
+  "report": {
+    "passed": 13,
+    "total": 13,
+    "failed": [],
+    "errors": [],
+    "width": 1280,
+    "scroll": 1280,
+    "mobile_width": 390
+  }
+}

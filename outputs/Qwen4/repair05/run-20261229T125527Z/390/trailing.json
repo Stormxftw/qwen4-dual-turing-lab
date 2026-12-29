@@ -1,0 +1,18 @@
+{
+  "results": [
+    [
+      {
+        "what": "reject Ada,Ben,",
+        "got": 0,
+        "expected": 0,
+        "ok": true
+      }
+    ]
+  ],
+  "errors": [],
+  "ui": {
+    "width": 390,
+    "scroll": 390,
+    "text": "Wayfare\n\nShared trip expenses, settled simply.\n\nStart a Trip\nTraveler names (comma-separated)\n Start Trip"
+  }
+}

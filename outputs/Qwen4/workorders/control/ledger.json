@@ -1,0 +1,40 @@
+{
+  "results": [
+    [
+      {
+        "what": "workflow error",
+        "got": "Error: Missing customer",
+        "expected": "no exception",
+        "ok": false
+      }
+    ],
+    [
+      {
+        "what": "two reload",
+        "got": 0,
+        "expected": 2,
+        "ok": false
+      },
+      {
+        "what": "workflow error",
+        "got": "TypeError: Cannot read properties of undefined (reading 'querySelector')",
+        "expected": "no exception",
+        "ok": false
+      }
+    ],
+    [
+      {
+        "what": "workflow error",
+        "got": "TypeError: Cannot read properties of undefined (reading 'querySelector')",
+        "expected": "no exception",
+        "ok": false
+      }
+    ]
+  ],
+  "errors": [],
+  "ui": {
+    "width": 980,
+    "scroll": 980,
+    "text": ""
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "results": [
+    [
+      {
+        "what": "dynamic exact",
+        "got": [
+          "12",
+          "4",
+          "16"
+        ],
+        "expected": [
+          "12",
+          "4",
+          "0"
+        ],
+        "ok": false
+      },
+      {
+        "what": "zero blocked",
+        "got": [
+          "Pads-1",
+          "Pads+6"
+        ],
+        "expected": [
+          "Pads-16",
+          "Pads+6"
+        ],
+        "ok": false
+      },
+      {
+        "what": "zero stored",
+        "got": 15,
+        "expected": 0,
+        "ok": false
+      }
+    ],
+    [
+      {
+        "what": "zero reload",
+        "got": [
+          "12",
+          "4",
+          "15"
+        ],
+        "expected": [
+          "12",
+          "4",
+          "0"
+        ],
+        "ok": false
+      },
+      {
+        "what": "undo depletion",
+        "got": [
+          "12",
+          "4",
+          "14"
+        ],
+        "expected": [
+          "12",
+          "4",
+          "16"
+        ],
+        "ok": false
+      },
+      {
+        "what": "second exact",
+        "got": [
+          "12",
+          "4",
+          "14"
+        ],
+        "expected": [
+          "0",
+          "4",
+          "16"
+        ],
+        "ok": false
+      },
+      {
+        "what": "restock",
+        "got": [
+          "13",
+          "4",
+          "14"
+        ],
+        "expected": [
+          "1",
+          "4",
+          "16"
+        ],
+        "ok": false
+      },
+      {
+        "what": "saved restock",
+        "got": 13,
+        "expected": 1,
+        "ok": false
+      }
+    ]
+  ],
+  "errors": [],
+  "ui": {
+    "width": 390,
+    "scroll": 390,
+    "text": "\u25a5 \u00a0 BINWISE\nWorkshop \u00a0 / \u00a0 01\nSupply room\nBolts\n13\nTape\n4\nPads\n14\nMove stock\nItem\nBolts\nTape\nPads\nAction\nIssue\nReceive\nUnits\nRecord\nMovement recorded.\nMovement log\nUndo latest\nBolts\n+1\nPads\n+6\nLOCAL INVENTORY \u00a0 / \u00a0 Stored in this browser"
+  }
+}

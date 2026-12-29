@@ -1,0 +1,20 @@
+{
+  "results": [
+    [
+      {
+        "what": "reject Q,,Z",
+        "got": 2,
+        "expected": 0,
+        "ok": false
+      }
+    ]
+  ],
+  "errors": [
+    "ReferenceError: state is not defined\n    at render (http://127.0.0.1:40679/app.js:84:5)\n    at http://127.0.0.1:40679/app.js:232:3\n    at http://127.0.0.1:40679/app.js:233:3"
+  ],
+  "ui": {
+    "width": 1280,
+    "scroll": 1280,
+    "text": "Wayfare\n\nShared trip expenses, settled simply.\n\nAdd Expense\nDescription\nPaid by\nQ\nZ\nAmount (USD)\n Add Expense Reset Trip\nExpenses\nSummary\n\nTotal: $0.00\n\nQ\n$0.00\nZ\n$0.00\nSettlement\n\nAll settled up!"
+  }
+}

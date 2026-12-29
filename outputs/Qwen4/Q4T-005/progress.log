@@ -1,0 +1,21 @@
+ggml_cuda_init: found 2 CUDA devices (Total VRAM: 16383 MiB):
+ggml_cuda_init: driver 13.5, runtime 12.5
+  Device 0: NVIDIA GeForce RTX 2080, compute capability 7.5, VMM: yes, VRAM: 8191 MiB
+  Device 1: NVIDIA GeForce RTX 2070 SUPER, compute capability 7.5, VMM: yes, VRAM: 8191 MiB
+load_backend: loaded CUDA backend from G:\codexprojs\2026-12-28\arete-turing\work\runtime\b13743-cuda12.4\ggml-cuda.dll
+load_backend: loaded RPC backend from G:\codexprojs\2026-12-28\arete-turing\work\runtime\b13743-cuda12.4\ggml-rpc.dll
+load_backend: loaded CPU backend from G:\codexprojs\2026-12-28\arete-turing\work\runtime\b13743-cuda12.4\ggml-cpu-haswell.dll
+2026-12-28T18:20:39.274780+00:00 validating 1
+2026-12-28T18:20:45.294716+00:00 1 1 threads
+2026-12-28T18:20:49.126481+00:00 1 2 threads
+2026-12-28T18:20:51.135058+00:00 1 4 threads
+2026-12-28T18:20:52.264581+00:00 1 6 threads
+2026-12-28T18:20:53.174108+00:00 1 8 threads
+2026-12-28T18:20:54.269795+00:00 done 1
+2026-12-28T18:20:56.831170+00:00 validating 2
+2026-12-28T18:21:02.671602+00:00 2 8 threads
+2026-12-28T18:21:03.611371+00:00 2 6 threads
+2026-12-28T18:21:04.535907+00:00 2 4 threads
+2026-12-28T18:21:05.716047+00:00 2 2 threads
+2026-12-28T18:21:07.870810+00:00 2 1 threads
+2026-12-28T18:21:11.598127+00:00 done 2

@@ -1,0 +1,9 @@
+../repair04 225 verified
+../repair03 120 verified
+../autonomy 71 verified
+editor controls passed, matched baseline and grading scripts
+2 12 []
+3 1 ['money/net cents', 'money/total cents', 'public/deleted', 'public/net cents', 'public/no zero transfers', 'public/one visible expense', 'public/repayments settle', 'public/restored balances', 'public/restored expense', 'public/three travelers', 'public/total after deletion', 'public/total cents', 'browser error']
+5 7 ['public/deleted', 'public/no zero transfers', 'public/restored balances', 'public/restored expense', 'public/total after deletion', 'browser error']
+9 3 ['money/net cents', 'public/deleted', 'public/net cents', 'public/no zero transfers', 'public/one visible expense', 'public/repayments settle', 'public/restored balances', 'public/restored expense', 'public/three travelers', 'public/total after deletion']
+guard controls passed

@@ -1,0 +1,3 @@
+arm,reason,turns,regressions,rollbacks,wall_s,prompt,generated,peak,prefill_s,decode_s,decode_tps,checks,edits
+A,automatic submission,4,1,0,77.659,5955,337,2151,39.1,8.729,38.61,True,2
+B,no progress stop,7,2,2,120.137,9291,1022,2188,55.837,33.391,30.61,False,0

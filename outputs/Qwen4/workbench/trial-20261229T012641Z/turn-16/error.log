@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "G:\codexprojs\2026-12-28\arete-turing\outputs\Qwen4\workbench\agent.py", line 204, in run
+    raise ValueError(
+ValueError: Invalid action. Return one command on first line and raw content below it.

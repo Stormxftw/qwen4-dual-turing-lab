@@ -1,0 +1,227 @@
+{
+  "results": [
+    [
+      {
+        "what": "reject Lone",
+        "got": 0,
+        "expected": 0,
+        "ok": true
+      },
+      {
+        "what": "reject Bo, bo",
+        "got": 0,
+        "expected": 0,
+        "ok": true
+      },
+      {
+        "what": "reject Q,,Z",
+        "got": 0,
+        "expected": 0,
+        "ok": true
+      },
+      {
+        "what": "reject a,b,c,d,e,f,g",
+        "got": 0,
+        "expected": 0,
+        "ok": true
+      },
+      {
+        "what": "trim and retain order",
+        "got": [],
+        "expected": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "ok": false
+      },
+      {
+        "what": "zero opening balance",
+        "got": [],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "ok": false
+      },
+      {
+        "what": "reject amount ",
+        "got": 0,
+        "expected": 0,
+        "ok": true
+      },
+      {
+        "what": "reject amount 0",
+        "got": 0,
+        "expected": 0,
+        "ok": true
+      },
+      {
+        "what": "reject amount -5",
+        "got": 0,
+        "expected": 0,
+        "ok": true
+      },
+      {
+        "what": "reject amount 1.234",
+        "got": 0,
+        "expected": 0,
+        "ok": true
+      },
+      {
+        "what": "reject blank description",
+        "got": 0,
+        "expected": 0,
+        "ok": true
+      },
+      {
+        "what": "three expenses",
+        "got": 0,
+        "expected": 3,
+        "ok": false
+      },
+      {
+        "what": "total",
+        "got": 2225,
+        "expected": 2225,
+        "ok": true
+      },
+      {
+        "what": "whole-trip split",
+        "got": [],
+        "expected": [
+          -557,
+          765,
+          246,
+          -454
+        ],
+        "ok": false
+      },
+      {
+        "what": "repayments",
+        "got": false,
+        "expected": true,
+        "ok": false
+      },
+      {
+        "what": "expense detail",
+        "got": false,
+        "expected": true,
+        "ok": false
+      }
+    ],
+    [
+      {
+        "what": "reload",
+        "got": [],
+        "expected": [
+          -557,
+          765,
+          246,
+          -454
+        ],
+        "ok": false
+      },
+      {
+        "what": "workflow error",
+        "got": "TypeError: Cannot read properties of undefined (reading 'querySelector')",
+        "expected": "no errors",
+        "ok": false
+      }
+    ],
+    [
+      {
+        "what": "persist deletion",
+        "got": 0,
+        "expected": 2,
+        "ok": false
+      }
+    ],
+    [
+      {
+        "what": "reset persisted",
+        "got": 0,
+        "expected": 0,
+        "ok": true
+      },
+      {
+        "what": "can restart",
+        "got": true,
+        "expected": true,
+        "ok": true
+      },
+      {
+        "what": "settled",
+        "got": [],
+        "expected": [
+          0,
+          0
+        ],
+        "ok": false
+      },
+      {
+        "what": "settled no transfers",
+        "got": 0,
+        "expected": 0,
+        "ok": true
+      },
+      {
+        "what": "literal text",
+        "got": false,
+        "expected": true,
+        "ok": false
+      },
+      {
+        "what": "one penny",
+        "got": [],
+        "expected": [
+          -1,
+          1
+        ],
+        "ok": false
+      },
+      {
+        "what": "wrap long description",
+        "got": false,
+        "expected": true,
+        "ok": false
+      }
+    ],
+    [
+      {
+        "what": "six travelers",
+        "got": [],
+        "expected": [
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          4
+        ],
+        "ok": false
+      },
+      {
+        "what": "small repayments",
+        "got": false,
+        "expected": true,
+        "ok": false
+      },
+      {
+        "what": "mobile fit",
+        "got": true,
+        "expected": true,
+        "ok": true
+      }
+    ]
+  ],
+  "errors": [],
+  "ui": {
+    "width": 1280,
+    "scroll": 1265,
+    "text": "Wayfare\n\nShared trip expenses, settled simply.\n\nAdd Expense\nDescription\nPaid by\nA\nB\nC\nD\nE\nF\nAmount (USD)\n Add Expense Reset Trip\nExpenses\nStay — paid by F — $0.04Delete\nSummary\n\nTotal: $0.04\n\nA: -$0.01\n\nB: -$0.01\n\nC: -$0.01\n\nD: -$0.01\n\nE: $0.00\n\nF: $0.04\n\nSettlement\n\nA → F: $0.01\n\nB → F: $0.01\n\nC → F: $0.01\n\nD → F: $0.01"
+  }
+}

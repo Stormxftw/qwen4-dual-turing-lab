@@ -1,0 +1,48 @@
+{
+  "results": [
+    [
+      {
+        "what": "job0",
+        "got": 1007,
+        "expected": 1008,
+        "ok": false
+      },
+      {
+        "what": "job1",
+        "got": 401,
+        "expected": 402,
+        "ok": false
+      },
+      {
+        "what": "job2",
+        "got": 290,
+        "expected": 290,
+        "ok": true
+      },
+      {
+        "what": "job3",
+        "got": 11258,
+        "expected": 11258,
+        "ok": true
+      },
+      {
+        "what": "job4",
+        "got": 12801,
+        "expected": 12801,
+        "ok": true
+      },
+      {
+        "what": "job5",
+        "got": 101,
+        "expected": 101,
+        "ok": true
+      }
+    ]
+  ],
+  "errors": [],
+  "ui": {
+    "width": 390,
+    "scroll": 390,
+    "text": "Repair Shop Work Orders\nNew Work Order\nCustomer\nEquipment\nJob Description\nParts (USD)\nLabor Hours\nHourly Rate (USD)\nStatus\nReceived\nDiagnosing\nRepairing\nCompleted\nSave Order\nWork Orders\nSearch\nFilter by Status\nAll\nReceived\nDiagnosing\nRepairing\nCompleted\nTester\n\nEquipment: Job0\n\nDescription: Inspect\n\nParts: $10.00 | Hours: 0.5 | Rate: $0.15\n\n$10.07\n\nReceived\n\nEdit\nTester\n\nEquipment: Job1\n\nDescription: Inspect\n\nParts: $4.00 | Hours: 0.5 | Rate: $0.03\n\n$4.01\n\nReceived\n\nEdit\nTester\n\nEquipment: Job2\n\nDescription: Inspect\n\nParts: $1.23 | Hours: 0.5 | Rate: $3.33\n\n$2.90\n\nReceived\n\nEdit\nTester\n\nEquipm"
+  }
+}

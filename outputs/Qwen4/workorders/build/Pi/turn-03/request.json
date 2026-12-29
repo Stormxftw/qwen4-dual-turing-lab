@@ -1,0 +1,176 @@
+{
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a coding assistant running inside pi, a coding agent harness. Help users inspect files, run commands, and modify code.\n\n<tools>\n- read: Read file contents\n- bash: Execute bash commands (ls, grep, find, etc.)\n- edit: Make precise file edits with exact text replacement, including multiple disjoint edits in one call\n- write: Create or overwrite files\n\nAdditional tools may be available.\n</tools>\n\n<rules>\n- Use bash for file operations like ls, rg, find\n- Use read to examine files instead of cat or sed.\n- You can inspect PI_* environment variables for current model and session details.\n- Use edit for targeted changes. Batch changes to one file in a single call.\n- Each edits[].oldText must exactly and uniquely match the original file. Keep matches short and non-overlapping; merge nearby changes without including large unchanged regions.\n- Use write only for new files or complete rewrites.\n- Be concise in your responses\n- Show file paths clearly when working with files\n</rules>\n\n<docs>\nPi documentation (read only when the user asks about the harness itself, its SDK, extensions, themes, skills, or TUI):\n- Main documentation: /opt/oppi/lock/node_modules/@earendil-works/pi-coding-agent/README.md\n- Additional docs: /opt/oppi/lock/node_modules/@earendil-works/pi-coding-agent/docs\n- Examples: /opt/oppi/lock/node_modules/@earendil-works/pi-coding-agent/examples (extensions, custom tools, SDK)\n- When reading pi docs or examples, resolve docs/... under Additional docs and examples/... under Examples, not the current working directory\n- When asked about: extensions (docs/extensions.md, examples/extensions/), themes (docs/themes.md), skills (docs/skills.md), prompt templates (docs/prompt-templates.md), TUI components (docs/tui.md), keybindings (docs/keybindings.md), SDK integrations (docs/sdk.md), custom providers (docs/custom-provider.md), adding models (docs/models.md), packages (docs/packages.md), environment variables (docs/environment-variables.md), MCP servers (docs/mcp.md), codemode scripts and non-LLM models such as classifiers and image models (docs/codemode.md)\n- Before implementing harness changes, read the relevant docs and examples in full, following related cross-references.\n</docs>\n\n<model>\nYou are powered by the model Qwen4 local (id: qwen4-35b-a3b-ud-q3-k-xl, provider: lab).\n</model>\n\n<cwd>\n/tmp/task\n</cwd>"
+    },
+    {
+      "role": "user",
+      "content": "Build a polished responsive local work-order app for one repair shop clerk, from the empty directory. Use only index.html, style.css, app.js and README.md. No dependencies or network. Link separate files, no inline scripts or event attributes. Write one file per tool call, under 2000 generated tokens each. Finish all four. Include short launch and test instructions in README.md. The lab tests each complete revision and submits automatically on success. Do not wait for a human.\nSingle page. Start empty. Create and edit multiple orders with customer, equipment, job description, parts USD, labor hours, hourly USD rate and status. Trim and require nonblank text, require finite nonnegative numbers with at most two decimals. Total = parts + hours times rate, rounded to nearest cent (half up), shown in USD. Persist orders, totals and status on reload in localStorage. Display all order details. Allow movement through Received, Diagnosing, Repairing, Completed via editing. Search by customer or equipment substring ignoring case, combined with a status filter. Support same-name customers. Render user strings literally. Label controls. No blocking dialogs. Fit 390px and 1280px.\nRequired browser test contract: visible form controls with IDs customer, equipment, description, parts, hours, rate, status (select with exact values Received, Diagnosing, Repairing, Completed, default Received), save (button). Search input #search and #filter select with exact values All (default) plus four statuses. Each visible order has class order and includes customer, equipment and description text, .total containing only the formatted amount, .stage containing only status, and button.edit that loads that record into the same form. Saving an edit updates that order in place, then resets form to create mode."
+    },
+    {
+      "role": "assistant",
+      "content": null,
+      "tool_calls": [
+        {
+          "id": "SsTFJ61KLan8aCZkpbpL6X239whmCzCO",
+          "type": "function",
+          "function": {
+            "name": "write",
+            "arguments": "{\"path\":\"index.html\",\"content\":\"<!DOCTYPE html>\\n<html lang=\\\"en\\\">\\n<head>\\n  <meta charset=\\\"UTF-8\\\">\\n  <meta name=\\\"viewport\\\" content=\\\"width=device-width, initial-scale=1.0\\\">\\n  <title>Repair Shop Work Orders</title>\\n  <link rel=\\\"stylesheet\\\" href=\\\"style.css\\\">\\n</head>\\n<body>\\n  <header>\\n    <h1>Repair Shop Work Orders</h1>\\n  </header>\\n  <main>\\n    <section id=\\\"form-section\\\">\\n      <h2 id=\\\"form-title\\\">New Work Order</h2>\\n      <form id=\\\"order-form\\\">\\n        <label for=\\\"customer\\\">Customer</label>\\n        <input type=\\\"text\\\" id=\\\"customer\\\" required>\\n\\n        <label for=\\\"equipment\\\">Equipment</label>\\n        <input type=\\\"text\\\" id=\\\"equipment\\\" required>\\n\\n        <label for=\\\"description\\\">Job Description</label>\\n        <textarea id=\\\"description\\\" required></textarea>\\n\\n        <label for=\\\"parts\\\">Parts (USD)</label>\\n        <input type=\\\"number\\\" id=\\\"parts\\\" step=\\\"0.01\\\" min=\\\"0\\\" required>\\n\\n        <label for=\\\"hours\\\">Labor Hours</label>\\n        <input type=\\\"number\\\" id=\\\"hours\\\" step=\\\"0.01\\\" min=\\\"0\\\" required>\\n\\n        <label for=\\\"rate\\\">Hourly Rate (USD)</label>\\n        <input type=\\\"number\\\" id=\\\"rate\\\" step=\\\"0.01\\\" min=\\\"0\\\" required>\\n\\n        <label for=\\\"status\\\">Status</label>\\n        <select id=\\\"status\\\">\\n          <option value=\\\"Received\\\">Received</option>\\n          <option value=\\\"Diagnosing\\\">Diagnosing</option>\\n          <option value=\\\"Repairing\\\">Repairing</option>\\n          <option value=\\\"Completed\\\">Completed</option>\\n        </select>\\n\\n        <button type=\\\"submit\\\" id=\\\"save\\\">Save Order</button>\\n        <button type=\\\"button\\\" id=\\\"cancel\\\" style=\\\"display:none;\\\">Cancel Edit</button>\\n      </form>\\n    </section>\\n\\n    <section id=\\\"list-section\\\">\\n      <h2>Work Orders</h2>\\n      <div id=\\\"controls\\\">\\n        <label for=\\\"search\\\">Search</label>\\n        <input type=\\\"text\\\" id=\\\"search\\\" placeholder=\\\"Customer or equipment...\\\">\\n        <label for=\\\"filter\\\">Filter by Status</label>\\n        <select id=\\\"filter\\\">\\n          <option value=\\\"All\\\">All</option>\\n          <option value=\\\"Received\\\">Received</option>\\n          <option value=\\\"Diagnosing\\\">Diagnosing</option>\\n          <option value=\\\"Repairing\\\">Repairing</option>\\n          <option value=\\\"Completed\\\">Completed</option>\\n        </select>\\n      </div>\\n      <div id=\\\"orders-list\\\"></div>\\n    </section>\\n  </main>\\n  <script src=\\\"app.js\\\"></script>\\n</body>\\n</html>\"}"
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "content": "Successfully wrote to index.html",
+      "tool_call_id": "SsTFJ61KLan8aCZkpbpL6X239whmCzCO"
+    },
+    {
+      "role": "assistant",
+      "content": null,
+      "tool_calls": [
+        {
+          "id": "y80y87Zg3YNxw8ppGc5h5VCG2bB3D4aB",
+          "type": "function",
+          "function": {
+            "name": "write",
+            "arguments": "{\"path\":\"style.css\",\"content\":\"* {\\n  box-sizing: border-box;\\n  margin: 0;\\n  padding: 0;\\n}\\n\\nbody {\\n  font-family: -apple-system, BlinkMacSystemFont, \\\"Segoe UI\\\", Roboto, sans-serif;\\n  background: #f5f5f5;\\n  color: #333;\\n  line-height: 1.5;\\n  padding: 1rem;\\n}\\n\\nheader {\\n  text-align: center;\\n  margin-bottom: 1.5rem;\\n}\\n\\nh1 {\\n  font-size: 1.5rem;\\n  color: #222;\\n}\\n\\nh2 {\\n  font-size: 1.2rem;\\n  margin-bottom: 0.75rem;\\n  color: #444;\\n}\\n\\nmain {\\n  max-width: 1280px;\\n  margin: 0 auto;\\n  display: grid;\\n  gap: 1.5rem;\\n}\\n\\n@media (min-width: 768px) {\\n  main {\\n    grid-template-columns: 1fr 1fr;\\n  }\\n}\\n\\n#form-section,\\n#list-section {\\n  background: #fff;\\n  border-radius: 8px;\\n  padding: 1rem;\\n  box-shadow: 0 1px 3px rgba(0,0,0,0.1);\\n}\\n\\nform {\\n  display: flex;\\n  flex-direction: column;\\n  gap: 0.5rem;\\n}\\n\\nlabel {\\n  font-weight: 600;\\n  font-size: 0.85rem;\\n  margin-top: 0.25rem;\\n}\\n\\ninput, textarea, select {\\n  padding: 0.5rem;\\n  border: 1px solid #ccc;\\n  border-radius: 4px;\\n  font-size: 0.95rem;\\n  width: 100%;\\n}\\n\\ntextarea {\\n  resize: vertical;\\n  min-height: 60px;\\n}\\n\\nbutton {\\n  padding: 0.6rem 1rem;\\n  border: none;\\n  border-radius: 4px;\\n  font-size: 0.95rem;\\n  cursor: pointer;\\n  margin-top: 0.5rem;\\n}\\n\\n#save {\\n  background: #2563eb;\\n  color: #fff;\\n}\\n\\n#save:hover {\\n  background: #1d4ed8;\\n}\\n\\n#cancel {\\n  background: #6b7280;\\n  color: #fff;\\n}\\n\\n#cancel:hover {\\n  background: #4b5563;\\n}\\n\\n#controls {\\n  display: flex;\\n  flex-wrap: wrap;\\n  gap: 0.5rem;\\n  align-items: center;\\n  margin-bottom: 1rem;\\n}\\n\\n#controls label {\\n  margin-top: 0;\\n  font-size: 0.8rem;\\n}\\n\\n#controls input,\\n#controls select {\\n  width: auto;\\n  flex: 1;\\n  min-width: 120px;\\n}\\n\\n.order {\\n  background: #f9fafb;\\n  border: 1px solid #e5e7eb;\\n  border-radius: 6px;\\n  padding: 0.75rem;\\n  margin-bottom: 0.75rem;\\n}\\n\\n.order h3 {\\n  font-size: 1rem;\\n  margin-bottom: 0.25rem;\\n}\\n\\n.order p {\\n  font-size: 0.85rem;\\n  margin: 0.15rem 0;\\n}\\n\\n.order .total {\\n  font-weight: 700;\\n  color: #166534;\\n}\\n\\n.order .stage {\\n  display: inline-block;\\n  background: #dbeafe;\\n  color: #1e40af;\\n  padding: 0.15rem 0.5rem;\\n  border-radius: 9999px;\\n  font-size: 0.75rem;\\n  font-weight: 600;\\n}\\n\\n.order button.edit {\\n  background: #f59e0b;\\n  color: #fff;\\n  padding: 0.3rem 0.7rem;\\n  font-size: 0.8rem;\\n  margin-top: 0.5rem;\\n}\\n\\n.order button.edit:hover {\\n  background: #d97706;\\n}\\n\\n@media (max-width: 390px) {\\n  body {\\n    padding: 0.5rem;\\n  }\\n  h1 {\\n    font-size: 1.2rem;\\n  }\\n  #controls {\\n    flex-direction: column;\\n    align-items: stretch;\\n  }\\n  #controls input,\\n  #controls select {\\n    width: 100%;\\n  }\\n}\"}"
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "content": "Successfully wrote to style.css",
+      "tool_call_id": "y80y87Zg3YNxw8ppGc5h5VCG2bB3D4aB"
+    }
+  ],
+  "tools": [
+    {
+      "type": "function",
+      "function": {
+        "name": "read",
+        "description": "Read the contents of a file. Supports text files and images (jpg, png, gif, webp, bmp). Images are sent as attachments. For text files, output is truncated to 2000 lines or 50KB (whichever is hit first). Use offset/limit for large files. When you need the full file, continue with offset until complete.",
+        "parameters": {
+          "type": "object",
+          "required": [
+            "path"
+          ],
+          "properties": {
+            "path": {
+              "type": "string",
+              "description": "Path to the file to read (relative or absolute)"
+            },
+            "offset": {
+              "type": "number",
+              "description": "Line number to start reading from (1-indexed)"
+            },
+            "limit": {
+              "type": "number",
+              "description": "Maximum number of lines to read"
+            }
+          }
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "bash",
+        "description": "Execute a bash command in the current working directory. Returns stdout and stderr. Output is truncated to last 2000 lines or 50KB (whichever is hit first). If truncated, full output is saved to a temp file. Optionally provide a timeout in seconds.",
+        "parameters": {
+          "type": "object",
+          "required": [
+            "command"
+          ],
+          "properties": {
+            "command": {
+              "type": "string",
+              "description": "Shell command to execute"
+            },
+            "timeout": {
+              "type": "number",
+              "description": "Timeout in seconds (optional, no default timeout)"
+            }
+          }
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "edit",
+        "description": "Edit a single file using exact text replacement. Every edits[].oldText must match a unique, non-overlapping region of the original file. If two changes affect the same block or nearby lines, merge them into one edit instead of emitting overlapping edits. Do not include large unchanged regions just to connect distant changes.",
+        "parameters": {
+          "type": "object",
+          "required": [
+            "path",
+            "edits"
+          ],
+          "properties": {
+            "path": {
+              "type": "string",
+              "description": "Path to the file to edit (relative or absolute)"
+            },
+            "edits": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "oldText",
+                  "newText"
+                ],
+                "properties": {
+                  "oldText": {
+                    "type": "string",
+                    "description": "Exact text for one targeted replacement. It must be unique in the original file and must not overlap with any other edits[].oldText in the same call."
+                  },
+                  "newText": {
+                    "type": "string",
+                    "description": "Replacement text for this targeted edit."
+                  }
+                }
+              },
+              "description": "One or more targeted replacements. Each edit is matched against the original file, not incrementally. Do not include overlapping or nested edits. If two changes touch the same block or nearby lines, merge them into one edit instead."
+            }
+          }
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "write",
+        "description": "Write content to a file. Creates the file if it doesn't exist, overwrites if it does. Automatically creates parent directories.",
+        "parameters": {
+          "type": "object",
+          "required": [
+            "path",
+            "content"
+          ],
+          "properties": {
+            "path": {
+              "type": "string",
+              "description": "Path to the file to write (relative or absolute)"
+            },
+            "content": {
+              "type": "string",
+              "description": "Content to write to the file"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "model": "qwen4-35b-a3b-ud-q3-k-xl",
+  "temperature": 0,
+  "seed": 42,
+  "max_tokens": 2350,
+  "cache_prompt": false,
+  "stream": false,
+  "chat_template_kwargs": {
+    "enable_thinking": false
+  }
+}

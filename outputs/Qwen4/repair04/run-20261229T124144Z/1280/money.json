@@ -1,0 +1,27 @@
+{
+  "results": [
+    [
+      {
+        "what": "total cents",
+        "got": 150,
+        "expected": 150,
+        "ok": true
+      },
+      {
+        "what": "net cents",
+        "got": [],
+        "expected": [
+          -75,
+          75
+        ],
+        "ok": false
+      }
+    ]
+  ],
+  "errors": [],
+  "ui": {
+    "width": 1280,
+    "scroll": 1280,
+    "text": "Wayfare\n\nShared trip expenses, settled simply.\n\nAdd Expense\nDescription\nPaid by\nJo\nLee\nAmount (USD)\n Add Expense Reset Trip\nExpenses\nRide — paid by Lee — $1.50Delete\nSummary\n\nTotal: $1.50\n\nJo: -$0.75\n\nLee: $1.50\n\nSettlement\n\nJo → Lee: $0.75"
+  }
+}

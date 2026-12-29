@@ -1,0 +1,11 @@
+{
+  "results": [
+    []
+  ],
+  "errors": [],
+  "ui": {
+    "width": 1280,
+    "scroll": 1265,
+    "text": "Wayfare\n\nShared trip expenses, settled simply.\n\nAdd Expense\nDescription\nPaid by\nMaya\nJules\nTheo\nAmount (USD)\n Add Expense Reset Trip\nExpenses\nCabin\nJules\n$240.00\nDelete\nGroceries\nMaya\n$68.45\nDelete\nFerry\nTheo\n$42.00\nDelete\nSummary\n\nTotal: $350.45\n\nMaya\n-$48.37\nJules\n$123.18\nTheo\n-$74.81\nSettlement\nTheo → Jules$74.81\nMaya → Jules$48.37"
+  }
+}

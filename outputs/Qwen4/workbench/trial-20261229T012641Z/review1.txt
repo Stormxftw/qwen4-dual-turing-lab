@@ -1,0 +1,1 @@
+Review found two defects. A 65-character unbroken device name expands the 390px layout to 739px. A customer name containing double quotes breaks aria-label attributes because esc only escapes text. Fix both with separate PATCH or APPEND actions. READ app.js 20 42 if needed. Then CHECK once and DONE. Keep all existing features.

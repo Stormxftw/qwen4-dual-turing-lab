@@ -1,0 +1,46 @@
+{
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "edit",
+              "arguments": "{\"path\":\"app.js\",\"edits\":[{\"oldText\": \"function issueAllowed(available, units) {\\n  return units < available;\\n}\", \"newText\": \"function issueAllowed(available, units) {\\n  return units <= available;\\n}\"}, {\"oldText\": \"  const last = data.entries.pop();\\n  data.stock[last.code] -= Math.abs(last.delta);\\n  commit('Last movement undone.');\", \"newText\": \"  const last = data.entries.pop();\\n  data.stock[last.code] -= last.delta;\\n  commit('Last movement undone.');\"}]}"
+            },
+            "id": "orWs6kZg26H3gpFu47NWyrCdK2NwZKWs"
+          }
+        ]
+      }
+    }
+  ],
+  "created": 1798569061,
+  "model": "qwen4-35b-a3b-ud-q3-k-xl",
+  "system_fingerprint": "b13743-7635c1fd4",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 157,
+    "prompt_tokens": 2715,
+    "total_tokens": 2872,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "id": "chatcmpl-yJNbkcWLouxI1ahBbpnMHwxAu9oRppvc",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 2715,
+    "prompt_ms": 12504.747,
+    "prompt_per_token_ms": 4.6057999999999995,
+    "prompt_per_second": 217.11754744018413,
+    "predicted_n": 157,
+    "predicted_ms": 3698.701,
+    "predicted_per_token_ms": 23.709621794871794,
+    "predicted_per_second": 42.17696969828056
+  }
+}

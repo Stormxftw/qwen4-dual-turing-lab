@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "G:\codexprojs\2026-12-28\arete-turing\outputs\Qwen4\oppi\lab.py", line 8, in <module>
+    from grade import public,seed_files,browser
+ImportError: cannot import name 'browser' from 'grade' (G:\codexprojs\2026-12-28\arete-turing\outputs\Qwen4\repair05\grade.py)

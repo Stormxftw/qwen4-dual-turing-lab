@@ -1,0 +1,57 @@
+{
+  "start": "2026-12-28T17:41:07.992754+00:00",
+  "seconds": 3.7189999999827705,
+  "request": {
+    "model": "qwen4-35b-a3b-ud-q3-k-xl",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write one plain JavaScript function. retryIds(events) takes an array of [id,status] pairs in chronological order. The id is an arbitrary string and status is 'fail' or 'ok'. Return the ids whose last status is 'fail', in order of their FIRST appearance, once each. Do not mutate inputs. Return only function source without tests, imports, exports, prose or Markdown."
+      }
+    ],
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 768,
+    "cache_prompt": false,
+    "stream": false,
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "function retryIds(events) {\n  const seen = new Map();\n  for (const [id, status] of events) {\n    if (!seen.has(id)) {\n      seen.set(id, status);\n    } else {\n      seen.set(id, status);\n    }\n  }\n  const result = [];\n  for (const [id, status] of seen) {\n    if (status === 'fail') {\n      result.push(id);\n    }\n  }\n  return result;\n}"
+        }
+      }
+    ],
+    "created": 1798479671,
+    "model": "qwen4-35b-a3b-ud-q3-k-xl",
+    "system_fingerprint": "b13743-7635c1fd4",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 114,
+      "prompt_tokens": 102,
+      "total_tokens": 216,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-n1meXzLq7yd5f6rSJkQD9Yr0CfcQqhlB",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 102,
+      "prompt_ms": 747.811,
+      "prompt_per_token_ms": 7.331480392156863,
+      "prompt_per_second": 136.39810058958747,
+      "predicted_n": 114,
+      "predicted_ms": 2919.405,
+      "predicted_per_token_ms": 25.835442477876107,
+      "predicted_per_second": 38.70651725265936
+    }
+  }
+}

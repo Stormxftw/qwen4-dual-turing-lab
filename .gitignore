@@ -1,0 +1,13 @@
+*.gguf
+*.npy
+*.npz
+*.safetensors
+*.exe
+*.dll
+*.zip
+*.pem
+.env*
+node_modules/
+__pycache__/
+work/models/
+work/runtime/

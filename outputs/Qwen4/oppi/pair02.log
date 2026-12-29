@@ -1,0 +1,30 @@
+2026-12-29T18:28:43.925917+00:00 Oppi
+Released the server working set once after model load.
+Oppi {'turn': 1, 'input': 1100, 'output': 47, 'prefill_ms': 18013.87, 'decode_ms': 1331.91, 'tools': 'bash', 'finish': 'tool_calls'}
+Oppi {'turn': 2, 'input': 1352, 'output': 80, 'prefill_ms': 6030.971, 'decode_ms': 2048.181, 'tools': 'read,read,read', 'finish': 'tool_calls'}
+Oppi {'turn': 3, 'input': 2514, 'output': 143, 'prefill_ms': 11512.255, 'decode_ms': 3220.12, 'tools': 'edit', 'finish': 'tool_calls'}
+Oppi public 13 13
+Oppi automatic submission 70.61
+2026-12-29T18:29:54.580967+00:00 Pi
+Released the server working set once after model load.
+Pi {'turn': 1, 'input': 1568, 'output': 55, 'prefill_ms': 17891.008, 'decode_ms': 1568.845, 'tools': 'bash', 'finish': 'tool_calls'}
+Pi {'turn': 2, 'input': 1650, 'output': 49, 'prefill_ms': 7226.228, 'decode_ms': 1086.215, 'tools': 'read,read', 'finish': 'tool_calls'}
+Pi {'turn': 3, 'input': 2715, 'output': 157, 'prefill_ms': 12504.747, 'decode_ms': 3698.701, 'tools': 'edit', 'finish': 'tool_calls'}
+Pi public 13 13
+Pi automatic submission 71.312
+pair02\Oppi 1280 gate 13 13 True []
+pair02\Oppi 1280 mixed 11 11 True []
+pair02\Oppi 1280 edge 8 8 True []
+pair02\Oppi 1280 invalid 5 5 True []
+pair02\Oppi 390 gate 13 13 True []
+pair02\Oppi 390 mixed 11 11 True []
+pair02\Oppi 390 edge 8 8 True []
+pair02\Oppi 390 invalid 5 5 True []
+pair02\Pi 1280 gate 13 13 True []
+pair02\Pi 1280 mixed 11 11 True []
+pair02\Pi 1280 edge 8 8 True []
+pair02\Pi 1280 invalid 5 5 True []
+pair02\Pi 390 gate 13 13 True []
+pair02\Pi 390 mixed 11 11 True []
+pair02\Pi 390 edge 8 8 True []
+pair02\Pi 390 invalid 5 5 True []

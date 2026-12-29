@@ -1,0 +1,14 @@
+{
+  "repo": "Qwen/Qwen4-35B-A3B",
+  "revision": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+  "asset": {
+    "rfilename": "model-00023-of-00033.safetensors",
+    "blobId": "3c689e6e1b5c72d784b434b30432bd56859d7a1a",
+    "size": 3221242576,
+    "lfs": {
+      "sha256": "87a0ffac7540780cd412f98ffffd4036b1f944699bd59c8fea445e3f24eac4a4",
+      "size": 3221242576,
+      "pointerSize": 135
+    }
+  }
+}

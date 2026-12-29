@@ -1,0 +1,78 @@
+{
+  "results": [
+    [
+      {
+        "what": "running total 0.1",
+        "got": 10,
+        "expected": 10,
+        "ok": true
+      },
+      {
+        "what": "running total 12.3",
+        "got": 1240,
+        "expected": 1240,
+        "ok": true
+      },
+      {
+        "what": "running total 2.09",
+        "got": 1449,
+        "expected": 1449,
+        "ok": true
+      },
+      {
+        "what": "running total 10",
+        "got": 2449,
+        "expected": 2449,
+        "ok": true
+      },
+      {
+        "what": "running total 0.9",
+        "got": 2539,
+        "expected": 2539,
+        "ok": true
+      },
+      {
+        "what": "running total 7.00",
+        "got": 3239,
+        "expected": 3239,
+        "ok": true
+      },
+      {
+        "what": "net",
+        "got": [],
+        "expected": [
+          -1080,
+          2159,
+          -1079
+        ],
+        "ok": false
+      },
+      {
+        "what": "settles",
+        "got": false,
+        "expected": true,
+        "ok": false
+      }
+    ],
+    [
+      {
+        "what": "reload",
+        "got": 3239,
+        "expected": 3239,
+        "ok": true
+      },
+      {
+        "what": "workflow error",
+        "got": "TypeError: Cannot read properties of undefined (reading 'querySelector')",
+        "expected": "no errors",
+        "ok": false
+      }
+    ]
+  ],
+  "errors": [],
+  "ui": {
+    "width": 390,
+    "scroll": 390,
+    "text": "Wayfare\n\nShared trip expenses, settled simply.\n\nAdd Expense\nDescription\nPaid by\nAda\nBen\nCyd\nAmount (USD)\n Add Expense Reset Trip\nExpenses\nitem 0.1 — paid by Ben — $0.10Delete\nitem 12.3 — paid by Ben — $12.30Delete\nitem 2.09 — paid by Ben — $2.09Delete\nitem 10 — paid by Ben — $10.00Delete\nitem 0.9 — paid by Ben — $0.90Delete\nitem 7.00 — paid by Ben — $7.00Delete\nSummary\n\nTotal: $32.39\n\nAda: -$10.82\n\nBen: $32.39\n\nCyd: -$10.78\n\nSettlement\n\nAda → Ben: $10.82\n\nCyd → Ben: $10.78"
+  }
+}

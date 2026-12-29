@@ -1,0 +1,10 @@
+# Q4T-004 | Decision log
+
+28 December 2026. UTC. No changes to the previous launchers or studies.
+
+- 18:03. Fixed the four-group design before loading. The nine-block exchange in Q4T-003 changed position, format and CPU expert bytes together. This design shifts an equal number of selected blocks by an equal offset for three adjacent comparisons. Anchoring eight blocks leaves four movable slots, allowing two non-overlapping groups on each side of the transition while keeping the full exchange on the 2080. Runtime logs show full-attention query tensors at 19, 23, 27 and 31.
+- 18:03:59. Driver archived its inputs and hashed the existing runtime, launcher dependencies, asset manifest and fixed target. No new model files. Kernel, drivers, clocks and power settings unchanged. The A-B-C-D-D-C-B-A order balances linear time drift. Both D launches occur in the middle, so thermal or nonlinear drift can still confound them.
+- 18:05:16. A1 averaged 30.35 tokens/s and B1 31.39. Both logged 4784 MiB of selected CPU tensors and model buffers of 6209.02 and 6723.31 MiB. A shift within the earlier group changed observed speed by about 3.4%. Do not use one traversal to decide the hypothesis.
+- 18:06:28. Forward traversal complete. Approximate changes +3.4%, +6.7%, -0.9%. The middle contrast exceeds both absolute within-format changes on this pass. C1 and D1 both use 4992 MiB in host expert buffers, 6209.02 and 6515.31 MiB in device model buffers. D2 started as planned. No decision until both traversals complete.
+- 18:08:57. Reverse traversal complete, no discarded observations. All eight warm-ups matched the prior text. CPU and GPU model allocation sizes matched within each format. B-to-C gained 7.91% in reverse against +2.45% and -0.47% in the two controls. GPU clocks were higher in C than B on both cards and traversals.
+- 18:09. Offline reconstruction passed on all 16 forced requests. Reviewed the rendered figure. Close as directional replication only. No evidence for a universal policy or a specific kernel-level cause. All processes exited.
