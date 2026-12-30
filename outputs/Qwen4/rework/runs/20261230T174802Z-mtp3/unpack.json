@@ -1,0 +1,77 @@
+{
+  "payload": {
+    "model": "qwen4-35b-a3b-ud-q3-k-xl",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write one plain JavaScript function. unpack(s) decodes a string of zero or more groups. Each group is a positive base-10 count (1 through 99, no leading zeros) followed by one lowercase ASCII letter. Repeat each letter by its count. Return null if the entire string does not match the grammar. Do not mutate inputs. Return only function source without tests, imports, exports, prose or Markdown."
+      }
+    ],
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 768,
+    "cache_prompt": false,
+    "stream": false,
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "reply": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "```javascript\nfunction unpack(s) {\n  let i = 0;\n  let result = '';\n  while (i < s.length) {\n    if (i + 1 >= s.length || s[i] < '1' || s[i] > '9') return null;\n    let count = (s.charCodeAt(i) - 48) * 10;\n    if (i + 2 < s.length && s[i + 1] >= '0' && s[i + 1] <= '9') {\n      count += s.charCodeAt(i + 1) - 48;\n      i += 2;\n    } else {\n      i += 1;\n    }\n    if (i >= s.length || s[i] < 'a' || s[i] > 'z') return null;\n    for (let j = 0; j < count; j++) result += s[i];\n    i += 1;\n  }\n  return result;\n}\n```"
+        }
+      }
+    ],
+    "created": 1798652936,
+    "model": "qwen4-35b-a3b-ud-q3-k-xl",
+    "system_fingerprint": "b13743-7635c1fd4",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 222,
+      "prompt_tokens": 109,
+      "total_tokens": 331,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-I3IdcaCGLHUBBydovEdBCF6DeLy0Dc2d",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 109,
+      "prompt_ms": 1202.068,
+      "prompt_per_token_ms": 11.028146788990826,
+      "prompt_per_second": 90.67706652202705,
+      "predicted_n": 222,
+      "predicted_ms": 4351.03,
+      "predicted_per_token_ms": 19.687918552036198,
+      "predicted_per_second": 50.792570954463656,
+      "draft_n": 180,
+      "draft_n_accepted": 161
+    }
+  },
+  "wall": 5.596501899999566,
+  "row": {
+    "name": "unpack",
+    "tps": 50.792570954463656,
+    "prompt_tps": 90.67706652202705,
+    "prompt_n": 109,
+    "predicted_n": 222,
+    "prompt_ms": 1202.068,
+    "predicted_ms": 4351.03,
+    "cache_n": 0,
+    "wall": 5.596501899999566,
+    "exact": false,
+    "finish": "stop",
+    "sha": "27e7144dd42ba1d147f8d90ea15e3449de5c70ac8ce9293a7b3cd75047277e8d",
+    "grade": {
+      "returncode": 1,
+      "output": "9/12 passed\n",
+      "error": "[\"1a2b\"] Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ 'aaaaaaaaaabbbbbbbbbbbbbbbbbbbb'\n- 'abb'\n\n[\"99a1z\"] Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaazzzzzzzzzz'\n- 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaz'\n\n[\"2a1a\"] Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa'\n- 'aaa'\n      ^\n\n"
+    }
+  }
+}

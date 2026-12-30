@@ -1,0 +1,181 @@
+{
+  "schema": "qwen4-cache-replay/1",
+  "meta": {
+    "session": "G:\\codexprojs\\2026-12-28\\arete-turing\\outputs\\Qwen4\\workorder-repair\\build\\Pi",
+    "session_name": "build/Pi",
+    "mode": "on",
+    "cache_prompt": true,
+    "cache_reuse": null,
+    "base_url": "http://127.0.0.1:18988/v1",
+    "model": "qwen4-35b-a3b-ud-q3-k-xl",
+    "timeout_s": 1800.0,
+    "stop_on_error": false,
+    "cold_start": {
+      "requested": true,
+      "status": 200,
+      "error": null
+    },
+    "started_at": "2026-12-30T17:57:02+00:00",
+    "finished_at": "2026-12-30T17:57:52+00:00",
+    "wall_s": 50.371
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "turn_dir": "turn-01",
+      "request_file": "G:\\codexprojs\\2026-12-28\\arete-turing\\outputs\\Qwen4\\workorder-repair\\build\\Pi\\turn-01\\request.json",
+      "messages": 2,
+      "status": 200,
+      "error": null,
+      "wall_s": 8.815,
+      "timings": {
+        "prompt_n": 1591,
+        "cache_n": 0,
+        "prompt_ms": 7609.414,
+        "predicted_n": 42,
+        "predicted_ms": 1162.073,
+        "predicted_per_second": 35.28177661816426
+      },
+      "finish_reason": "tool_calls",
+      "content_chars": 0,
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tool_calls_sha256": "de9aa7376dbe603e1ad5a3688464760b355908fc808a6a3dc6c013c4a12a1669",
+      "usage": {
+        "prompt_tokens": 1591,
+        "completion_tokens": 42,
+        "cached_tokens": 0
+      },
+      "response_id": "chatcmpl-HhPR3YgETOkQWkVMrIwpbB3I9D0gbTAd",
+      "matches_archived": true,
+      "matches_archived_strict": false,
+      "archived_response_present": true,
+      "archived_finish_reason": "tool_calls",
+      "archived_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "archived_tool_calls_sha256": "182860c76bfcd88a389f73451d335340d4fd5feb4b803fd2625086592b4d12b7",
+      "archived_content_chars": 0,
+      "request_bytes": 6441
+    },
+    {
+      "turn": 2,
+      "turn_dir": "turn-02",
+      "request_file": "G:\\codexprojs\\2026-12-28\\arete-turing\\outputs\\Qwen4\\workorder-repair\\build\\Pi\\turn-02\\request.json",
+      "messages": 4,
+      "status": 200,
+      "error": null,
+      "wall_s": 3.624,
+      "timings": {
+        "prompt_n": 201,
+        "cache_n": 1632,
+        "prompt_ms": 1174.335,
+        "predicted_n": 97,
+        "predicted_ms": 2443.891,
+        "predicted_per_second": 39.281620988824784
+      },
+      "finish_reason": "tool_calls",
+      "content_chars": 0,
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tool_calls_sha256": "89fefa102965d2a2a9b404bfe5f3517bd54a3d8f79eb4a635a71a8e92dd03ffa",
+      "usage": {
+        "prompt_tokens": 1833,
+        "completion_tokens": 97,
+        "cached_tokens": 1632
+      },
+      "response_id": "chatcmpl-r6Xr7QzmGq0mEgWmXrL9j6ptfpP1RX3H",
+      "matches_archived": true,
+      "matches_archived_strict": false,
+      "archived_response_present": true,
+      "archived_finish_reason": "tool_calls",
+      "archived_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "archived_tool_calls_sha256": "83da84cfe79fcc53d72bf0752d45f9bef60553ea1df3b6a143c1174b34bb619d",
+      "archived_content_chars": 0,
+      "request_bytes": 7118
+    },
+    {
+      "turn": 3,
+      "turn_dir": "turn-03",
+      "request_file": "G:\\codexprojs\\2026-12-28\\arete-turing\\outputs\\Qwen4\\workorder-repair\\build\\Pi\\turn-03\\request.json",
+      "messages": 9,
+      "status": 200,
+      "error": null,
+      "wall_s": 27.195,
+      "timings": {
+        "prompt_n": 3569,
+        "cache_n": 1829,
+        "prompt_ms": 17655.65,
+        "predicted_n": 364,
+        "predicted_ms": 9529.608,
+        "predicted_per_second": 38.091808183505556
+      },
+      "finish_reason": "tool_calls",
+      "content_chars": 0,
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tool_calls_sha256": "c0a26d567a4600efbed7b367e7a840dc10cf57d68c0f642b96c4198030afb750",
+      "usage": {
+        "prompt_tokens": 5398,
+        "completion_tokens": 364,
+        "cached_tokens": 1829
+      },
+      "response_id": "chatcmpl-P8EBkNwQpOSY50wzKLMP7Z9NbO2dOdUL",
+      "matches_archived": true,
+      "matches_archived_strict": false,
+      "archived_response_present": true,
+      "archived_finish_reason": "tool_calls",
+      "archived_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "archived_tool_calls_sha256": "c33309b0422ef9cb5041cf2ee01ae34aa18e784be8d94a36adc8d3f85bef6f00",
+      "archived_content_chars": 0,
+      "request_bytes": 19951
+    },
+    {
+      "turn": 4,
+      "turn_dir": "turn-04",
+      "request_file": "G:\\codexprojs\\2026-12-28\\arete-turing\\outputs\\Qwen4\\workorder-repair\\build\\Pi\\turn-04\\request.json",
+      "messages": 12,
+      "status": 200,
+      "error": null,
+      "wall_s": 10.279,
+      "timings": {
+        "prompt_n": 437,
+        "cache_n": 5394,
+        "prompt_ms": 2620.052,
+        "predicted_n": 285,
+        "predicted_ms": 7639.372,
+        "predicted_per_second": 37.175830683464554
+      },
+      "finish_reason": "tool_calls",
+      "content_chars": 0,
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tool_calls_sha256": "aea6d53b64588267cebfe55b9956d03967b270e59f4cead5fe1db698e5d06591",
+      "usage": {
+        "prompt_tokens": 5831,
+        "completion_tokens": 285,
+        "cached_tokens": 5394
+      },
+      "response_id": "chatcmpl-hUQz8IWVvJZXcKgaIAv92ATAiBUcvqrT",
+      "matches_archived": true,
+      "matches_archived_strict": false,
+      "archived_response_present": true,
+      "archived_finish_reason": "tool_calls",
+      "archived_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "archived_tool_calls_sha256": "df078fd4dedcd9321adf46779171906bf4e179c8abc84d6dbe6e2b5507eb0dfb",
+      "archived_content_chars": 0,
+      "request_bytes": 21430
+    }
+  ],
+  "summary": {
+    "calls": 4,
+    "attempted": 4,
+    "ok": 4,
+    "errors": 0,
+    "skipped": 0,
+    "sum_prompt_n": 5798,
+    "sum_cache_n": 8855,
+    "sum_prompt_ms": 29059.451,
+    "sum_predicted_n": 788,
+    "sum_predicted_ms": 20774.944,
+    "total_wall_s": 50.371,
+    "cache_hit_rate": 0.6043,
+    "comparable": 4,
+    "exact_match_content": 4,
+    "exact_match_strict": 0
+  }
+}

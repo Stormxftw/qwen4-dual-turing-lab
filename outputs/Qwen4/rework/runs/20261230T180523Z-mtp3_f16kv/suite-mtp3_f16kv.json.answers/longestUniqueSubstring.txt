@@ -1,0 +1,17 @@
+function longestUniqueSubstring(s) {
+  if (!s || s.length === 0) return 0;
+  const seen = new Map();
+  let maxLen = 0;
+  let left = 0;
+  for (let right = 0; right < s.length; right++) {
+    const ch = s.charCodeAt(right);
+    if (seen.has(ch) && seen.get(ch) >= left) {
+      left = seen.get(ch) + 1;
+    }
+    seen.set(ch, right);
+    if (right - left + 1 > maxLen) {
+      maxLen = right - left + 1;
+    }
+  }
+  return maxLen;
+}

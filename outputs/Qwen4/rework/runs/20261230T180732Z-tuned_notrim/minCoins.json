@@ -1,0 +1,75 @@
+{
+  "payload": {
+    "model": "qwen4-35b-a3b-ud-q3-k-xl",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write one plain JavaScript function. minCoins(coins, total) returns the fewest coins needed to make the nonnegative integer total exactly, or -1 if impossible. Denominations are positive integers, unsorted, possibly duplicated. Unlimited copies. Use dynamic programming. Do not mutate inputs. Return only function source without tests, imports, exports, prose or Markdown."
+      }
+    ],
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 768,
+    "cache_prompt": false,
+    "stream": false,
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "reply": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "function minCoins(coins, total) {\n  const dp = new Array(total + 1).fill(Infinity);\n  dp[0] = 0;\n  for (let i = 1; i <= total; i++) {\n    for (let j = 0; j < coins.length; j++) {\n      if (coins[j] <= i && dp[i - coins[j]] + 1 < dp[i]) {\n        dp[i] = dp[i - coins[j]] + 1;\n      }\n    }\n  }\n  return dp[total] === Infinity ? -1 : dp[total];\n}"
+        }
+      }
+    ],
+    "created": 1798654125,
+    "model": "qwen4-35b-a3b-ud-q3-k-xl",
+    "system_fingerprint": "b13743-7635c1fd4",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 139,
+      "prompt_tokens": 97,
+      "total_tokens": 236,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-NpFl7jXo9f1MUv7UGGjGJBXBskhYxfgO",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 97,
+      "prompt_ms": 873.258,
+      "prompt_per_token_ms": 9.002659793814434,
+      "prompt_per_second": 111.07828385196585,
+      "predicted_n": 139,
+      "predicted_ms": 4028.272,
+      "predicted_per_token_ms": 29.190376811594202,
+      "predicted_per_second": 34.257865407301196
+    }
+  },
+  "wall": 4.953666499990504,
+  "row": {
+    "name": "minCoins",
+    "tps": 34.257865407301196,
+    "prompt_tps": 111.07828385196585,
+    "prompt_n": 97,
+    "predicted_n": 139,
+    "prompt_ms": 873.258,
+    "predicted_ms": 4028.272,
+    "cache_n": 0,
+    "wall": 4.953666499990504,
+    "exact": true,
+    "finish": "stop",
+    "sha": "fb4c744f5d2caad8213389c4118cc88e7a02474838d3e865bc3c0cdc4e8c12da",
+    "grade": {
+      "returncode": 0,
+      "output": "8/8 passed\n",
+      "error": ""
+    }
+  }
+}

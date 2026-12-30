@@ -1,0 +1,25 @@
+```javascript
+function minMeetingRooms(intervals) {
+  const valid = intervals.filter(iv => iv[0] < iv[1]);
+  if (valid.length === 0) return 0;
+  const sorted = valid.slice().sort((a, b) => a[0] - b[0]);
+  const endTimes = [];
+  let maxRooms = 0;
+  for (let i = 0; i < sorted.length; i++) {
+    let idx = endTimes.length;
+    for (let j = 0; j < endTimes.length; j++) {
+      if (endTimes[j] <= sorted[i][0]) {
+        idx = j;
+        break;
+      }
+    }
+    if (idx === endTimes.length) {
+      endTimes.push(sorted[i][1]);
+    } else {
+      endTimes[idx] = sorted[i][1];
+    }
+    if (endTimes.length > maxRooms) maxRooms = endTimes.length;
+  }
+  return maxRooms;
+}
+```

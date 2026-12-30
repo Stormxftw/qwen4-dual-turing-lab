@@ -1,0 +1,75 @@
+{
+  "payload": {
+    "model": "qwen4-35b-a3b-ud-q3-k-xl",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write one plain JavaScript function. lowerBound(a, x) returns the first index whose value is >= x in an ascending array of integers, or the length if none. Duplicates allowed. Use O(log n) time. Do not mutate inputs. Return only function source without tests, imports, exports, prose or Markdown."
+      }
+    ],
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 768,
+    "cache_prompt": false,
+    "stream": false,
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "reply": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "function lowerBound(a, x) {\n  let lo = 0;\n  let hi = a.length;\n  while (lo < hi) {\n    const mid = (lo + hi) >>> 1;\n    if (a[mid] < x) {\n      lo = mid + 1;\n    } else {\n      hi = mid;\n    }\n  }\n  return lo;\n}"
+        }
+      }
+    ],
+    "created": 1798654180,
+    "model": "qwen4-35b-a3b-ud-q3-k-xl",
+    "system_fingerprint": "b13743-7635c1fd4",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 92,
+      "prompt_tokens": 88,
+      "total_tokens": 180,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-aSZxGmBUsQ4Vf34yrThc3SMQUkkmQMXw",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 88,
+      "prompt_ms": 651.243,
+      "prompt_per_token_ms": 7.400488636363637,
+      "prompt_per_second": 135.12621248904017,
+      "predicted_n": 92,
+      "predicted_ms": 2616.853,
+      "predicted_per_token_ms": 28.756626373626375,
+      "predicted_per_second": 34.774593758227915
+    }
+  },
+  "wall": 3.315277600020636,
+  "row": {
+    "name": "lowerBound",
+    "tps": 34.774593758227915,
+    "prompt_tps": 135.12621248904017,
+    "prompt_n": 88,
+    "predicted_n": 92,
+    "prompt_ms": 651.243,
+    "predicted_ms": 2616.853,
+    "cache_n": 0,
+    "wall": 3.315277600020636,
+    "exact": true,
+    "finish": "stop",
+    "sha": "11881c6b65e67c1cbf6cf4a809d102de55e55018e301199960e8e25ae0dd553a",
+    "grade": {
+      "returncode": 0,
+      "output": "8/8 passed\n",
+      "error": ""
+    }
+  }
+}

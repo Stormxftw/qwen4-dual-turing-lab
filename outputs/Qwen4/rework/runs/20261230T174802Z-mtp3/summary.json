@@ -1,0 +1,134 @@
+{
+  "variant": "mtp3",
+  "load_seconds": 25.14000000001397,
+  "rows": [
+    {
+      "name": "warmup",
+      "tps": 43.39694382038607,
+      "prompt_tps": 17.295790818846058,
+      "prompt_n": 183,
+      "predicted_n": 412,
+      "prompt_ms": 10580.609,
+      "predicted_ms": 9470.713,
+      "cache_n": 0,
+      "wall": 20.075410399993416,
+      "exact": true,
+      "finish": "stop",
+      "sha": "13366523a67ec6c67059a73ad8ad456998b41777e59f09ec9d7314c8a1113e76"
+    },
+    {
+      "name": "lowerBound",
+      "tps": 56.09050418583092,
+      "prompt_tps": 79.23024218344142,
+      "prompt_n": 88,
+      "predicted_n": 92,
+      "prompt_ms": 1110.687,
+      "predicted_ms": 1622.378,
+      "cache_n": 0,
+      "wall": 2.7822526000090875,
+      "exact": true,
+      "finish": "stop",
+      "sha": "11881c6b65e67c1cbf6cf4a809d102de55e55018e301199960e8e25ae0dd553a",
+      "grade": {
+        "returncode": 0,
+        "output": "8/8 passed\n",
+        "error": ""
+      }
+    },
+    {
+      "name": "unpack",
+      "tps": 50.792570954463656,
+      "prompt_tps": 90.67706652202705,
+      "prompt_n": 109,
+      "predicted_n": 222,
+      "prompt_ms": 1202.068,
+      "predicted_ms": 4351.03,
+      "cache_n": 0,
+      "wall": 5.596501899999566,
+      "exact": false,
+      "finish": "stop",
+      "sha": "27e7144dd42ba1d147f8d90ea15e3449de5c70ac8ce9293a7b3cd75047277e8d",
+      "grade": {
+        "returncode": 1,
+        "output": "9/12 passed\n",
+        "error": "[\"1a2b\"] Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ 'aaaaaaaaaabbbbbbbbbbbbbbbbbbbb'\n- 'abb'\n\n[\"99a1z\"] Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaazzzzzzzzzz'\n- 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaz'\n\n[\"2a1a\"] Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa'\n- 'aaa'\n      ^\n\n"
+      }
+    },
+    {
+      "name": "retryIds",
+      "tps": 54.484197509953724,
+      "prompt_tps": 92.61487195085964,
+      "prompt_n": 102,
+      "predicted_n": 93,
+      "prompt_ms": 1101.335,
+      "predicted_ms": 1688.563,
+      "cache_n": 0,
+      "wall": 2.8372618000139482,
+      "exact": false,
+      "finish": "stop",
+      "sha": "5719116172e90190c92d0e2f99d9a5fb794e5114cbd3dac705b120f5ab3f08d2",
+      "grade": {
+        "returncode": 0,
+        "output": "8/8 passed\n",
+        "error": ""
+      }
+    },
+    {
+      "name": "rotate",
+      "tps": 50.53837635684332,
+      "prompt_tps": 82.79916372844635,
+      "prompt_n": 84,
+      "predicted_n": 125,
+      "prompt_ms": 1014.503,
+      "predicted_ms": 2453.581,
+      "cache_n": 0,
+      "wall": 3.516741600004025,
+      "exact": true,
+      "finish": "stop",
+      "sha": "7528f408fff73063ba95d7b06705c60e4208e3ef9b17b2e7bd31996cf93e0376",
+      "grade": {
+        "returncode": 0,
+        "output": "8/8 passed\n",
+        "error": ""
+      }
+    },
+    {
+      "name": "minCoins",
+      "tps": 52.623972354873196,
+      "prompt_tps": 98.50615917376689,
+      "prompt_n": 97,
+      "predicted_n": 139,
+      "prompt_ms": 984.71,
+      "predicted_ms": 2622.379,
+      "cache_n": 0,
+      "wall": 3.657620800018776,
+      "exact": true,
+      "finish": "stop",
+      "sha": "fb4c744f5d2caad8213389c4118cc88e7a02474838d3e865bc3c0cdc4e8c12da",
+      "grade": {
+        "returncode": 0,
+        "output": "8/8 passed\n",
+        "error": ""
+      }
+    },
+    {
+      "name": "schedule",
+      "tps": 53.292704669594954,
+      "prompt_tps": 120.76147035998795,
+      "prompt_n": 183,
+      "predicted_n": 412,
+      "prompt_ms": 1515.384,
+      "predicted_ms": 7712.125,
+      "cache_n": 0,
+      "wall": 9.311759100004565,
+      "exact": true,
+      "finish": "stop",
+      "sha": "13366523a67ec6c67059a73ad8ad456998b41777e59f09ec9d7314c8a1113e76",
+      "grade": {
+        "returncode": 0,
+        "output": "PASS empty day\nPASS overlaps and touching\nPASS clipped ends and short gaps\nPASS inclusive minimum\nPASS out of range and invalid bookings\nPASS fully booked\nPASS reversed day\nPASS duplicates and nested booking\n8/8 passed\n",
+        "error": ""
+      }
+    }
+  ]
+}

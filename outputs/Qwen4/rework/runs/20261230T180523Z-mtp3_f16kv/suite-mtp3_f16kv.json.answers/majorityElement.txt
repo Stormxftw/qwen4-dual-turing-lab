@@ -1,0 +1,13 @@
+```javascript
+function majorityElement(nums) {
+  if (nums.length === 0) return null;
+  const count = new Map();
+  for (let i = 0; i < nums.length; i++) {
+    const val = nums[i];
+    const c = (count.get(val) || 0) + 1;
+    count.set(val, c);
+    if (c > nums.length / 2) return val;
+  }
+  return null;
+}
+```

@@ -1,0 +1,29 @@
+## Archived totals
+
+| Session | Calls | Summary calls | Input tok | Output tok | Prefill s | Decode s | Infer s | Wall s |
+|---|---|---|---|---|---|---|---|---|
+| workorder-cross/interrupted-Oppi | 3 (+1 aborted) | 0 (+1 aborted) | 7,447 | 740 | 64.778 | 32.406 | 97.184 | - |
+| workorder-cross/Oppi | 3 | 0 | 7,447 | 635 | 51.690 | 20.851 | 72.541 | 113.032 |
+| workorder-cross/Pi | 18 | 4 | 69,351 | 7,312 | 351.481 | 231.318 | 582.798 | 616.609 |
+| workorder-repair/Oppi | 3 | 0 | 8,838 | 1,126 | 53.965 | 29.705 | 83.670 | 109.984 |
+| workorder-repair/Pi | 4 | 0 | 14,653 | 983 | 81.796 | 26.113 | 107.908 | 139.953 |
+
+## Prefix structure and expected cache_prompt=true behaviour (estimates)
+
+| Session | Full-prefix continuations | Resets | Partial | Est. cached tok | Est. uncached tok | Est. hit | Est. prefill saved s | Est. prefill left s |
+|---|---|---|---|---|---|---|---|---|
+| workorder-cross/interrupted-Oppi | 2/2 | 0 | 0 | 2,649 | 4,798 | 35.6% | 17.954 | 46.824 |
+| workorder-cross/Oppi | 2/2 | 0 | 0 | 2,649 | 4,798 | 35.6% | 14.265 | 37.426 |
+| workorder-cross/Pi | 9/17 | 8 | 0 | 36,951 | 32,400 | 53.3% | 172.257 | 179.224 |
+| workorder-repair/Oppi | 2/2 | 0 | 0 | 2,649 | 6,189 | 30.0% | 13.046 | 40.919 |
+| workorder-repair/Pi | 3/3 | 0 | 0 | 9,287 | 5,366 | 63.4% | 44.430 | 37.366 |
+
+Estimates: continuation turn reuses min(prompt_n, prev prompt_n + prev predicted_n - 1);
+reset/summary/rebuild turns reuse 0; saved ms = prompt_ms * cached/prompt_n (linear, rough).
+
+## Demo picks
+
+- short: workorder-repair/Pi - 4 calls, 14653 input tokens, 81.796 s archived prefill, 3 full-prefix continuations, 0 summary calls, est. hit 63.4%
+- long: workorder-cross/Pi - 18 calls, 69351 input tokens, 351.481 s archived prefill, 9 full-prefix continuations, 4 summary calls, est. hit 53.3%
+
+wrote G:\codexprojs\2026-12-28\arete-turing\outputs\Qwen4\rework\cache\expected_report.json

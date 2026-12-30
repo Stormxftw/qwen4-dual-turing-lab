@@ -1,0 +1,14 @@
+```javascript
+function countPairs(nums, target) {
+  const count = {};
+  let pairs = 0;
+  for (let i = 0; i < nums.length; i++) {
+    const complement = target - nums[i];
+    if (count[complement]) {
+      pairs += count[complement];
+    }
+    count[nums[i]] = (count[nums[i]] || 0) + 1;
+  }
+  return pairs;
+}
+```

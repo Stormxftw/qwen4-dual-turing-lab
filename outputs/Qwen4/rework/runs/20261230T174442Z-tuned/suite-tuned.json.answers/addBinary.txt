@@ -1,0 +1,20 @@
+```javascript
+function addBinary(a, b) {
+  if (typeof a !== 'string' || typeof b !== 'string') return null;
+  if (a.length === 0 || b.length === 0) return null;
+  if (!/^[01]+$/.test(a) || !/^[01]+$/.test(b)) return null;
+
+  let i = a.length - 1;
+  let j = b.length - 1;
+  let carry = 0;
+  let result = '';
+
+  while (i >= 0 || j >= 0 || carry) {
+    const sum = carry + (i >= 0 ? +a[i--] : 0) + (j >= 0 ? +b[j--] : 0);
+    result = (sum & 1) + result;
+    carry = sum >> 1;
+  }
+
+  return result || '0';
+}
+```

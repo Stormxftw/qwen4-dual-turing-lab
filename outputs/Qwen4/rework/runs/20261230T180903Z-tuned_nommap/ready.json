@@ -1,0 +1,29 @@
+{
+  "seconds": 19.56199999997625,
+  "gpu": [
+    {
+      "index": "0",
+      "name": "NVIDIA GeForce RTX 2070 SUPER",
+      "pci.bus_id": "00000000:01:00.0",
+      "memory.total": "8192",
+      "memory.used": "7476",
+      "memory.free": "514",
+      "utilization.gpu": "20",
+      "temperature.gpu": "53.00",
+      "clocks.sm": "1140",
+      "clocks.mem": "7000"
+    },
+    {
+      "index": "1",
+      "name": "NVIDIA GeForce RTX 2080",
+      "pci.bus_id": "00000000:03:00.0",
+      "memory.total": "8192",
+      "memory.used": "7202",
+      "memory.free": "788",
+      "utilization.gpu": "20",
+      "temperature.gpu": "45.00",
+      "clocks.sm": "1515",
+      "clocks.mem": "6800"
+    }
+  ]
+}

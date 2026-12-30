@@ -1,0 +1,21 @@
+session : G:\codexprojs\2026-12-28\arete-turing\outputs\Qwen4\workorder-repair\build\Pi
+mode    : off (cache_prompt=false) -> http://127.0.0.1:18999/v1/chat/completions
+model   : qwen4-35b-a3b-ud-q3-k-xl   turns: 4   timeout: 1800.0s
+[off] turn-01: HTTP 200 wall=0.02s prompt_n=1509 cache_n=0 prompt_ms=2313.5 predicted_n=16 finish=stop content_sha256=05db393b0582 archived_match=False
+[off] turn-02: HTTP 200 wall=0.01s prompt_n=1643 cache_n=0 prompt_ms=2514.5 predicted_n=16 finish=stop content_sha256=05db393b0582 archived_match=False
+[off] turn-03: HTTP 200 wall=0.00s prompt_n=4609 cache_n=0 prompt_ms=6963.5 predicted_n=16 finish=stop content_sha256=05db393b0582 archived_match=False
+[off] turn-04: HTTP 200 wall=0.01s prompt_n=4934 cache_n=0 prompt_ms=7451.0 predicted_n=16 finish=stop content_sha256=05db393b0582 archived_match=False
+------------------------------------------------------------------------
+SUMMARY mode=off session=build/Pi
+  calls=4 ok=4 errors=0 skipped=0
+  sum prompt_n (uncached processed tokens) = 12695
+  sum cache_n  (reused cached tokens)      = 0
+  sum prompt_ms                            = 19242.500  (19.242 s)
+  sum predicted_n                          = 64  sum predicted_ms = 1280.000
+  cache hit rate (cache_n / prompt+cache)  = 0.0
+  total wall (client, all calls)           = 0.048 s
+  exact-match content hash                 = 0 / 4 comparable
+  exact-match content+tools+finish         = 0 / 4 comparable
+  wrote G:\codexprojs\2026-12-28\arete-turing\outputs\Qwen4\rework\cache\mock_test\repair-Pi-off.mock.json
+
+--- stderr ---

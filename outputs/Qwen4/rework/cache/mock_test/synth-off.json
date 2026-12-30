@@ -1,0 +1,179 @@
+{
+  "schema": "qwen4-cache-replay/1",
+  "meta": {
+    "session": "G:\\codexprojs\\2026-12-28\\arete-turing\\outputs\\Qwen4\\rework\\cache\\mock_test\\synth_session",
+    "session_name": "mock_test/synth_session",
+    "mode": "off",
+    "cache_prompt": false,
+    "cache_reuse": null,
+    "base_url": "http://127.0.0.1:18999/v1",
+    "model": "qwen4-35b-a3b-ud-q3-k-xl",
+    "timeout_s": 1800.0,
+    "stop_on_error": false,
+    "cold_start": {
+      "requested": false
+    },
+    "started_at": "2026-12-30T17:40:29+00:00",
+    "finished_at": "2026-12-30T17:40:29+00:00",
+    "wall_s": 0.047
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "turn_dir": "turn-01",
+      "request_file": "G:\\codexprojs\\2026-12-28\\arete-turing\\outputs\\Qwen4\\rework\\cache\\mock_test\\synth_session\\turn-01\\request.json",
+      "messages": 2,
+      "status": 200,
+      "error": null,
+      "wall_s": 0.007,
+      "timings": {
+        "prompt_n": 289,
+        "cache_n": 0,
+        "prompt_ms": 483.5,
+        "predicted_n": 16,
+        "predicted_ms": 320.0,
+        "predicted_per_second": 50.0
+      },
+      "finish_reason": "stop",
+      "content_chars": 12,
+      "content_sha256": "05db393b05821f1a536ec7e7a4094abc67c6293b6489db31d70defcfa60f6a8a",
+      "tool_calls_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "usage": {
+        "prompt_tokens": 289,
+        "completion_tokens": 16,
+        "cached_tokens": 0
+      },
+      "response_id": "chatcmpl-mock-6",
+      "matches_archived": true,
+      "matches_archived_strict": true,
+      "archived_response_present": true,
+      "archived_finish_reason": "stop",
+      "archived_content_sha256": "05db393b05821f1a536ec7e7a4094abc67c6293b6489db31d70defcfa60f6a8a",
+      "archived_tool_calls_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "archived_content_chars": 12,
+      "request_bytes": 1414
+    },
+    {
+      "turn": 2,
+      "turn_dir": "turn-02",
+      "request_file": "G:\\codexprojs\\2026-12-28\\arete-turing\\outputs\\Qwen4\\rework\\cache\\mock_test\\synth_session\\turn-02\\request.json",
+      "messages": 4,
+      "status": 200,
+      "error": null,
+      "wall_s": 0.013,
+      "timings": {
+        "prompt_n": 448,
+        "cache_n": 0,
+        "prompt_ms": 722.0,
+        "predicted_n": 16,
+        "predicted_ms": 320.0,
+        "predicted_per_second": 50.0
+      },
+      "finish_reason": "stop",
+      "content_chars": 12,
+      "content_sha256": "05db393b05821f1a536ec7e7a4094abc67c6293b6489db31d70defcfa60f6a8a",
+      "tool_calls_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "usage": {
+        "prompt_tokens": 448,
+        "completion_tokens": 16,
+        "cached_tokens": 0
+      },
+      "response_id": "chatcmpl-mock-7",
+      "matches_archived": true,
+      "matches_archived_strict": true,
+      "archived_response_present": true,
+      "archived_finish_reason": "stop",
+      "archived_content_sha256": "05db393b05821f1a536ec7e7a4094abc67c6293b6489db31d70defcfa60f6a8a",
+      "archived_tool_calls_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "archived_content_chars": 12,
+      "request_bytes": 2101
+    },
+    {
+      "turn": 3,
+      "turn_dir": "turn-03",
+      "request_file": "G:\\codexprojs\\2026-12-28\\arete-turing\\outputs\\Qwen4\\rework\\cache\\mock_test\\synth_session\\turn-03\\request.json",
+      "messages": 6,
+      "status": 200,
+      "error": null,
+      "wall_s": 0.012,
+      "timings": {
+        "prompt_n": 855,
+        "cache_n": 0,
+        "prompt_ms": 1332.5,
+        "predicted_n": 16,
+        "predicted_ms": 320.0,
+        "predicted_per_second": 50.0
+      },
+      "finish_reason": "stop",
+      "content_chars": 12,
+      "content_sha256": "05db393b05821f1a536ec7e7a4094abc67c6293b6489db31d70defcfa60f6a8a",
+      "tool_calls_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "usage": {
+        "prompt_tokens": 855,
+        "completion_tokens": 16,
+        "cached_tokens": 0
+      },
+      "response_id": "chatcmpl-mock-8",
+      "matches_archived": true,
+      "matches_archived_strict": true,
+      "archived_response_present": true,
+      "archived_finish_reason": "stop",
+      "archived_content_sha256": "05db393b05821f1a536ec7e7a4094abc67c6293b6489db31d70defcfa60f6a8a",
+      "archived_tool_calls_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "archived_content_chars": 12,
+      "request_bytes": 3829
+    },
+    {
+      "turn": 4,
+      "turn_dir": "turn-04",
+      "request_file": "G:\\codexprojs\\2026-12-28\\arete-turing\\outputs\\Qwen4\\rework\\cache\\mock_test\\synth_session\\turn-04\\request.json",
+      "messages": 8,
+      "status": 200,
+      "error": null,
+      "wall_s": 0.012,
+      "timings": {
+        "prompt_n": 887,
+        "cache_n": 0,
+        "prompt_ms": 1380.5,
+        "predicted_n": 16,
+        "predicted_ms": 320.0,
+        "predicted_per_second": 50.0
+      },
+      "finish_reason": "stop",
+      "content_chars": 12,
+      "content_sha256": "05db393b05821f1a536ec7e7a4094abc67c6293b6489db31d70defcfa60f6a8a",
+      "tool_calls_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "usage": {
+        "prompt_tokens": 887,
+        "completion_tokens": 16,
+        "cached_tokens": 0
+      },
+      "response_id": "chatcmpl-mock-9",
+      "matches_archived": null,
+      "matches_archived_strict": null,
+      "archived_response_present": false,
+      "archived_finish_reason": null,
+      "archived_content_sha256": null,
+      "archived_tool_calls_sha256": null,
+      "archived_content_chars": null,
+      "request_bytes": 4058
+    }
+  ],
+  "summary": {
+    "calls": 4,
+    "attempted": 4,
+    "ok": 4,
+    "errors": 0,
+    "skipped": 0,
+    "sum_prompt_n": 2479,
+    "sum_cache_n": 0,
+    "sum_prompt_ms": 3918.5,
+    "sum_predicted_n": 64,
+    "sum_predicted_ms": 1280.0,
+    "total_wall_s": 0.047,
+    "cache_hit_rate": 0.0,
+    "comparable": 3,
+    "exact_match_content": 3,
+    "exact_match_strict": 3
+  }
+}

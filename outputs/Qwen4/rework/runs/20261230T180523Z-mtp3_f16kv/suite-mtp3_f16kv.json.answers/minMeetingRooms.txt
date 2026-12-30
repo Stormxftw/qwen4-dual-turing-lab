@@ -1,0 +1,23 @@
+```javascript
+function minMeetingRooms(intervals) {
+  const valid = intervals.filter(iv => iv[0] < iv[1]);
+  if (valid.length === 0) return 0;
+  const starts = valid.map(iv => iv[0]).sort((a, b) => a - b);
+  const ends = valid.map(iv => iv[1]).sort((a, b) => a - b);
+  let rooms = 0;
+  let maxRooms = 0;
+  let i = 0;
+  let j = 0;
+  while (i < starts.length) {
+    if (starts[i] < ends[j]) {
+      rooms++;
+      i++;
+      if (rooms > maxRooms) maxRooms = rooms;
+    } else {
+      rooms--;
+      j++;
+    }
+  }
+  return maxRooms;
+}
+```

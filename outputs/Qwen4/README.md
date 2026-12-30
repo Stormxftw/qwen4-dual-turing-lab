@@ -73,9 +73,17 @@ Next milestone — compare a manual GPU placement against this baseline with the
 
 [Start-Qwen4-Turing.cmd](Start-Qwen4-Turing.cmd) had the fastest measured six-task run. [Start-Qwen4-Fast.cmd](Start-Qwen4-Fast.cmd) adds a GGUF layout check, GPU check and a real preflight request to the same placement. Wait for FAST READY. Both serve http://127.0.0.1:18988/v1 and use qwen4-35b-a3b-ud-q3-k-xl. Run only one at a time. [Measurements, failed candidates and reproduction](delivery/README.md).
 
+## MTP fast profile and prompt caching (30 December 2026 rework)
+
+[MTP fast profile report](rework/REPORT.md) - [Protocol](rework/PROTOCOL.md) - [MTP source notes](rework/analysis/mtp_notes.md). The earlier exact-match gate shelved MTP-3 at 65 tokens/s because one knife-edge `unpack` prompt flipped. On a new 20-task / 220-test functional suite, tuned and MTP-3 both scored 19/20 tasks and 218/220 tests (same single `addBinary` failure); MTP-3 cut suite wall from 109.4 s to 79.1 s and raised mean decode from 35.2 to 51.8 tokens/s. MTP-3 with F16 KV passed the archived six-prompt set functionally (52/52 tests) at 51.5 tokens/s.
+
+[Start-Qwen4-MTP.cmd](Start-Qwen4-MTP.cmd) is the fast 4K interactive profile (MTP-3 + F16 KV). Keep [Start-Qwen4-Turing.cmd](Start-Qwen4-Turing.cmd) as the exact-output fallback. Greedy text can still differ on knife-edge prompts even when functional tests pass.
+
+Prompt caching is the larger win for 8K agent work: replaying the archived four-call Pi repair session with `cache_prompt: true` cut uncached prompt tokens from 14,653 to 5,798, prefill time from 85.7 s to 29.1 s, and wall time from 112.6 s to 50.4 s at a 60.4% hit rate. Four of eighteen cached crossover turns produced different text, so a controlled agent trial is the next step before making caching the default.
+
 ## Separate runtime evaluation
 
-[Benchmark report](engine/REPORT.md) · [Build and reproduce](engine/README.md) · [Lab launcher](Start-Qwen4-Lab.cmd). The 50 tokens/s quality requirement remains open. Retain Start-Qwen4-Turing.cmd for ordinary use.
+[Benchmark report](engine/REPORT.md) - [Build and reproduce](engine/README.md) - [Lab launcher](Start-Qwen4-Lab.cmd). The earlier 50 tokens/s quality question is revisited by the 30 December [MTP fast profile](rework/REPORT.md); the engine report remains the record of its own runs.
 
 [Supervised local app trial — Bench Repair](workbench/README.md) · [Launch the reviewed app](workbench/Start-Bench-Repair.cmd)
 

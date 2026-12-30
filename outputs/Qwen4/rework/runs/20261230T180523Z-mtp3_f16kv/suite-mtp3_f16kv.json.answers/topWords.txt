@@ -1,0 +1,17 @@
+```javascript
+function topWords(text, k) {
+  if (k <= 0) return [];
+  const matches = text.match(/[A-Za-z]+/g);
+  if (!matches) return [];
+  const freq = {};
+  for (const w of matches) {
+    const lower = w.toLowerCase();
+    freq[lower] = (freq[lower] || 0) + 1;
+  }
+  const sorted = Object.keys(freq).sort((a, b) => {
+    if (freq[b] !== freq[a]) return freq[b] - freq[a];
+    return a < b ? -1 : a > b ? 1 : 0;
+  });
+  return sorted.slice(0, k);
+}
+```

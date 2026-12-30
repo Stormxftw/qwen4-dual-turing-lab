@@ -1,0 +1,8 @@
+```javascript
+function rot13(s) {
+  return s.replace(/[A-Za-z]/g, function(c) {
+    var base = c <= 'Z' ? 65 : 97;
+    return String.fromCharCode((c.charCodeAt(0) - base + 13) % 26 + base);
+  });
+}
+```
