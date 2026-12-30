@@ -1,0 +1,17 @@
+0.00.178.464 I srv  llama_server: initializing ...
+0.00.178.482 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.178.707 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.186.085 I srv    load_model: loading model 'G:\codexprojs\2026-12-28\arete-turing\work\models\UD-Q3_K_XL\Qwen4-35B-A3B-UD-Q3_K_XL-00001-of-00002.gguf'
+0.00.796.599 W llama_model_loader: tensor overrides to CPU are used with mmap enabled - consider using --load-mode none for better performance
+0.18.638.313 I cmn          init: llama threadpool init, n_threads = 6
+0.20.199.403 I common_speculative_init_result: creating MTP draft context against the target model 'G:\codexprojs\2026-12-28\arete-turing\work\models\UD-Q3_K_XL\Qwen4-35B-A3B-UD-Q3_K_XL-00001-of-00002.gguf'
+0.20.549.549 I srv    load_model: initializing, n_slots = 1, n_ctx_slot = 4096, kv_unified = 'false'
+0.20.782.787 I srv    load_model: prompt sharing between slots is disabled: single slot
+0.20.803.186 W srv          init: chat template supports preserving reasoning, it is enabled by default (may use more tokens, disable via --no-reasoning-preserve)
+0.20.803.491 I srv  server_run_i: model loaded
+0.20.804.817 I srv  server_on_li: listening on http://localhost:18988
+0.23.177.637 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+0.23.177.864 I slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+0.30.797.976 I slot print_timing: id  0 | task 0 | prompt processing, n_tokens =    104, progress = 0.95, t =   7.06 s / 14.74 tokens per second
+0.30.836.646 I slot print_timing: id  0 | task 0 | prompt processing, n_tokens =    105, progress = 0.96, t =   7.65 s / 13.72 tokens per second
+G:\codexprojs\2026-12-28\arete-turing\work\engine\llama.cpp-7635c1fd4\src\llama-context.cpp:3347: GGML_ASSERT(n_outputs_max <= cparams.n_outputs_max) failed

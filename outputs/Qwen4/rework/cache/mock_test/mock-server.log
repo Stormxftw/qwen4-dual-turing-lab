@@ -1,0 +1,18 @@
+mock server listening on http://127.0.0.1:18999/v1 (no model, no GPU)
+mock request #1 path=/v1/chat/completions cache_prompt=True total=3 cache_n=0 prompt_n=3
+mock request #2 path=/v1/chat/completions cache_prompt=True total=289 cache_n=0 prompt_n=289
+mock request #3 path=/v1/chat/completions cache_prompt=True total=448 cache_n=262 prompt_n=186
+mock request #4 path=/v1/chat/completions cache_prompt=True total=855 cache_n=421 prompt_n=434
+mock request #5 path=/v1/chat/completions cache_prompt=True total=887 cache_n=828 prompt_n=59
+mock request #6 path=/v1/chat/completions cache_prompt=False total=289 cache_n=0 prompt_n=289
+mock request #7 path=/v1/chat/completions cache_prompt=False total=448 cache_n=0 prompt_n=448
+mock request #8 path=/v1/chat/completions cache_prompt=False total=855 cache_n=0 prompt_n=855
+mock request #9 path=/v1/chat/completions cache_prompt=False total=887 cache_n=0 prompt_n=887
+mock request #10 path=/v1/chat/completions cache_prompt=False total=1509 cache_n=0 prompt_n=1509
+mock request #11 path=/v1/chat/completions cache_prompt=False total=1643 cache_n=0 prompt_n=1643
+mock request #12 path=/v1/chat/completions cache_prompt=False total=4609 cache_n=0 prompt_n=4609
+mock request #13 path=/v1/chat/completions cache_prompt=False total=4934 cache_n=0 prompt_n=4934
+mock request #14 path=/v1/chat/completions cache_prompt=True total=1509 cache_n=797 prompt_n=712
+mock request #15 path=/v1/chat/completions cache_prompt=True total=1643 cache_n=797 prompt_n=846
+mock request #16 path=/v1/chat/completions cache_prompt=True total=4609 cache_n=931 prompt_n=3678
+mock request #17 path=/v1/chat/completions cache_prompt=True total=4934 cache_n=3897 prompt_n=1037

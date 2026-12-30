@@ -1,0 +1,179 @@
+{
+  "schema": "qwen4-cache-replay/1",
+  "meta": {
+    "session": "G:\\codexprojs\\2026-12-28\\arete-turing\\outputs\\Qwen4\\workorder-repair\\build\\Pi",
+    "session_name": "build/Pi",
+    "mode": "off",
+    "cache_prompt": false,
+    "cache_reuse": null,
+    "base_url": "http://127.0.0.1:18999/v1",
+    "model": "qwen4-35b-a3b-ud-q3-k-xl",
+    "timeout_s": 1800.0,
+    "stop_on_error": false,
+    "cold_start": {
+      "requested": false
+    },
+    "started_at": "2026-12-30T17:40:30+00:00",
+    "finished_at": "2026-12-30T17:40:30+00:00",
+    "wall_s": 0.048
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "turn_dir": "turn-01",
+      "request_file": "G:\\codexprojs\\2026-12-28\\arete-turing\\outputs\\Qwen4\\workorder-repair\\build\\Pi\\turn-01\\request.json",
+      "messages": 2,
+      "status": 200,
+      "error": null,
+      "wall_s": 0.016,
+      "timings": {
+        "prompt_n": 1509,
+        "cache_n": 0,
+        "prompt_ms": 2313.5,
+        "predicted_n": 16,
+        "predicted_ms": 320.0,
+        "predicted_per_second": 50.0
+      },
+      "finish_reason": "stop",
+      "content_chars": 12,
+      "content_sha256": "05db393b05821f1a536ec7e7a4094abc67c6293b6489db31d70defcfa60f6a8a",
+      "tool_calls_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "usage": {
+        "prompt_tokens": 1509,
+        "completion_tokens": 16,
+        "cached_tokens": 0
+      },
+      "response_id": "chatcmpl-mock-10",
+      "matches_archived": false,
+      "matches_archived_strict": false,
+      "archived_response_present": true,
+      "archived_finish_reason": "tool_calls",
+      "archived_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "archived_tool_calls_sha256": "182860c76bfcd88a389f73451d335340d4fd5feb4b803fd2625086592b4d12b7",
+      "archived_content_chars": 0,
+      "request_bytes": 6442
+    },
+    {
+      "turn": 2,
+      "turn_dir": "turn-02",
+      "request_file": "G:\\codexprojs\\2026-12-28\\arete-turing\\outputs\\Qwen4\\workorder-repair\\build\\Pi\\turn-02\\request.json",
+      "messages": 4,
+      "status": 200,
+      "error": null,
+      "wall_s": 0.012,
+      "timings": {
+        "prompt_n": 1643,
+        "cache_n": 0,
+        "prompt_ms": 2514.5,
+        "predicted_n": 16,
+        "predicted_ms": 320.0,
+        "predicted_per_second": 50.0
+      },
+      "finish_reason": "stop",
+      "content_chars": 12,
+      "content_sha256": "05db393b05821f1a536ec7e7a4094abc67c6293b6489db31d70defcfa60f6a8a",
+      "tool_calls_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "usage": {
+        "prompt_tokens": 1643,
+        "completion_tokens": 16,
+        "cached_tokens": 0
+      },
+      "response_id": "chatcmpl-mock-11",
+      "matches_archived": false,
+      "matches_archived_strict": false,
+      "archived_response_present": true,
+      "archived_finish_reason": "tool_calls",
+      "archived_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "archived_tool_calls_sha256": "83da84cfe79fcc53d72bf0752d45f9bef60553ea1df3b6a143c1174b34bb619d",
+      "archived_content_chars": 0,
+      "request_bytes": 7119
+    },
+    {
+      "turn": 3,
+      "turn_dir": "turn-03",
+      "request_file": "G:\\codexprojs\\2026-12-28\\arete-turing\\outputs\\Qwen4\\workorder-repair\\build\\Pi\\turn-03\\request.json",
+      "messages": 9,
+      "status": 200,
+      "error": null,
+      "wall_s": 0.003,
+      "timings": {
+        "prompt_n": 4609,
+        "cache_n": 0,
+        "prompt_ms": 6963.5,
+        "predicted_n": 16,
+        "predicted_ms": 320.0,
+        "predicted_per_second": 50.0
+      },
+      "finish_reason": "stop",
+      "content_chars": 12,
+      "content_sha256": "05db393b05821f1a536ec7e7a4094abc67c6293b6489db31d70defcfa60f6a8a",
+      "tool_calls_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "usage": {
+        "prompt_tokens": 4609,
+        "completion_tokens": 16,
+        "cached_tokens": 0
+      },
+      "response_id": "chatcmpl-mock-12",
+      "matches_archived": false,
+      "matches_archived_strict": false,
+      "archived_response_present": true,
+      "archived_finish_reason": "tool_calls",
+      "archived_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "archived_tool_calls_sha256": "c33309b0422ef9cb5041cf2ee01ae34aa18e784be8d94a36adc8d3f85bef6f00",
+      "archived_content_chars": 0,
+      "request_bytes": 19952
+    },
+    {
+      "turn": 4,
+      "turn_dir": "turn-04",
+      "request_file": "G:\\codexprojs\\2026-12-28\\arete-turing\\outputs\\Qwen4\\workorder-repair\\build\\Pi\\turn-04\\request.json",
+      "messages": 12,
+      "status": 200,
+      "error": null,
+      "wall_s": 0.013,
+      "timings": {
+        "prompt_n": 4934,
+        "cache_n": 0,
+        "prompt_ms": 7451.0,
+        "predicted_n": 16,
+        "predicted_ms": 320.0,
+        "predicted_per_second": 50.0
+      },
+      "finish_reason": "stop",
+      "content_chars": 12,
+      "content_sha256": "05db393b05821f1a536ec7e7a4094abc67c6293b6489db31d70defcfa60f6a8a",
+      "tool_calls_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "usage": {
+        "prompt_tokens": 4934,
+        "completion_tokens": 16,
+        "cached_tokens": 0
+      },
+      "response_id": "chatcmpl-mock-13",
+      "matches_archived": false,
+      "matches_archived_strict": false,
+      "archived_response_present": true,
+      "archived_finish_reason": "tool_calls",
+      "archived_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "archived_tool_calls_sha256": "df078fd4dedcd9321adf46779171906bf4e179c8abc84d6dbe6e2b5507eb0dfb",
+      "archived_content_chars": 0,
+      "request_bytes": 21431
+    }
+  ],
+  "summary": {
+    "calls": 4,
+    "attempted": 4,
+    "ok": 4,
+    "errors": 0,
+    "skipped": 0,
+    "sum_prompt_n": 12695,
+    "sum_cache_n": 0,
+    "sum_prompt_ms": 19242.5,
+    "sum_predicted_n": 64,
+    "sum_predicted_ms": 1280.0,
+    "total_wall_s": 0.048,
+    "cache_hit_rate": 0.0,
+    "comparable": 4,
+    "exact_match_content": 0,
+    "exact_match_strict": 0
+  }
+}

@@ -1,0 +1,18 @@
+```javascript
+function validBrackets(s) {
+  const pairs = { ')': '(', ']': '[', '}': '{' };
+  const openers = new Set(['(', '[', '{']);
+  const stack = [];
+  for (let i = 0; i < s.length; i++) {
+    const ch = s[i];
+    if (openers.has(ch)) {
+      stack.push(ch);
+    } else if (pairs[ch]) {
+      if (stack.pop() !== pairs[ch]) return false;
+    } else {
+      return false;
+    }
+  }
+  return stack.length === 0;
+}
+```

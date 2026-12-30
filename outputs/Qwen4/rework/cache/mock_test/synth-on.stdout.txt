@@ -1,0 +1,22 @@
+session : G:\codexprojs\2026-12-28\arete-turing\outputs\Qwen4\rework\cache\mock_test\synth_session
+mode    : on (cache_prompt=true) -> http://127.0.0.1:18999/v1/chat/completions
+model   : qwen4-35b-a3b-ud-q3-k-xl   turns: 4   timeout: 1800.0s
+[on] cold-start preflight: HTTP 200 ok (uncounted)
+[on] turn-01: HTTP 200 wall=0.01s prompt_n=289 cache_n=0 prompt_ms=483.5 predicted_n=16 finish=stop content_sha256=05db393b0582 archived_match=True
+[on] turn-02: HTTP 200 wall=0.01s prompt_n=186 cache_n=262 prompt_ms=329.0 predicted_n=16 finish=stop content_sha256=05db393b0582 archived_match=True
+[on] turn-03: HTTP 200 wall=0.01s prompt_n=434 cache_n=421 prompt_ms=701.0 predicted_n=16 finish=stop content_sha256=05db393b0582 archived_match=True
+[on] turn-04: HTTP 200 wall=0.01s prompt_n=59 cache_n=828 prompt_ms=138.5 predicted_n=16 finish=stop content_sha256=05db393b0582 archived_match=None
+------------------------------------------------------------------------
+SUMMARY mode=on session=mock_test/synth_session
+  calls=4 ok=4 errors=0 skipped=0
+  sum prompt_n (uncached processed tokens) = 968
+  sum cache_n  (reused cached tokens)      = 1511
+  sum prompt_ms                            = 1652.000  (1.652 s)
+  sum predicted_n                          = 64  sum predicted_ms = 1280.000
+  cache hit rate (cache_n / prompt+cache)  = 0.6095
+  total wall (client, all calls)           = 0.071 s
+  exact-match content hash                 = 3 / 3 comparable
+  exact-match content+tools+finish         = 3 / 3 comparable
+  wrote G:\codexprojs\2026-12-28\arete-turing\outputs\Qwen4\rework\cache\mock_test\synth-on.json
+
+--- stderr ---

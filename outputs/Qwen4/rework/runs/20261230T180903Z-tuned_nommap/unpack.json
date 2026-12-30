@@ -1,0 +1,75 @@
+{
+  "payload": {
+    "model": "qwen4-35b-a3b-ud-q3-k-xl",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write one plain JavaScript function. unpack(s) decodes a string of zero or more groups. Each group is a positive base-10 count (1 through 99, no leading zeros) followed by one lowercase ASCII letter. Repeat each letter by its count. Return null if the entire string does not match the grammar. Do not mutate inputs. Return only function source without tests, imports, exports, prose or Markdown."
+      }
+    ],
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 768,
+    "cache_prompt": false,
+    "stream": false,
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "reply": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "```javascript\nfunction unpack(s) {\n  let i = 0;\n  let result = '';\n  while (i < s.length) {\n    if (i + 1 >= s.length || s[i] < '1' || s[i] > '9') return null;\n    const count = s.charCodeAt(i) - 48;\n    let repeat;\n    if (i + 2 < s.length && s[i + 1] >= '0' && s[i + 1] <= '9') {\n      repeat = count * 10 + (s.charCodeAt(i + 1) - 48);\n      i += 2;\n    } else {\n      repeat = count;\n      i += 1;\n    }\n    if (i >= s.length || s[i] < 'a' || s[i] > 'z') return null;\n    result += s[i].repeat(repeat);\n    i += 1;\n  }\n  return result;\n}\n```"
+        }
+      }
+    ],
+    "created": 1798654188,
+    "model": "qwen4-35b-a3b-ud-q3-k-xl",
+    "system_fingerprint": "b13743-7635c1fd4",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 224,
+      "prompt_tokens": 109,
+      "total_tokens": 333,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-NEz02R87BExMKjhX1B3343fvKy6mtTQh",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 109,
+      "prompt_ms": 671.57,
+      "prompt_per_token_ms": 6.161192660550459,
+      "prompt_per_second": 162.30623762228805,
+      "predicted_n": 224,
+      "predicted_ms": 6995.701,
+      "predicted_per_token_ms": 31.37085650224215,
+      "predicted_per_second": 31.876719716866116
+    }
+  },
+  "wall": 7.7100515000056475,
+  "row": {
+    "name": "unpack",
+    "tps": 31.876719716866116,
+    "prompt_tps": 162.30623762228805,
+    "prompt_n": 109,
+    "predicted_n": 224,
+    "prompt_ms": 671.57,
+    "predicted_ms": 6995.701,
+    "cache_n": 0,
+    "wall": 7.7100515000056475,
+    "exact": true,
+    "finish": "stop",
+    "sha": "3215fb13a1f7d0b41002085c75cc684153454a6972eaf903f848473f11cc4b54",
+    "grade": {
+      "returncode": 0,
+      "output": "12/12 passed\n",
+      "error": ""
+    }
+  }
+}

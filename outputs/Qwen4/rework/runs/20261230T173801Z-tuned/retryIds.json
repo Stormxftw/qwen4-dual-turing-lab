@@ -1,0 +1,75 @@
+{
+  "payload": {
+    "model": "qwen4-35b-a3b-ud-q3-k-xl",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write one plain JavaScript function. retryIds(events) takes an array of [id,status] pairs in chronological order. The id is an arbitrary string and status is 'fail' or 'ok'. Return the ids whose last status is 'fail', in order of their FIRST appearance, once each. Do not mutate inputs. Return only function source without tests, imports, exports, prose or Markdown."
+      }
+    ],
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 768,
+    "cache_prompt": false,
+    "stream": false,
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "reply": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "```javascript\nfunction retryIds(events) {\n  const lastStatus = new Map();\n  for (const [id, status] of events) {\n    lastStatus.set(id, status);\n  }\n  const result = [];\n  const seen = new Set();\n  for (const [id] of events) {\n    if (!seen.has(id) && lastStatus.get(id) === 'fail') {\n      result.push(id);\n      seen.add(id);\n    }\n  }\n  return result;\n}\n```"
+        }
+      }
+    ],
+    "created": 1798652347,
+    "model": "qwen4-35b-a3b-ud-q3-k-xl",
+    "system_fingerprint": "b13743-7635c1fd4",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 117,
+      "prompt_tokens": 102,
+      "total_tokens": 219,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-6rOPsgtLhDggcLOgT2dEcq2qDPYs2wL6",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 102,
+      "prompt_ms": 976.422,
+      "prompt_per_token_ms": 9.572764705882353,
+      "prompt_per_second": 104.46302930495216,
+      "predicted_n": 117,
+      "predicted_ms": 3315.994,
+      "predicted_per_token_ms": 28.586155172413793,
+      "predicted_per_second": 34.98196920742318
+    }
+  },
+  "wall": 4.336070500023197,
+  "row": {
+    "name": "retryIds",
+    "tps": 34.98196920742318,
+    "prompt_tps": 104.46302930495216,
+    "prompt_n": 102,
+    "predicted_n": 117,
+    "prompt_ms": 976.422,
+    "predicted_ms": 3315.994,
+    "cache_n": 0,
+    "wall": 4.336070500023197,
+    "exact": true,
+    "finish": "stop",
+    "sha": "e76192de6b07b51bba2bd61fc2684648522d7e6bf9255ab768722e936a8fcdbe",
+    "grade": {
+      "returncode": 0,
+      "output": "8/8 passed\n",
+      "error": ""
+    }
+  }
+}

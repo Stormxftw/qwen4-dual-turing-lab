@@ -1,0 +1,75 @@
+{
+  "payload": {
+    "model": "qwen4-35b-a3b-ud-q3-k-xl",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write one plain JavaScript function. rotate(grid) returns a new rectangular matrix rotated 90 degrees clockwise. Input is an array of equal-length rows of integers. Return [] for no rows or zero columns. Do not mutate inputs. Return only function source without tests, imports, exports, prose or Markdown."
+      }
+    ],
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 768,
+    "cache_prompt": false,
+    "stream": false,
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "reply": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "function rotate(grid) {\n  if (!grid || grid.length === 0 || grid[0].length === 0) return [];\n  const rows = grid.length;\n  const cols = grid[0].length;\n  const result = [];\n  for (let c = 0; c < cols; c++) {\n    const row = [];\n    for (let r = rows - 1; r >= 0; r--) {\n      row.push(grid[r][c]);\n    }\n    result.push(row);\n  }\n  return result;\n}"
+        }
+      }
+    ],
+    "created": 1798654462,
+    "model": "qwen4-35b-a3b-ud-q3-k-xl",
+    "system_fingerprint": "b13743-7635c1fd4",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 125,
+      "prompt_tokens": 84,
+      "total_tokens": 209,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-d66hpSdE2U8l8W10VuvxfHGJbwS5uuiV",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 84,
+      "prompt_ms": 826.312,
+      "prompt_per_token_ms": 9.837047619047619,
+      "prompt_per_second": 101.65651715090668,
+      "predicted_n": 125,
+      "predicted_ms": 3345.757,
+      "predicted_per_token_ms": 26.981911290322582,
+      "predicted_per_second": 37.0618667165607
+    }
+  },
+  "wall": 4.214661100006197,
+  "row": {
+    "name": "rotate",
+    "tps": 37.0618667165607,
+    "prompt_tps": 101.65651715090668,
+    "prompt_n": 84,
+    "predicted_n": 125,
+    "prompt_ms": 826.312,
+    "predicted_ms": 3345.757,
+    "cache_n": 0,
+    "wall": 4.214661100006197,
+    "exact": true,
+    "finish": "stop",
+    "sha": "7528f408fff73063ba95d7b06705c60e4208e3ef9b17b2e7bd31996cf93e0376",
+    "grade": {
+      "returncode": 0,
+      "output": "8/8 passed\n",
+      "error": ""
+    }
+  }
+}

@@ -1,0 +1,15 @@
+```javascript
+function gcdList(nums) {
+  function gcd(a, b) {
+    while (b) {
+      [a, b] = [b, a % b];
+    }
+    return a;
+  }
+  let result = 0;
+  for (let i = 0; i < nums.length; i++) {
+    result = gcd(result, Math.abs(nums[i]));
+  }
+  return result;
+}
+```

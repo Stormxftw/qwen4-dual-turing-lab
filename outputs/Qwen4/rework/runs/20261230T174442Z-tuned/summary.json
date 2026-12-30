@@ -1,0 +1,134 @@
+{
+  "variant": "tuned",
+  "load_seconds": 22.76600000000326,
+  "rows": [
+    {
+      "name": "warmup",
+      "tps": 32.47471554993679,
+      "prompt_tps": 19.305945967615596,
+      "prompt_n": 183,
+      "predicted_n": 412,
+      "prompt_ms": 9478.945,
+      "predicted_ms": 12656.0,
+      "cache_n": 0,
+      "wall": 22.168304799997713,
+      "exact": true,
+      "finish": "stop",
+      "sha": "13366523a67ec6c67059a73ad8ad456998b41777e59f09ec9d7314c8a1113e76"
+    },
+    {
+      "name": "lowerBound",
+      "tps": 39.89453813084882,
+      "prompt_tps": 93.2352526728322,
+      "prompt_n": 88,
+      "predicted_n": 92,
+      "prompt_ms": 943.849,
+      "predicted_ms": 2281.014,
+      "cache_n": 0,
+      "wall": 3.2720945000182837,
+      "exact": true,
+      "finish": "stop",
+      "sha": "11881c6b65e67c1cbf6cf4a809d102de55e55018e301199960e8e25ae0dd553a",
+      "grade": {
+        "returncode": 0,
+        "output": "8/8 passed\n",
+        "error": ""
+      }
+    },
+    {
+      "name": "unpack",
+      "tps": 37.39764700042362,
+      "prompt_tps": 99.17340333095255,
+      "prompt_n": 109,
+      "predicted_n": 224,
+      "prompt_ms": 1099.085,
+      "predicted_ms": 5962.942,
+      "cache_n": 0,
+      "wall": 7.102621599973645,
+      "exact": true,
+      "finish": "stop",
+      "sha": "3215fb13a1f7d0b41002085c75cc684153454a6972eaf903f848473f11cc4b54",
+      "grade": {
+        "returncode": 0,
+        "output": "12/12 passed\n",
+        "error": ""
+      }
+    },
+    {
+      "name": "retryIds",
+      "tps": 39.62057154723797,
+      "prompt_tps": 113.75828372208181,
+      "prompt_n": 102,
+      "predicted_n": 117,
+      "prompt_ms": 896.638,
+      "predicted_ms": 2927.772,
+      "cache_n": 0,
+      "wall": 3.8681765999644995,
+      "exact": true,
+      "finish": "stop",
+      "sha": "e76192de6b07b51bba2bd61fc2684648522d7e6bf9255ab768722e936a8fcdbe",
+      "grade": {
+        "returncode": 0,
+        "output": "8/8 passed\n",
+        "error": ""
+      }
+    },
+    {
+      "name": "rotate",
+      "tps": 42.54554088420613,
+      "prompt_tps": 114.49523277289735,
+      "prompt_n": 84,
+      "predicted_n": 125,
+      "prompt_ms": 733.655,
+      "predicted_ms": 2914.524,
+      "cache_n": 0,
+      "wall": 3.6884981999755837,
+      "exact": true,
+      "finish": "stop",
+      "sha": "7528f408fff73063ba95d7b06705c60e4208e3ef9b17b2e7bd31996cf93e0376",
+      "grade": {
+        "returncode": 0,
+        "output": "8/8 passed\n",
+        "error": ""
+      }
+    },
+    {
+      "name": "minCoins",
+      "tps": 43.3435190603125,
+      "prompt_tps": 133.67583747223128,
+      "prompt_n": 97,
+      "predicted_n": 139,
+      "prompt_ms": 725.636,
+      "predicted_ms": 3183.867,
+      "cache_n": 0,
+      "wall": 3.9487787000252865,
+      "exact": true,
+      "finish": "stop",
+      "sha": "fb4c744f5d2caad8213389c4118cc88e7a02474838d3e865bc3c0cdc4e8c12da",
+      "grade": {
+        "returncode": 0,
+        "output": "8/8 passed\n",
+        "error": ""
+      }
+    },
+    {
+      "name": "schedule",
+      "tps": 37.15917308091858,
+      "prompt_tps": 156.60353461879447,
+      "prompt_n": 183,
+      "predicted_n": 412,
+      "prompt_ms": 1168.556,
+      "predicted_ms": 11060.526,
+      "cache_n": 0,
+      "wall": 12.299645399965812,
+      "exact": true,
+      "finish": "stop",
+      "sha": "13366523a67ec6c67059a73ad8ad456998b41777e59f09ec9d7314c8a1113e76",
+      "grade": {
+        "returncode": 0,
+        "output": "PASS empty day\nPASS overlaps and touching\nPASS clipped ends and short gaps\nPASS inclusive minimum\nPASS out of range and invalid bookings\nPASS fully booked\nPASS reversed day\nPASS duplicates and nested booking\n8/8 passed\n",
+        "error": ""
+      }
+    }
+  ]
+}

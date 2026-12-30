@@ -1,0 +1,21 @@
+session : G:\codexprojs\2026-12-28\arete-turing\outputs\Qwen4\rework\cache\mock_test\synth_session
+mode    : on (cache_prompt=true) -> http://127.0.0.1:18998/v1/chat/completions
+model   : qwen4-35b-a3b-ud-q3-k-xl   turns: 4   timeout: 3.0s
+[on] turn-01: ERROR after 2.007s: URLError: [WinError 10061] No connection could be made because the target machine actively refused it
+[on] turn-02: ERROR after 2.016s: URLError: [WinError 10061] No connection could be made because the target machine actively refused it
+[on] turn-03: ERROR after 2.003s: URLError: [WinError 10061] No connection could be made because the target machine actively refused it
+[on] turn-04: ERROR after 2.014s: URLError: [WinError 10061] No connection could be made because the target machine actively refused it
+------------------------------------------------------------------------
+SUMMARY mode=on session=mock_test/synth_session
+  calls=4 ok=0 errors=4 skipped=0
+  sum prompt_n (uncached processed tokens) = 0
+  sum cache_n  (reused cached tokens)      = 0
+  sum prompt_ms                            = 0.000  (0.000 s)
+  sum predicted_n                          = 0  sum predicted_ms = 0.000
+  cache hit rate (cache_n / prompt+cache)  = None
+  total wall (client, all calls)           = 8.044 s
+  exact-match content hash                 = 0 / 0 comparable
+  exact-match content+tools+finish         = 0 / 0 comparable
+  wrote G:\codexprojs\2026-12-28\arete-turing\outputs\Qwen4\rework\cache\mock_test\deadport-continue.json
+
+--- stderr ---

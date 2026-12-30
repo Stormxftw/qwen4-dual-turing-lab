@@ -1,0 +1,20 @@
+```javascript
+function validBrackets(s) {
+  const pairs = { '(': ')', '[': ']', '{': '}' };
+  const closers = new Set([')', ']', '}']);
+  const stack = [];
+  for (let i = 0; i < s.length; i++) {
+    const ch = s[i];
+    if (ch in pairs) {
+      stack.push(ch);
+    } else if (closers.has(ch)) {
+      if (stack.length === 0 || stack.pop() !== Object.keys(pairs).find(k => pairs[k] === ch)) {
+        return false;
+      }
+    } else {
+      return false;
+    }
+  }
+  return stack.length === 0;
+}
+```

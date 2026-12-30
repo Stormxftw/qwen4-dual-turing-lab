@@ -1,0 +1,21 @@
+session : G:\codexprojs\2026-12-28\arete-turing\outputs\Qwen4\rework\cache\mock_test\synth_session
+mode    : off (cache_prompt=false) -> http://127.0.0.1:18999/v1/wrong/chat/completions
+model   : qwen4-35b-a3b-ud-q3-k-xl   turns: 4   timeout: 1800.0s
+[off] turn-01: ERROR after 0.01s: HTTP 404: {"error": {"message": "unknown path /v1/wrong/chat/completions"}}
+[off] turn-02: ERROR after 0.001s: HTTP 404: {"error": {"message": "unknown path /v1/wrong/chat/completions"}}
+[off] turn-03: ERROR after 0.001s: HTTP 404: {"error": {"message": "unknown path /v1/wrong/chat/completions"}}
+[off] turn-04: ERROR after 0.001s: HTTP 404: {"error": {"message": "unknown path /v1/wrong/chat/completions"}}
+------------------------------------------------------------------------
+SUMMARY mode=off session=mock_test/synth_session
+  calls=4 ok=0 errors=4 skipped=0
+  sum prompt_n (uncached processed tokens) = 0
+  sum cache_n  (reused cached tokens)      = 0
+  sum prompt_ms                            = 0.000  (0.000 s)
+  sum predicted_n                          = 0  sum predicted_ms = 0.000
+  cache hit rate (cache_n / prompt+cache)  = None
+  total wall (client, all calls)           = 0.017 s
+  exact-match content hash                 = 0 / 0 comparable
+  exact-match content+tools+finish         = 0 / 0 comparable
+  wrote G:\codexprojs\2026-12-28\arete-turing\outputs\Qwen4\rework\cache\mock_test\http404.json
+
+--- stderr ---

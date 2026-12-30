@@ -1,0 +1,18 @@
+```javascript
+function chunk(arr, size) {
+  if (!Array.isArray(arr) || arr.length === 0 || !Number.isInteger(size) || size <= 0) {
+    return [];
+  }
+  const result = [];
+  for (let i = 0; i < arr.length; i += size) {
+    result.push(arr.slice(i, i + size));
+  }
+  return result;
+}
+```
+
+This function:
+
+1. **Validates inputs** — returns `[]` if `arr` is not an array, is empty, or if `size` is not a positive integer (checked via `Number.isInteger` and `> 0`).
+2. **Builds chunks** — iterates through `arr` in steps of `size`, using `slice` to extract each sub-array. `slice` creates a new array, so the original `arr` is never mutated.
+3. **Handles the final chunk** — `slice(i, i + size)` naturally returns a shorter array when fewer than `size` elements remain.
